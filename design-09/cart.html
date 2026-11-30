@@ -8,19 +8,20 @@
 </head>
 <body class="cart-bg">
 
-<!-- Dark teal header, mustard brand, cart icon with badge -->
-<header class="dark-header">
-  <a class="brand" href="index.html" style="color:var(--mustard)">RESTAURANT NAME</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="menu.html">Menu</a>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
-    <a class="cart-icon" href="cart.html" aria-label="Cart">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6" fill="#fff"/><circle cx="17" cy="20" r="1.6" fill="#fff"/><path d="M2.5 3.5h2.2l2.5 11h10.4l2-7.5H6"/></svg>
-      <span class="cart-badge">0</span>
-    </a>
-  </nav>
+<header class="home-header">
+  <a class="brand-block" href="index.html" aria-label="RESTAURANT NAME - Home">
+    <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+    <span class="brand-name">RESTAURANT NAME</span>
+  </a>
+  <div class="nav-block">
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">OUR STORY</a>
+      <a href="menu.html">MENU</a>
+      <a href="contact.html">MARKET PLACE</a>
+    </nav>
+    <a class="btn btn-teal" href="menu.html">Order Online</a>
+  </div>
 </header>
 
 <main class="cart-main">
@@ -38,7 +39,7 @@
           <p class="p">Rs 1,450</p>
           <p class="q">Qty: 1</p>
         </div>
-        <button class="trash" type="button" aria-label="Remove Chicken Karahi"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
+        <button class="trash" type="button" onclick="removeItem(this)" aria-label="Remove Chicken Karahi"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
       </div>
       <div class="cart-item">
         <img src="assets/cart-kabab.jpg" alt="Seekh Kabab">
@@ -47,19 +48,19 @@
           <p class="p">Rs 650</p>
           <p class="q">Qty: 1</p>
         </div>
-        <button class="trash" type="button" aria-label="Remove Seekh Kabab"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
+        <button class="trash" type="button" onclick="removeItem(this)" aria-label="Remove Seekh Kabab"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
       </div>
       <div class="totals">
-        <div class="row"><span>Subtotal:</span><span>Rs 2,100</span></div>
-        <div class="row"><span>Delivery Fee:</span><span>Rs 150</span></div>
-        <div class="row grand"><span>Total:</span><span>Rs 2,250</span></div>
+        <div class="row"><span>Subtotal:</span><span id="sub-val">Rs 2,100</span></div>
+        <div class="row"><span>Delivery Fee:</span><span id="del-val">Rs 150</span></div>
+        <div class="row grand"><span>Total:</span><span id="tot-val">Rs 2,250</span></div>
       </div>
     </section>
 
     <!-- Teal delivery and checkout panel (front-end only in this phase) -->
     <section class="checkout">
       <h2>DELIVERY &amp; CHECKOUT</h2>
-      <form action="#" method="get">
+      <form onsubmit="document.getElementById('cart-confirm').hidden=false;return false;">
         <div class="field">
           <label for="cname">Name</label>
           <input id="cname" name="name" type="text" placeholder="Full Name" autocomplete="name">
@@ -73,25 +74,57 @@
           <input id="cphone" name="phone" type="tel" placeholder="[Phone]" autocomplete="tel">
         </div>
         <button class="proceed" type="submit">PROCEED TO CHECKOUT</button>
+        <p class="form-confirm" id="cart-confirm" hidden>Thank you. Your order details are noted. This is a front-end demo, so nothing has been sent yet.</p>
       </form>
     </section>
   </div>
 </main>
 
-<!-- Teal footer -->
-<footer class="cart-footer">
+<footer class="home-footer">
   <div class="cols">
-    <span class="brand">RESTAURANT NAME</span>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="about.html">About Us</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="brand-side">
+      <a class="brand-col" href="index.html" aria-label="RESTAURANT NAME - Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+      <span class="brand-name">RESTAURANT<br>NAME</span>
+    </a>
+      <span class="socials"><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">&#9654;</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="Twitter">x</a></span>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <p><a href="menu.html">Quick Links</a></p>
+    </div>
+    <div>
+      <h4>[Phone]</h4>
+      <p>[Phone]</p>
+    </div>
+    <div>
+      <h4>[Address]</h4>
+      <p>[Address]</p>
+    </div>
   </div>
-  <p class="copy">&copy; 2024 RESTAURANT NAME. All rights reserved.</p>
-  <div class="credit" style="background:transparent">Crafted by ABIZ Global Services</div>
+  <div class="copyright">&copy; 2024 RESTAURANT NAME. All Rights Reserved.</div>
+  <div class="credit">Crafted by ABIZ Global Services</div>
 </footer>
 
+
+<script>
+function fmt(n){ return 'Rs ' + n.toLocaleString('en-US'); }
+function removeItem(btn){
+  var item = btn.closest('.cart-item');
+  if (item) item.remove();
+  var sub = 0, count = 0;
+  document.querySelectorAll('.cart-item').forEach(function(it){
+    var p = it.querySelector('.info .p').textContent.replace(/[^0-9]/g, '');
+    sub += parseInt(p, 10) || 0;
+    count++;
+  });
+  var del = count > 0 ? 150 : 0;
+  document.getElementById('sub-val').textContent = fmt(sub);
+  document.getElementById('del-val').textContent = fmt(del);
+  document.getElementById('tot-val').textContent = fmt(sub + del);
+  var badge = document.querySelector('.cart-badge');
+  if (badge) badge.textContent = count;
+}
+</script>
 </body>
 </html>

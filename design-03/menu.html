@@ -8,30 +8,22 @@
 </head>
 <body>
 
-<div class="topbar light">&#10022; Free delivery on all orders above Rs. 2,500! Use code: MINTY &#10022;</div>
+<div class="topbar">Order Online for Fast Delivery</div>
 
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <svg width="30" height="24" viewBox="0 0 30 24" fill="none" stroke="#0C3527" stroke-width="2"><path d="M3 17h24"/><path d="M5 17a10 8 0 0 1 20 0"/><path d="M15 6V4"/><circle cx="15" cy="3" r="1.4" fill="#0C3527"/></svg>
-      <span class="brand-name single">RESTAURANT NAME</span>
+      <span class="logo-box"></span>
+      <span class="brand-name">RESTAURANT<br>NAME</span>
     </a>
     <nav class="mainnav">
       <a href="index.html">Home</a>
-      <a href="menu.html" class="active-green">Menu</a>
-      <a href="about.html">About Us</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html">Catering</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <div class="head-tools">
-      <label class="searchbox">
-        <input type="text" placeholder="Search">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
-      </label>
-      <a class="icon-btn" href="cart.html" aria-label="Cart">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.6 12.4a1 1 0 0 0 1 .6h8.9a1 1 0 0 0 1-.8L20.5 7H6"/></svg>
-      </a>
-      <a class="btn btn-bright" href="cart.html" style="padding:10px 22px">Order Online</a>
-    </div>
+    <a class="btn btn-outline" href="menu.html">Order Now</a>
   </div>
 </header>
 
@@ -41,20 +33,20 @@
 </section>
 
 <div class="pills">
-  <a href="menu.html" class="on">All</a>
-  <a href="menu.html">Karahi &amp; Handi</a>
-  <a href="menu.html">BBQ &amp; Grill</a>
-  <a href="menu.html">Pizza</a>
-  <a href="menu.html">Chinese</a>
-  <a href="menu.html">Desi</a>
-  <a href="menu.html">Drinks</a>
+  <a href="#menu-grid" class="on">All</a>
+  <a href="#cat-karahi">Karahi &amp; Handi</a>
+  <a href="#cat-bbq">BBQ &amp; Grill</a>
+  <a href="#cat-pizza">Pizza</a>
+  <a href="#cat-chinese">Chinese</a>
+  <a href="#cat-desi">Desi</a>
+  <a href="#cat-drinks">Drinks</a>
 </div>
 
-<section class="menu-section">
+<section class="menu-section" id="menu-grid">
   <div class="wrap">
     <div class="dish-grid">
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-karahi">
         <a href="dish.html"><img src="assets/dish-karahi.jpg" alt="Desi Karahi in a traditional wok"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>Desi Karahi</h3><span class="price-chip">Rs 1,450</span></div>
@@ -63,7 +55,7 @@
         </div>
       </article>
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-bbq">
         <a href="dish.html"><img src="assets/dish-bbq.jpg" alt="BBQ Platter of seekh kababs and chicken skewers"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>BBQ Platter</h3><span class="price-chip">Rs 1,200</span></div>
@@ -72,7 +64,7 @@
         </div>
       </article>
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-pizza">
         <a href="dish.html"><img src="assets/dish-pizza.jpg" style="object-position:left center" alt="Special Pizza with cheese and fresh peppers"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>Special Pizza</h3><span class="price-chip">Rs 1,299</span></div>
@@ -81,7 +73,7 @@
         </div>
       </article>
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-chinese">
         <a href="dish.html"><img src="assets/dish-chowmein.jpg" alt="Chicken Chow Mein noodles"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>Chicken Chow Mein</h3><span class="price-chip">Rs 850</span></div>
@@ -90,7 +82,7 @@
         </div>
       </article>
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-desi">
         <a href="dish.html"><img src="assets/dish-biryani.jpg" alt="Desi Mutton Biryani"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>Desi Mutton Biryani</h3><span class="price-chip">Rs 1,150</span></div>
@@ -99,7 +91,7 @@
         </div>
       </article>
 
-      <article class="dish-card">
+      <article class="dish-card" id="cat-drinks">
         <a href="dish.html"><img src="assets/dish-margarita.jpg" alt="Mint Margarita with fresh mint and lime"></a>
         <div class="dish-body">
           <div class="dish-top"><h3>Mint Margarita</h3><span class="price-chip">Rs 250</span></div>
@@ -112,27 +104,32 @@
   </div>
 </section>
 
-<footer class="foot-light">
+<footer class="foot-mint">
   <div class="wrap">
-    <div class="fl-brand">RESTAURANT NAME</div>
-    <div>
-      <div class="fl-head">Quick links</div>
-      <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a>
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">RESTAURANT NAME</div>
+        <p class="foot-blurb">Savor our famous Chicken Malai Boti and refreshing Mint Margarita.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Quick Links</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-contact">
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>[Phone]</li>
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>[Address]</li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <div class="fl-head">Category links</div>
-      <a href="menu.html">Karahi &amp; Handi</a><a href="menu.html">BBQ &amp; Grill</a><a href="menu.html">Pizza</a>
+    <div class="foot-strip">
+      <span>&copy; 2024 RESTAURANT NAME. All rights reserved.</span>
+      <span class="credit">Crafted by ABIZ Global Services</span>
     </div>
-    <div class="socials">
-      <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l-.5 3H14v9h-3.5v-9H8V9h2.5V7c0-2.5 1.3-4 4-4H17v3h-1.8c-.9 0-1.2.4-1.2 1.2V9z"/></svg></a>
-      <a href="#" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.4 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L6.5 4.9H4.5L16.5 19z"/></svg></a>
-      <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a>
-      <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8A29 29 0 0 0 22 8.2zM10 15V9l5.2 3L10 15z"/></svg></a>
-    </div>
-  </div>
-  <div class="wrap" style="margin-top:18px;font-size:13.5px;color:#5E7268;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
-    <span>&copy; 2024 RESTAURANT NAME. All rights reserved.</span>
-    <span class="credit">Crafted by ABIZ Global Services</span>
   </div>
 </footer>
 

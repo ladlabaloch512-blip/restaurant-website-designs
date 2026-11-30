@@ -245,6 +245,10 @@ a{text-decoration:none;color:inherit}
 .contact-foot nav{display:flex;gap:24px}
 .contact-foot .socials a{background:#C9C9C9}
 
+/* ---------- audit fixes ---------- */
+.dish-card{scroll-margin-top:20px}
+.form-thanks{margin:14px 0 0;text-align:center;font-weight:700;color:#0E7A4F;font-size:15px}
+
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .hero-grid,.dish-detail,.meal-grid,.checkout-grid,.pillars,.contact-grid{grid-template-columns:1fr}

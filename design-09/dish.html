@@ -8,22 +8,24 @@
 </head>
 <body class="dish-bg">
 
-<!-- Dark teal header, Menu active with mustard underline, cart icon right -->
-<header class="dark-header">
-  <a class="brand" href="index.html">RESTAURANT NAME</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a class="active" href="menu.html">Menu</a>
-    <a href="about.html">Stories</a>
-    <a href="contact.html">Contact</a>
-    <a class="cart-icon" href="cart.html" aria-label="Cart">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6" fill="#fff"/><circle cx="17" cy="20" r="1.6" fill="#fff"/><path d="M2.5 3.5h2.2l2.5 11h10.4l2-7.5H6"/></svg>
-    </a>
-  </nav>
+<header class="home-header">
+  <a class="brand-block" href="index.html" aria-label="RESTAURANT NAME - Home">
+    <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+    <span class="brand-name">RESTAURANT NAME</span>
+  </a>
+  <div class="nav-block">
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">OUR STORY</a>
+      <a class="active" href="menu.html">MENU</a>
+      <a href="contact.html">MARKET PLACE</a>
+    </nav>
+    <a class="btn btn-teal" href="menu.html">Order Online</a>
+  </div>
 </header>
 
 <main class="dish-main">
-  <p class="crumbs"><a href="index.html">Home</a><span class="sep">&rsaquo;</span><a href="menu.html">Menu</a><span class="sep">&rsaquo;</span><a href="menu.html">Main Course</a><span class="sep">&rsaquo;</span><span class="here">Chicken Karahi</span></p>
+  <p class="crumbs"><a href="index.html">Home</a><span class="sep">&rsaquo;</span><a href="menu.html">Menu</a><span class="sep">&rsaquo;</span><a href="menu.html#karahi-handi">Main Course</a><span class="sep">&rsaquo;</span><span class="here">Chicken Karahi</span></p>
 
   <div class="dish-grid">
     <!-- Four-panel photo collage with Wok-fired and Authentic badges, cropped from the picture -->
@@ -38,13 +40,13 @@
 
       <p class="spice-label">SPICE LEVEL</p>
       <div class="spice-row">
-        <span class="spice-pill"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg>Mild</span>
-        <span class="spice-pill sel"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#ff7a5c"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#bfe3c8"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#ff7a5c"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#bfe3c8"/></svg>Medium</span>
-        <span class="spice-pill"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg>Spicy</span>
+        <span class="spice-pill" onclick="spicePick(this)"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg>Mild</span>
+        <span class="spice-pill sel" onclick="spicePick(this)"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#ff7a5c"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#bfe3c8"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#ff7a5c"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#bfe3c8"/></svg>Medium</span>
+        <span class="spice-pill" onclick="spicePick(this)"><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg><svg viewBox="0 0 24 24"><path d="M16.8 3.2c.7 1.9-.2 3.3-1.8 4 2.2 1.2 3.3 3.7 2.7 6.4-.8 3.7-4.1 6.5-8 7.1-3.3.5-6.2-1.2-7.3-4.1 3 .4 5.8-.4 8-2.3 2.4-2.1 3.6-5.1 3.5-8.5 1.1-.7 2.1-1.6 2.9-2.6z" fill="#d43a26"/><path d="M16.8 3.2c-.9-1-2.2-1.3-3.5-1 .4 1.1.4 2.2.1 3.3 1.3.3 2.6-.6 3.4-2.3z" fill="#3e7d46"/></svg>Spicy</span>
       </div>
 
       <div class="qty-row">
-        <span class="qty"><button type="button" aria-label="Less">&minus;</button> 1 <button type="button" aria-label="More">+</button></span>
+        <span class="qty"><button type="button" aria-label="Less" onclick="qtyChange(-1)">&minus;</button> <span id="qty-val">1</span> <button type="button" aria-label="More" onclick="qtyChange(1)">+</button></span>
         <a class="order-btn" href="cart.html">ORDER NOW
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6" fill="#fff"/><circle cx="17" cy="20" r="1.6" fill="#fff"/><path d="M2.5 3.5h2.2l2.5 11h10.4l2-7.5H6"/></svg>
         </a>
@@ -73,25 +75,46 @@
   </div>
 </main>
 
-<!-- Teal footer: links left, social circles centre, address right -->
-<footer class="dish-footer">
+<footer class="home-footer">
   <div class="cols">
-    <nav>
-      <a href="index.html">Restaurant</a>
-      <a href="menu.html">Menu</a>
-      <a href="about.html">Stories</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <span class="socials">
-      <a href="#" aria-label="Facebook">f</a>
-      <a href="#" aria-label="Instagram">ig</a>
-      <a href="#" aria-label="YouTube">&#9654;</a>
-      <a href="#" aria-label="Twitter">x</a>
-    </span>
-    <p class="addr"><span aria-hidden="true">&#9906;</span> [Address]</p>
+    <div class="brand-side">
+      <a class="brand-col" href="index.html" aria-label="RESTAURANT NAME - Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+      <span class="brand-name">RESTAURANT<br>NAME</span>
+    </a>
+      <span class="socials"><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">&#9654;</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="Twitter">x</a></span>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <p><a href="menu.html">Quick Links</a></p>
+    </div>
+    <div>
+      <h4>[Phone]</h4>
+      <p>[Phone]</p>
+    </div>
+    <div>
+      <h4>[Address]</h4>
+      <p>[Address]</p>
+    </div>
   </div>
+  <div class="copyright">&copy; 2024 RESTAURANT NAME. All Rights Reserved.</div>
   <div class="credit">Crafted by ABIZ Global Services</div>
 </footer>
 
+
+<script>
+function qtyChange(step){
+  var el = document.getElementById('qty-val');
+  var v = parseInt(el.textContent, 10) + step;
+  if (v < 1) v = 1;
+  if (v > 20) v = 20;
+  el.textContent = v;
+}
+function spicePick(pill){
+  var pills = pill.parentNode.querySelectorAll('.spice-pill');
+  pills.forEach(function(p){ p.classList.remove('sel'); });
+  pill.classList.add('sel');
+}
+</script>
 </body>
 </html>

@@ -8,17 +8,15 @@
 </head>
 <body>
 
-<header class="site-head contact-head">
+<header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html" style="font-size:23px">RESTAURANT NAME</a>
-    <nav class="main-nav upper">
-      <a href="index.html">HOME</a>
-      <a href="menu.html">MENU</a>
-      <a href="about.html">OUR STORY</a>
-      <a href="contact.html">COURTYARD</a>
-      <a href="contact.html" class="active">RESERVATIONS</a>
-      <a href="contact.html">CONTACT US</a>
-      <a class="btn pill" href="contact.html" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:9px 18px">BOOK NOW</a>
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html" class="active">Reservations</a>
+      <a class="btn" href="menu.html">Order Online</a>
     </nav>
   </div>
 </header>
@@ -30,9 +28,9 @@
   </div>
 
   <div class="contact-cols">
-    <section class="book-panel">
+    <section class="book-panel" id="book">
       <h2><svg viewBox="0 0 48 48"><path d="M10 38C10 22 22 10 40 8c-2 18-12 30-30 30z"/><path d="M10 38C16 28 24 20 34 14"/></svg> Book Your Table</h2>
-      <form action="#" method="get">
+      <form onsubmit="this.querySelector('.form-msg').classList.add('show');return false;">
         <div class="book-row">
           <input class="field" type="text" placeholder="Date" aria-label="Date">
           <input class="field" type="text" placeholder="Time" aria-label="Time">
@@ -47,11 +45,12 @@
         <input class="field" type="text" placeholder="Name" aria-label="Name">
         <input class="field" type="tel" placeholder="Phone" aria-label="Phone">
         <button class="reserve-btn" type="submit">RESERVE NOW</button>
+        <p class="form-msg light">Thank you, your table request has been received. This is a front-end demo, so no real booking has been sent yet.</p>
       </form>
     </section>
 
     <div class="info-col">
-      <section class="info-card">
+      <section class="info-card" id="info">
         <div class="info-item">
           <svg viewBox="0 0 24 24"><path d="M12 21s-7-7.6-7-12a7 7 0 0 1 14 0c0 4.4-7 12-7 12z"/><circle cx="12" cy="9" r="2.6"/></svg>
           <div><h4>Address</h4><p>[Address]</p></div>
@@ -97,32 +96,21 @@
           <circle cx="232" cy="76" r="5.4" fill="#efe9d2"/>
         </svg>
       </div>
-      <a class="map-link" href="contact.html">View on Google Maps</a>
+      <a class="map-link" href="https://maps.google.com" target="_blank" rel="noopener">View on Google Maps</a>
     </div>
   </div>
 </div>
 
-<footer class="contact-foot">
+<footer class="site-foot">
   <div class="wrap foot-in">
-    <div>
-      <a class="brand" href="index.html" style="font-size:21px">RESTAURANT NAME</a>
-      <p class="tagline">Fresh desi food served in a green courtyard setting, made with hand-ground spices and pure desi ghee.</p>
-    </div>
-    <div>
-      <h4 style="font-family:Arial,Helvetica,sans-serif;font-size:17px;margin-bottom:8px">Quick Links</h4>
-      <a href="index.html" style="display:block;font-size:14.5px;padding:2px 0">Home</a>
-      <a href="menu.html" style="display:block;font-size:14.5px;padding:2px 0">Menu</a>
-      <a href="about.html" style="display:block;font-size:14.5px;padding:2px 0">Our Story</a>
-      <a href="contact.html" style="display:block;font-size:14.5px;padding:2px 0">Reservations</a>
-    </div>
-    <div style="text-align:right">
-      <div class="socials" style="justify-content:flex-end;margin-bottom:12px">
-        <svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7h3z"/></svg>
-        <svg viewBox="0 0 24 24"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c-2.5 0-2.8 0-3.8.1a5 5 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5 5 0 0 0-.3 1.7c0 1 0 1.3 0 3.7s0 2.8.1 3.8a5 5 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5 5 0 0 0 1.7.3c1 .1 1.3.1 3.7.1s2.8 0 3.8-.1a5 5 0 0 0 1.7-.3 3.4 3.4 0 0 0 2-2 5 5 0 0 0 .3-1.7c.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8a5 5 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5 5 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1z"/></svg>
-        <svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>
-      </div>
-      <p style="font-size:14px">&copy; 2024 RESTAURANT NAME. All rights reserved.</p>
-    </div>
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html" class="active">Reservations</a>
+    </nav>
+    <div class="foot-contact">[Phone]<br>[Address]</div>
   </div>
   <div class="foot-credit">Crafted by ABIZ Global Services</div>
 </footer>

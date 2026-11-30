@@ -8,20 +8,20 @@
 </head>
 <body class="menu-bg">
 
-<!-- White header with pot mark, as in the picture -->
-<header class="page-header">
-  <a class="brand" href="index.html">
-    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16a8 7 0 0 1-16 0z" fill="#e2a713"/><path d="M2.5 10h19" stroke="#0d5a66" stroke-width="2" stroke-linecap="round"/><path d="M9 6.5c0-1.8 2-1.7 2-3.4M14 6.5c0-1.8 2-1.7 2-3.4" stroke="#0d5a66" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>
-    RESTAURANT NAME
+<header class="home-header">
+  <a class="brand-block" href="index.html" aria-label="RESTAURANT NAME - Home">
+    <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+    <span class="brand-name">RESTAURANT NAME</span>
   </a>
-  <nav>
-    <a href="index.html">HOME</a>
-    <a class="active" href="menu.html">MENU</a>
-    <a href="about.html">ABOUT US</a>
-    <a href="contact.html">RESERVATIONS</a>
-    <a href="contact.html">CONTACT</a>
-  </nav>
-  <a class="btn btn-teal" href="cart.html">Order Online</a>
+  <div class="nav-block">
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">OUR STORY</a>
+      <a class="active" href="menu.html">MENU</a>
+      <a href="contact.html">MARKET PLACE</a>
+    </nav>
+    <a class="btn btn-teal" href="menu.html">Order Online</a>
+  </div>
 </header>
 
 <main class="menu-sheet">
@@ -37,76 +37,83 @@
   </div>
 
   <!-- KARAHI & HANDI -->
-  <h2 class="menu-banner gold">KARAHI &amp; HANDI</h2>
+  <h2 class="menu-banner gold" id="karahi-handi">KARAHI &amp; HANDI</h2>
   <div class="menu-cols">
     <div class="col">
       <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Chicken Karahi</a><span class="dots"></span><span class="price">Rs 1,450</span></div><small>Rich tomato and ginger wok curry</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Mutton Handi</span><span class="dots"></span><span class="price">Rs 1,850</span></div><small>Slow-cooked mutton handi</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Mutton Handi</a><span class="dots"></span><span class="price">Rs 1,850</span></div><small>Slow-cooked mutton handi</small></div>
     </div>
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Paneer Handi</span><span class="dots"></span><span class="price">Rs 950</span></div><small>Rich vegetarian cheese curry</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Daal Makhani</span><span class="dots"></span><span class="price">Rs 500</span></div><small>Lentils topped with cream</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Paneer Handi</a><span class="dots"></span><span class="price">Rs 950</span></div><small>Rich vegetarian cheese curry</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Daal Makhani</a><span class="dots"></span><span class="price">Rs 500</span></div><small>Lentils topped with cream</small></div>
     </div>
   </div>
 
   <!-- BBQ & GRILL -->
-  <h2 class="menu-banner teal">BBQ &amp; GRILL</h2>
+  <h2 class="menu-banner teal" id="bbq-grill">BBQ &amp; GRILL</h2>
   <div class="menu-cols">
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Seekh Kabab</span><span class="dots"></span><span class="price">Rs 650</span></div><small>Spiced minced meat grilled on skewers</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Chicken Tikka</span><span class="dots"></span><span class="price">Rs 550</span></div><small>Char-grilled spicy chicken quarter</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Seekh Kabab</a><span class="dots"></span><span class="price">Rs 650</span></div><small>Spiced minced meat grilled on skewers</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Chicken Tikka</a><span class="dots"></span><span class="price">Rs 550</span></div><small>Char-grilled spicy chicken quarter</small></div>
     </div>
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Malai Boti</span><span class="dots"></span><span class="price">Rs 750</span></div><small>Creamy, tender grilled chicken</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Behari Kabab</span><span class="dots"></span><span class="price">Rs 850</span></div><small>Tender spicy beef strips</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Malai Boti</a><span class="dots"></span><span class="price">Rs 750</span></div><small>Creamy, tender grilled chicken</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Behari Kabab</a><span class="dots"></span><span class="price">Rs 850</span></div><small>Tender spicy beef strips</small></div>
     </div>
   </div>
 
   <!-- CHINESE -->
-  <h2 class="menu-banner gold">CHINESE</h2>
+  <h2 class="menu-banner gold" id="chinese">CHINESE</h2>
   <div class="menu-cols">
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Chicken Chow Mein</span><span class="dots"></span><span class="price">Rs 850</span></div><small>Stir-fried noodles with chicken &amp; vegetables</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Manchurian with Rice</span><span class="dots"></span><span class="price">Rs 950</span></div><small>Sweet &amp; spicy stir-fry with rice</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Chicken Chow Mein</a><span class="dots"></span><span class="price">Rs 850</span></div><small>Stir-fried noodles with chicken &amp; vegetables</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Manchurian with Rice</a><span class="dots"></span><span class="price">Rs 950</span></div><small>Sweet &amp; spicy stir-fry with rice</small></div>
     </div>
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Hot &amp; Sour Soup</span><span class="dots"></span><span class="price">Rs 450</span></div><small>Spicy and tangy oriental soup</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Schezwan Chicken</span><span class="dots"></span><span class="price">Rs 880</span></div><small>Szechuan style spicy chicken</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Hot &amp; Sour Soup</a><span class="dots"></span><span class="price">Rs 450</span></div><small>Spicy and tangy oriental soup</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Schezwan Chicken</a><span class="dots"></span><span class="price">Rs 880</span></div><small>Szechuan style spicy chicken</small></div>
     </div>
   </div>
 
   <!-- DESI -->
-  <h2 class="menu-banner teal">DESI</h2>
+  <h2 class="menu-banner teal" id="desi">DESI</h2>
   <div class="menu-cols">
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Chicken Biryani</span><span class="dots"></span><span class="price">Rs 750</span></div><small>Fragrant spiced rice with chicken</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Aloo Palak</span><span class="dots"></span><span class="price">Rs 480</span></div><small>Spinach and potato curry</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Chicken Biryani</a><span class="dots"></span><span class="price">Rs 750</span></div><small>Fragrant spiced rice with chicken</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Aloo Palak</a><span class="dots"></span><span class="price">Rs 480</span></div><small>Spinach and potato curry</small></div>
     </div>
     <div class="col">
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Beef Nihari</span><span class="dots"></span><span class="price">Rs 1,200</span></div><small>Slow-cooked spiced beef stew</small></div>
-      <div class="menu-item"><div class="row"><span class="dot"></span><span class="name">Roti / Naan</span><span class="dots"></span><span class="price">Rs 50</span></div><small>Tandoori-baked flatbread</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Beef Nihari</a><span class="dots"></span><span class="price">Rs 1,200</span></div><small>Slow-cooked spiced beef stew</small></div>
+      <div class="menu-item"><div class="row"><span class="dot"></span><a class="name" href="dish.html">Roti / Naan</a><span class="dots"></span><span class="price">Rs 50</span></div><small>Tandoori-baked flatbread</small></div>
     </div>
   </div>
 
-  <!-- Footer strip, as in the picture -->
-  <footer class="menu-footer">
-    <div class="top">
-      <span>&#9742; [Phone]</span>
-      <span>&#9906; [Address]</span>
-    </div>
-    <div class="bottom">
-      <span class="brand">RESTAURANT NAME</span>
-      <span class="socials">
-        <a href="#" aria-label="Facebook">f</a>
-        <a href="#" aria-label="Instagram">ig</a>
-        <a href="#" aria-label="LinkedIn">in</a>
-        <a href="#" aria-label="YouTube">&#9654;</a>
-      </span>
-    </div>
-    <p class="copy">&copy; Copyright all rights reserved</p>
-    <div class="credit" style="background:transparent;padding-bottom:2px">Crafted by ABIZ Global Services</div>
-  </footer>
-
 </main>
+
+<footer class="home-footer">
+  <div class="cols">
+    <div class="brand-side">
+      <a class="brand-col" href="index.html" aria-label="RESTAURANT NAME - Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+      <span class="brand-name">RESTAURANT<br>NAME</span>
+    </a>
+      <span class="socials"><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">&#9654;</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="Twitter">x</a></span>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <p><a href="menu.html">Quick Links</a></p>
+    </div>
+    <div>
+      <h4>[Phone]</h4>
+      <p>[Phone]</p>
+    </div>
+    <div>
+      <h4>[Address]</h4>
+      <p>[Address]</p>
+    </div>
+  </div>
+  <div class="copyright">&copy; 2024 RESTAURANT NAME. All Rights Reserved.</div>
+  <div class="credit">Crafted by ABIZ Global Services</div>
+</footer>
 </body>
 </html>

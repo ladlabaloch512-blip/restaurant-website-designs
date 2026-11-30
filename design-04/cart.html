@@ -8,18 +8,14 @@
 </head>
 <body>
 
-<header class="cart-head">
-  <nav class="navrow">
-    <a href="index.html">Home</a>
-    <a href="menu.html">Menu</a>
+<header class="home-head">
+  <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+  <nav class="home-nav navrow">
     <a href="about.html">Our Story</a>
-  </nav>
-  <div class="rule"></div>
-  <div class="brand"><span class="logo-box"></span>RESTAURANT NAME</div>
-  <div class="rule"></div>
-  <nav class="navrow">
+    <a href="menu.html">The Menu</a>
     <a href="contact.html">Reservations</a>
-    <a href="cart.html">Cart (2)</a>
+    <a href="menu.html">Gallery</a>
+    <a href="contact.html">Contact</a>
   </nav>
 </header>
 
@@ -44,7 +40,7 @@
 
   <section>
     <h3>02 / DELIVERY &amp; PAYMENT</h3>
-    <form action="#" method="get">
+    <form onsubmit="this.querySelector('.form-note').style.display='block';return false;">
       <div class="field">
         <label for="fname">FULL NAME</label>
         <input id="fname" name="fname" type="text" autocomplete="name">
@@ -68,19 +64,17 @@
         CASH ON DELIVERY
       </label>
       <button class="btn" type="submit">Complete Order &nbsp;&#8594;</button>
+      <p class="form-note" role="status">Thank you, your order request has been received. This checkout is a front-end demo; live ordering connects to the POS in Phase 2.</p>
     </form>
   </section>
 </main>
 
-<footer class="cart-foot">
+<footer class="home-foot">
   <div class="wrap">
     <div class="cols">
-      <span>&copy; 2024 RESTAURANT NAME</span>
-      <div class="links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms &amp; Conditions</a>
-        <a href="contact.html">Contact</a>
-      </div>
+      <a class="brand" href="index.html">RESTAURANT<br>NAME</a>
+      <p>Contact: [Phone]<br>Location: [Address]</p>
+      <p><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> / <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a><br>Press / Careers / Privacy</p>
     </div>
     <div class="credit-row"><span class="credit">Crafted by ABIZ Global Services</span></div>
   </div>

@@ -13,16 +13,13 @@
 
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html" style="font-size:22px">RESTAURANT NAME</a>
-    <nav class="main-nav" style="font-family:Arial,Helvetica,sans-serif;font-size:16px">
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="main-nav">
       <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="about.html">Our Story</a>
-      <a href="contact.html">Contact</a>
-      <a class="cart-ic" href="cart.html">
-        <svg style="width:23px;height:23px;stroke:var(--ink);fill:none;stroke-width:1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2A1.5 1.5 0 0 0 8.9 17.5h8.9a1.5 1.5 0 0 0 1.5-1.2L21 8H6"/><circle cx="9.5" cy="21" r="1.4"/><circle cx="17.5" cy="21" r="1.4"/></svg>
-        <span class="cart-badge">2</span>
-      </a>
+      <a href="menu.html">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html">Reservations</a>
+      <a class="btn" href="menu.html">Order Online</a>
     </nav>
   </div>
 </header>
@@ -36,7 +33,7 @@
   <div class="cart-cols">
     <section class="order-card">
       <h3>Your Order</h3>
-      <div class="order-item">
+      <div class="order-item" data-unit="1150">
         <img src="assets/fish-fry.jpg" alt="Fish Fry">
         <div>
           <p class="nm">Fish Fry</p>
@@ -49,7 +46,7 @@
         <p class="pr">Rs 1,150</p>
         <button class="trash" type="button" aria-label="Remove Fish Fry"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2m-8 0l1 13h8l1-13"/></svg></button>
       </div>
-      <div class="order-item">
+      <div class="order-item" data-unit="250" data-fixed="1">
         <img src="assets/mint-margarita.jpg" alt="Mint Margarita">
         <div>
           <p class="nm">Mint Margarita</p>
@@ -58,15 +55,15 @@
         <p class="pr">Rs 250</p>
       </div>
       <div class="totals">
-        <div class="row"><span>Subtotal:</span><span>Rs 1,400</span></div>
+        <div class="row"><span>Subtotal:</span><span class="t-subtotal">Rs 1,400</span></div>
         <div class="row"><span>Delivery:</span><span>Rs 100</span></div>
-        <div class="row grand"><span>Total:</span><span>Rs 1,500</span></div>
+        <div class="row grand"><span>Total:</span><span class="t-total">Rs 1,500</span></div>
       </div>
     </section>
 
     <section class="checkout-card">
       <h3>Delivery &amp; Payment Details</h3>
-      <form action="#" method="get">
+      <form onsubmit="this.querySelector('.form-msg').classList.add('show');return false;">
         <input class="field" type="text" placeholder="Full Name" aria-label="Full Name">
         <input class="field" type="text" placeholder="Address" aria-label="Address">
         <input class="field" type="tel" placeholder="Phone" aria-label="Phone">
@@ -74,23 +71,67 @@
         <label class="radio-row"><span class="radio-dot on"></span><input type="radio" name="pay" checked hidden>Cash on Delivery</label>
         <label class="radio-row"><span class="radio-dot"></span><input type="radio" name="pay" hidden>Card</label>
         <button class="btn place-btn" type="submit">Place Order</button>
+        <p class="form-msg">Thank you, your order has been received. This is a front-end demo, so no real order has been sent yet.</p>
       </form>
     </section>
   </div>
 </div>
 
-<footer class="cart-foot">
-  <svg class="branch" style="bottom:-38px;left:6%;width:170px" viewBox="0 0 120 120"><path d="M10,110 Q42,68 82,16"/><path d="M30,84 Q12,80 4,60 Q24,62 30,84 Z"/><path d="M40,70 Q42,50 58,40 Q56,62 40,70 Z"/><path d="M52,52 Q36,46 30,28 Q48,32 52,52 Z"/><path d="M64,38 Q68,18 86,10 Q84,32 64,38 Z"/></svg>
-  <svg class="branch" style="bottom:-38px;right:6%;width:170px" viewBox="0 0 120 120"><path d="M10,110 Q42,68 82,16"/><path d="M30,84 Q12,80 4,60 Q24,62 30,84 Z"/><path d="M40,70 Q42,50 58,40 Q56,62 40,70 Z"/><path d="M52,52 Q36,46 30,28 Q48,32 52,52 Z"/><path d="M64,38 Q68,18 86,10 Q84,32 64,38 Z"/></svg>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="menu.html">Menu</a>
-    <a href="about.html">Our Story</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <p class="copy">&copy; RESTAURANT NAME</p>
-  <p class="copy" style="margin-top:5px;color:var(--muted)">Crafted by ABIZ Global Services</p>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html">Reservations</a>
+    </nav>
+    <div class="foot-contact">[Phone]<br>[Address]</div>
+  </div>
+  <div class="foot-credit">Crafted by ABIZ Global Services</div>
 </footer>
+
+<script>
+function fmt(n){return 'Rs '+n.toLocaleString('en-US');}
+function recalc(){
+  var sub=0;
+  document.querySelectorAll('.order-item').forEach(function(it){
+    var unit=parseInt(it.getAttribute('data-unit'),10)||0;
+    var num=it.querySelector('.qty-num');
+    var qty=num?parseInt(num.textContent,10)||1:1;
+    var line=unit*qty;
+    sub+=line;
+    var pr=it.querySelector('.pr');
+    if(pr)pr.textContent=fmt(line);
+  });
+  var del=document.querySelectorAll('.order-item').length?100:0;
+  var st=document.querySelector('.t-subtotal'),tt=document.querySelector('.t-total');
+  if(st)st.textContent=fmt(sub);
+  if(tt)tt.textContent=fmt(sub+del);
+  var badge=document.querySelector('.cart-badge');
+  if(badge)badge.textContent=document.querySelectorAll('.order-item').length;
+}
+document.querySelectorAll('.order-item .qty-row').forEach(function(row){
+  var num=row.querySelector('.qty-num');
+  var btns=row.querySelectorAll('.qty-btn');
+  if(!num||btns.length<2)return;
+  btns[0].addEventListener('click',function(){var v=parseInt(num.textContent,10)||1;if(v>1){num.textContent=v-1;recalc();}});
+  btns[1].addEventListener('click',function(){var v=parseInt(num.textContent,10)||1;num.textContent=v+1;recalc();});
+});
+document.querySelectorAll('.trash').forEach(function(b){
+  b.addEventListener('click',function(){
+    var it=b.closest('.order-item');
+    if(it){it.remove();recalc();}
+  });
+});
+document.querySelectorAll('.radio-row').forEach(function(r){
+  r.addEventListener('click',function(){
+    document.querySelectorAll('.radio-dot').forEach(function(d){d.classList.remove('on');});
+    var d=r.querySelector('.radio-dot');
+    if(d)d.classList.add('on');
+  });
+});
+</script>
 
 </body>
 </html>

@@ -112,8 +112,10 @@ a{color:inherit;text-decoration:none}
 .dish-foot .navrow{display:flex;gap:30px;flex-wrap:wrap}
 .dish-foot .soc{display:flex;gap:10px;align-items:center}
 .dish-foot .soc span{font-size:13.5px;margin-right:6px}
-.dish-foot .soc i{width:24px;height:24px;border-radius:50%;background:#241A12;color:#F4ECDB;
+.dish-foot .soc i,.dish-foot .soc a{width:24px;height:24px;border-radius:50%;background:#241A12;color:#F4ECDB;
   display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:12px}
+.form-note{display:none;margin-top:16px;font-size:14px;line-height:1.6;color:var(--terra-dark);letter-spacing:.3px}
+.res-form .form-note{margin-top:14px;text-align:center}
 .dish-foot .credit-row{text-align:center;margin-top:14px}
 
 /* ---------- CART ---------- */

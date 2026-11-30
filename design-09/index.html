@@ -10,13 +10,13 @@
 
 <!-- Header: teal brand block left, mustard nav block right (as in the picture) -->
 <header class="home-header">
-  <div class="brand-block">
+  <a class="brand-block" href="index.html" aria-label="RESTAURANT NAME - Home">
     <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
     <span class="brand-name">RESTAURANT NAME</span>
-  </div>
+  </a>
   <div class="nav-block">
     <nav>
-      <a href="index.html">HOME</a>
+      <a class="active" href="index.html">HOME</a>
       <a href="about.html">OUR STORY</a>
       <a href="menu.html">MENU</a>
       <a href="contact.html">MARKET PLACE</a>
@@ -44,19 +44,19 @@
     <div class="kitchen-title">From Our <span>Bustling Kitchen</span></div>
     <div class="kitchen-cards">
       <article class="dish-mini">
-        <img src="assets/card-karahi.jpg" alt="Signature Chicken Karahi">
-        <h3>Signature Chicken Karahi</h3>
-        <a class="btn" href="dish.html">Order Now</a>
+        <a href="dish.html" aria-label="Signature Chicken Karahi - view dish"><img src="assets/card-karahi.jpg" alt="Signature Chicken Karahi">
+        <h3>Signature Chicken Karahi</h3></a>
+        <a class="btn" href="cart.html">Order Now</a>
       </article>
       <article class="dish-mini">
-        <img src="assets/card-biryani.jpg" alt="Lively Bazaar Biryani">
-        <h3>Lively Bazaar Biryani</h3>
-        <a class="btn" href="dish.html">Order Now</a>
+        <a href="dish.html" aria-label="Lively Bazaar Biryani - view dish"><img src="assets/card-biryani.jpg" alt="Lively Bazaar Biryani">
+        <h3>Lively Bazaar Biryani</h3></a>
+        <a class="btn" href="cart.html">Order Now</a>
       </article>
       <article class="dish-mini">
-        <img src="assets/card-paneer.jpg" alt="Paneer and Spice Masala">
-        <h3>Paneer &amp; Spice Masala</h3>
-        <a class="btn" href="dish.html">Order Now</a>
+        <a href="dish.html" aria-label="Paneer and Spice Masala - view dish"><img src="assets/card-paneer.jpg" alt="Paneer and Spice Masala">
+        <h3>Paneer &amp; Spice Masala</h3></a>
+        <a class="btn" href="cart.html">Order Now</a>
       </article>
     </div>
   </div>
@@ -66,9 +66,12 @@
 <div class="pattern-band"></div>
 <footer class="home-footer">
   <div class="cols">
-    <div class="brand-col">
+    <div class="brand-side">
+      <a class="brand-col" href="index.html" aria-label="RESTAURANT NAME - Home">
       <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
       <span class="brand-name">RESTAURANT<br>NAME</span>
+    </a>
+      <span class="socials"><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">&#9654;</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="Twitter">x</a></span>
     </div>
     <div>
       <h4>Quick Links</h4>

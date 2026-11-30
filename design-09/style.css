@@ -1,5 +1,5 @@
 /* Design 9 - Spice Market. Teal and mustard, market energy.
-   Shared stylesheet for all six pages. No JavaScript needed anywhere. */
+   Shared stylesheet for all six pages. Small inline scripts only for demo interactions (quantity, spice level, cart remove, form confirmations). */
 
 :root{
   --teal:#0d5a66;
@@ -48,6 +48,8 @@ a{text-decoration:none;color:inherit}
 .home-header .btn{white-space:nowrap;padding:11px 16px}
 .home-header nav a:hover{text-decoration:underline}
 .home-header .btn{padding:11px 22px}
+.home-header nav a.active{color:#14181a;text-decoration:underline;text-underline-offset:5px;
+  text-decoration-thickness:2.5px;text-decoration-color:var(--teal)}
 
 /* ---------- HOME hero collage ---------- */
 .hero{position:relative;background:#1a1a1a}
@@ -74,7 +76,8 @@ a{text-decoration:none;color:inherit}
 .dish-mini{background:#fff;border-radius:7px;padding:7px 7px 10px;flex:1;min-width:0;box-shadow:0 3px 8px rgba(0,0,0,.22)}
 .dish-mini img{width:100%;height:70px;object-fit:cover;border-radius:4px}
 .dish-mini h3{font-size:12.5px;line-height:1.25;margin:7px 2px 8px;font-weight:700;color:#20303a}
-.dish-mini .btn{padding:5px 12px;font-size:11.5px;border-radius:4px}
+.dish-mini .btn{padding:5px 12px;font-size:11.5px;border-radius:4px;white-space:nowrap}
+.dish-mini>a{display:block}
 .dish-mini:nth-child(odd) .btn{background:var(--mustard);color:#20303a}
 .dish-mini:nth-child(even) .btn{background:var(--teal);color:#fff}
 
@@ -84,6 +87,7 @@ a{text-decoration:none;color:inherit}
 .home-footer .cols{max-width:900px;margin:0 auto;display:flex;gap:44px;align-items:flex-start;
   padding:26px 22px 20px;flex-wrap:wrap}
 .home-footer .brand-col{display:flex;gap:12px;align-items:center}
+.home-footer .brand-side{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .home-footer .brand-col .brand-name{font-family:var(--cond);font-weight:700;font-size:21px;line-height:1.1;color:#fff}
 .home-footer h4{color:var(--mustard);font-size:15px;margin-bottom:6px;font-weight:700}
 .home-footer p,.home-footer a{font-size:14.5px;color:#e8f1f2}
@@ -119,7 +123,7 @@ body.menu-bg{background:#2a3532}
 .menu-hero .titles{text-align:center;flex:1}
 .menu-hero h1{font-family:var(--cond);font-size:37px;font-weight:700;letter-spacing:.02em;color:#14181a}
 .menu-hero p{font-family:var(--cond);font-weight:700;font-size:16.5px;letter-spacing:.1em;color:#20303a;margin-top:2px}
-.menu-banner{font-family:var(--cond);text-align:center;font-weight:700;font-size:21px;letter-spacing:.05em;
+.menu-banner{scroll-margin-top:10px;font-family:var(--cond);text-align:center;font-weight:700;font-size:21px;letter-spacing:.05em;
   padding:9px 10px;color:#14181a;position:relative}
 .menu-banner.gold{background:var(--mustard)}
 .menu-banner.teal{background:var(--teal);color:#fff}
@@ -159,7 +163,7 @@ body.dish-bg{background:var(--teal-dark)}
 .dish-panel .desc{font-size:16.5px;color:#26333a;max-width:400px}
 .spice-label{font-family:var(--cond);font-weight:700;font-size:18px;margin:20px 0 10px;color:#14181a}
 .spice-row{display:flex;gap:10px;flex-wrap:wrap}
-.spice-pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 16px;
+.spice-pill{cursor:pointer;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 16px;
   font-weight:700;font-size:14.5px;background:#fff;color:#26333a}
 .spice-pill.sel{background:var(--teal);color:#fff}
 .spice-pill svg{width:15px;height:15px}
@@ -311,3 +315,9 @@ body.contact-bg{background:var(--teal-dark)}
   .cart-main h1{font-size:29px}
   .dish-panel h1{font-size:32px}
 }
+
+/* form confirmation lines (front-end demo) */
+.form-confirm{margin-top:13px;text-align:center;font-size:14px;line-height:1.5}
+.checkout .form-confirm{color:#ffe9a8}
+.reserve .form-confirm{color:#123b33;font-weight:700}
+#get-in-touch{scroll-margin-top:12px}

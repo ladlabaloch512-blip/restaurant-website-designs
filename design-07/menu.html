@@ -10,56 +10,53 @@
 
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html">RESTAURANT NAME
-      <svg class="leaf-mark" viewBox="0 0 48 48" style="stroke:var(--olive);fill:none;stroke-width:2.4"><path d="M10 38C10 22 22 10 40 8c-2 18-12 30-30 30z"/><path d="M10 38C16 28 24 20 34 14"/></svg>
-    </a>
-    <nav class="main-nav" style="font-family:Arial,Helvetica,sans-serif">
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="main-nav">
       <a href="index.html">Home</a>
-      <a href="menu.html" class="active">Menu</a>
-      <a href="about.html">About</a>
-      <a href="menu.html">Gallery</a>
-      <a href="contact.html">Contact</a>
+      <a href="menu.html" class="active">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html">Reservations</a>
+      <a class="btn" href="menu.html">Order Online</a>
     </nav>
-    <a class="btn light" href="cart.html">Order Now</a>
   </div>
 </header>
 
 <div class="wrap menu-layout">
   <aside class="cat-side">
     <h3>CATEGORIES</h3>
-    <a href="menu.html">Karahi &amp; Handi</a>
-    <a href="menu.html">BBQ &amp; Grill</a>
-    <a href="menu.html">Pizza</a>
-    <a href="menu.html">Chinese</a>
-    <a href="menu.html" class="active">Sea Food</a>
-    <a href="menu.html">Desi</a>
-    <a href="menu.html">Drinks</a>
+    <a href="#cat-karahi">Karahi &amp; Handi</a>
+    <a href="#cat-bbq">BBQ &amp; Grill</a>
+    <a href="#cat-pizza">Pizza</a>
+    <a href="#cat-chinese">Chinese</a>
+    <a href="#cat-seafood" class="active">Sea Food</a>
+    <a href="#cat-karahi">Desi</a>
+    <a href="#cat-drinks">Drinks</a>
   </aside>
 
   <main class="menu-main">
     <h2>OUR MENU</h2>
     <div class="dish-grid">
-      <article class="dish-card">
+      <article class="dish-card" id="cat-seafood">
         <div class="ph"><a href="dish.html"><img src="assets/fish-fry.jpg" alt="Fish Fry"></a><span class="price-badge">Rs 1,150</span></div>
         <div class="tx"><h3><a href="dish.html">Fish Fry</a></h3><p>Crispy fried fish served with mint chutney.</p></div>
       </article>
-      <article class="dish-card">
+      <article class="dish-card" id="cat-karahi">
         <div class="ph"><a href="dish.html"><img src="assets/chicken-karahi.jpg" alt="Chicken Karahi"></a><span class="price-badge">Rs 1,450</span></div>
         <div class="tx"><h3><a href="dish.html">Chicken Karahi</a></h3><p>Rich chicken karahi cooked with tomatoes &amp; spices.</p></div>
       </article>
-      <article class="dish-card">
+      <article class="dish-card" id="cat-drinks">
         <div class="ph"><a href="dish.html"><img src="assets/mint-margarita.jpg" alt="Mint Margarita"></a><span class="price-badge">Rs 250</span></div>
         <div class="tx"><h3><a href="dish.html">Mint Margarita</a></h3><p>Refreshing blended mint &amp; lime drink.</p></div>
       </article>
-      <article class="dish-card">
+      <article class="dish-card" id="cat-bbq">
         <div class="ph"><a href="dish.html"><img src="assets/seekh-kabab.jpg" alt="Seekh Kabab"></a><span class="price-badge">Rs 650</span></div>
         <div class="tx"><h3><a href="dish.html">Seekh Kabab</a></h3><p>Charcoal-grilled minced meat skewers with fresh herbs.</p></div>
       </article>
-      <article class="dish-card">
+      <article class="dish-card" id="cat-chinese">
         <div class="ph"><a href="dish.html"><img src="assets/chicken-manchurian.jpg" alt="Chicken Manchurian"></a><span class="price-badge">Rs 1,450</span></div>
         <div class="tx"><h3><a href="dish.html">Chicken Manchurian</a></h3><p>Wok-tossed chicken in a rich garlic sauce.</p></div>
       </article>
-      <article class="dish-card">
+      <article class="dish-card" id="cat-pizza">
         <div class="ph"><a href="dish.html"><img src="assets/special-pizza.jpg" alt="Special Pizza"></a><span class="price-badge">Rs 1,299</span></div>
         <div class="tx"><h3><a href="dish.html">Special Pizza</a></h3><p>Loaded with premium cheese, chicken and fresh peppers.</p></div>
       </article>
@@ -67,10 +64,16 @@
   </main>
 </div>
 
-<footer class="menu-foot">
+<footer class="site-foot">
   <div class="wrap foot-in">
-    <div>Phone: [Phone]</div>
-    <div>Address: [Address]</div>
+    <a class="brand" href="index.html"><span class="logo-box"></span>RESTAURANT NAME</a>
+    <nav class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Our Menu</a>
+      <a href="about.html">Story</a>
+      <a href="contact.html">Reservations</a>
+    </nav>
+    <div class="foot-contact">[Phone]<br>[Address]</div>
   </div>
   <div class="foot-credit">Crafted by ABIZ Global Services</div>
 </footer>

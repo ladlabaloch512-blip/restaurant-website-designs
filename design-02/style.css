@@ -80,7 +80,7 @@ h1, h2, h3, .cond {
 .hero-text h1 { font-size: 54px; line-height: 1.02; font-weight: 700; }
 .hero-text h1 .l1 { color: var(--orange); display: block; position: relative; }
 .hero-text h1 .l2 { color: #fff; display: block; }
-.flame-mark { width: 17px; height: 21px; fill: var(--orange); display: inline-block; vertical-align: baseline; margin-right: 2px; }
+.flame-mark { position: absolute; top: -19px; left: 4px; width: 19px; height: 24px; fill: var(--orange); }
 .hero-text p { color: #d7d8db; font-size: 15.5px; margin: 16px 0 22px; max-width: 340px; }
 .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero-img { width: 100%; height: 100%; object-fit: cover; min-height: 260px; }
@@ -193,7 +193,9 @@ h1, h2, h3, .cond {
 /* ---------- Cart page ---------- */
 .head-cart { background: #26262a; border-bottom: 1px solid #3a3b40; }
 .head-cart .main-nav a { font-size: 15px; }
-.login-btn { border: 1px solid #6d6e73; border-radius: 8px; padding: 8px 20px; font-size: 14.5px; }
+.main-nav a.login-btn { border: 1px solid #6d6e73; border-radius: 8px; padding: 8px 20px; font-size: 14.5px; flex: none; white-space: nowrap; }
+.head-cart .main-nav { gap: 22px; }
+.cart-badge { flex: none; }
 .cart-main { padding: 26px 0 50px; background: #101112; }
 .cart-main .crumbs { padding: 0 0 6px; }
 .cart-main h1 { font-size: 33px; text-transform: none; font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: 0; margin: 10px 0 20px; }
@@ -216,14 +218,14 @@ h1, h2, h3, .cond {
 .checkout-panel h2 { margin-bottom: 16px; }
 .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .f-group { margin-bottom: 13px; }
-.f-group label { display: block; font-size: 13.5px; color: #e8e8ea; margin-bottom: 6px; }
+.f-group > label { display: block; font-size: 13.5px; color: #e8e8ea; margin-bottom: 6px; }
 .f-group input, .f-group textarea, .f-group select {
   width: 100%; background: #2b2b2f; border: 1px solid #55565c; border-radius: 7px;
   color: #fff; padding: 10px 12px; font-size: 14px; font-family: inherit;
 }
 .f-group textarea { min-height: 62px; resize: vertical; }
 .pay-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.pay-opt { border: 1px solid #55565c; border-radius: 8px; padding: 11px 12px; font-size: 13.5px; display: flex; gap: 9px; align-items: flex-start; cursor: pointer; line-height: 1.35; }
+.pay-opt { border: 1px solid #55565c; border-radius: 8px; padding: 11px 10px; font-size: 12.5px; display: flex; gap: 8px; align-items: flex-start; cursor: pointer; line-height: 1.35; }
 .pay-opt.active { border-color: var(--orange); }
 .pay-opt .dot { width: 15px; height: 15px; border-radius: 50%; border: 2px solid #8a8b90; flex: none; margin-top: 1px; }
 .pay-opt.active .dot { border-color: var(--orange); background: var(--orange); box-shadow: inset 0 0 0 2.5px #37373b; }
@@ -231,6 +233,8 @@ h1, h2, h3, .cond {
 .totals .t-row { display: flex; justify-content: space-between; padding: 4px 0; color: #e8e8ea; }
 .totals .t-grand { font-size: 16.5px; font-weight: 700; color: #fff; }
 .totals .t-grand .amt { color: var(--orange); }
+.checkout-panel .f-group input, .checkout-panel .f-group textarea { font-size: 13px; padding: 10px; }
+.form-note { margin-top: 12px; border: 1px solid var(--orange); border-radius: 7px; padding: 10px 12px; font-size: 13.5px; color: #ffd9c2; background: #2b2b2f; }
 .btn-place { width: 100%; margin-top: 16px; background: var(--orange); color: #fff; border: 0; border-radius: 24px; padding: 14px; font-family: Oswald, "Arial Narrow", Arial, sans-serif; text-transform: uppercase; font-size: 16.5px; letter-spacing: .06em; cursor: pointer; }
 .btn-place:hover { background: #e85a10; }
 .cart-foot { background: #17181a; padding: 22px 0 6px; }
@@ -309,6 +313,8 @@ body.contact-bg { background: #ececea; }
 .contact-foot nav a.active { color: var(--orange); }
 .contact-foot .copy { width: 100%; text-align: right; color: var(--muted); font-size: 11.5px; padding: 8px 0 10px; }
 
+[id^="cat-"], #menu-grid { scroll-margin-top: 16px; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
   .head-in { height: auto; padding: 16px 0; flex-wrap: wrap; }
@@ -338,8 +344,11 @@ body.contact-bg { background: #ececea; }
   .hero-text h1 { font-size: 36px; }
   .about-hero h1 { font-size: 32px; }
   .contact-title h1 { font-size: 27px; }
-  .cart-item { flex-wrap: wrap; }
-  .ci-qty { margin-left: 0; }
+  .cart-item { display: grid; grid-template-columns: 74px 1fr; grid-template-areas: "img info" "qty price"; row-gap: 10px; }
+  .cart-item img { grid-area: img; }
+  .cart-item > div:first-of-type { grid-area: info; align-self: center; }
+  .ci-qty { grid-area: qty; margin-left: 0; }
+  .ci-price { grid-area: price; align-self: center; }
   .dish-foot .cols, .about-foot .cols { grid-template-columns: 1fr; }
   .contact-shell { margin: 24px auto; }
 }

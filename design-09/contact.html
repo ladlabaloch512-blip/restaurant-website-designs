@@ -8,17 +8,20 @@
 </head>
 <body class="contact-bg">
 
-<!-- Teal header, gold serif brand, Contact active -->
-<header class="dark-header">
-  <a class="brand gold" href="index.html">RESTAURANT NAME</a>
-  <nav>
-    <a href="index.html">HOME</a>
-    <a href="menu.html">MENU</a>
-    <a href="about.html">ABOUT</a>
-    <a class="gold-link" href="contact.html">EVENTS</a>
-    <a class="gold-link" href="contact.html">RESERVATIONS</a>
-    <a class="active" href="contact.html">CONTACT</a>
-  </nav>
+<header class="home-header">
+  <a class="brand-block" href="index.html" aria-label="RESTAURANT NAME - Home">
+    <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+    <span class="brand-name">RESTAURANT NAME</span>
+  </a>
+  <div class="nav-block">
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">OUR STORY</a>
+      <a href="menu.html">MENU</a>
+      <a class="active" href="contact.html">MARKET PLACE</a>
+    </nav>
+    <a class="btn btn-teal" href="menu.html">Order Online</a>
+  </div>
 </header>
 
 <main class="contact-main">
@@ -28,7 +31,7 @@
     <!-- Mustard reservation panel (front-end only in this phase) -->
     <section class="reserve">
       <h2>RESERVE A TABLE</h2>
-      <form action="#" method="get">
+      <form onsubmit="document.getElementById('book-confirm').hidden=false;return false;">
         <div class="two">
           <div class="field">
             <input type="text" name="date" placeholder="Select Date" onfocus="this.type='date'" aria-label="Select Date">
@@ -55,11 +58,12 @@
           <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel">
         </div>
         <button class="book-btn" type="submit">BOOK A TABLE</button>
+        <p class="form-confirm" id="book-confirm" hidden>Thank you. Your table request is noted. This is a front-end demo, so nothing has been sent yet.</p>
       </form>
     </section>
 
     <!-- Get in touch column -->
-    <section class="touch">
+    <section class="touch" id="get-in-touch">
       <h2>GET IN TOUCH</h2>
       <div class="item">
         <svg viewBox="0 0 24 24" fill="none" stroke="#e2a713" stroke-width="1.8"><path d="M12 21.5S4.5 15.4 4.5 9.8a7.5 7.5 0 0 1 15 0c0 5.6-7.5 11.7-7.5 11.7z"/><circle cx="12" cy="9.8" r="2.7"/></svg>
@@ -78,23 +82,29 @@
   </div>
 </main>
 
-<!-- Darkest teal footer strip -->
-<footer class="contact-footer">
+<footer class="home-footer">
   <div class="cols">
-    <span class="brand">RESTAURANT<br>NAME</span>
-    <span class="socials dark">
-      <a href="#" aria-label="Facebook">f</a>
-      <a href="#" aria-label="Twitter">x</a>
-      <a href="#" aria-label="Instagram">ig</a>
-      <a href="#" aria-label="TikTok">tk</a>
-    </span>
-    <nav>
-      <a href="#">FAQs</a>
-      <a href="#">Privacy Policy</a>
-      <a href="#">Careers</a>
-    </nav>
+    <div class="brand-side">
+      <a class="brand-col" href="index.html" aria-label="RESTAURANT NAME - Home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#e2a713" stroke-width="1.5"><circle cx="24" cy="24" r="21" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="4.2"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(45 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(90 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(135 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(180 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(225 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(270 24 24)"/><ellipse cx="24" cy="13.5" rx="4.4" ry="7.6" transform="rotate(315 24 24)"/></g></svg>
+      <span class="brand-name">RESTAURANT<br>NAME</span>
+    </a>
+      <span class="socials"><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">&#9654;</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="Twitter">x</a></span>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <p><a href="menu.html">Quick Links</a></p>
+    </div>
+    <div>
+      <h4>[Phone]</h4>
+      <p>[Phone]</p>
+    </div>
+    <div>
+      <h4>[Address]</h4>
+      <p>[Address]</p>
+    </div>
   </div>
-  <p class="fine">Fresh spices, honest cooking, every day.</p>
+  <div class="copyright">&copy; 2024 RESTAURANT NAME. All Rights Reserved.</div>
   <div class="credit">Crafted by ABIZ Global Services</div>
 </footer>
 
