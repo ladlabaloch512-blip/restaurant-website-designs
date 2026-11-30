@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RESTAURANT NAME - Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER : orange sunburst, two-line logo, red CART button -->
+<header class="hdr-sun">
+  <div class="wrap">
+    <a href="index.html" class="logo-sun"><span class="l1">Restaurant</span><br><span class="l2">Name</span></a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="menu.html">Specials</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="cart.html" class="cart-btn">
+        <svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7.2 14.6l.1.1h9.9a2 2 0 0 0 1.9-1.4L21 6H5.2L4.3 3H1v2.4h2l3.6 7.6-1.3 2.4A2 2 0 0 0 7 18h12v-2.4H7.4l.1-1z"/></svg>
+        Cart
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- MENU : halftone background, starburst title, four comic tiles -->
+<main class="menu-zone">
+  <div class="wrap">
+    <div class="menu-title">
+      <span class="burst"></span>
+      <h1>The Menu</h1>
+    </div>
+    <div class="tiles">
+      <article class="tile blue">
+        <h3>Special<br>Pizza</h3>
+        <img src="assets/tile-pizza.png" alt="Special Pizza illustration">
+        <a class="order" href="dish.html">Order Now</a>
+      </article>
+      <article class="tile red">
+        <h3>Chicken<br>Karahi</h3>
+        <img src="assets/tile-karahi.png" alt="Chicken Karahi in a flaming karahi pot">
+        <a class="order" href="dish.html">Order Now</a>
+      </article>
+      <article class="tile green">
+        <h3>Chicken<br>Tikka</h3>
+        <img src="assets/tile-tikka.png" alt="Chicken Tikka skewer illustration">
+        <a class="order" href="dish.html">Order Now</a>
+      </article>
+      <article class="tile orange">
+        <h3>Mint<br>Margarita</h3>
+        <img src="assets/tile-margarita.png" alt="Mint Margarita glass illustration">
+        <a class="order" href="dish.html">Order Now</a>
+      </article>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER : red band, stars, placeholders, socials -->
+<footer class="menu-footer">
+  <div class="wrap">
+    <span class="star-deco">&#9733; &#9733;</span>
+    <div class="contact-line">
+      <span><span class="k">[Phone]</span></span>
+      <span><span class="k">[Address]</span></span>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a>
+      <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M21.9 5.9c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.6.8-2.4.9A3.9 3.9 0 0 0 12.3 8.7 11 11 0 0 1 3.4 4.6a3.9 3.9 0 0 0 1.2 5.2c-.6 0-1.2-.2-1.8-.5v.1c0 1.9 1.3 3.4 3.1 3.8-.6.2-1.2.2-1.8.1a3.9 3.9 0 0 0 3.6 2.7A7.8 7.8 0 0 1 2 17.3a11 11 0 0 0 6 1.7c7.2 0 11.1-6 11.1-11.1v-.5c.8-.5 1.4-1.2 2-2z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 5.2c-2.2 0-2.5 0-3.4.1a4.8 4.8 0 0 0-1.6.3 3.2 3.2 0 0 0-1.9 1.9 4.8 4.8 0 0 0-.3 1.6c0 .9 0 1.2 0 3.4s0 2.5.1 3.4a4.8 4.8 0 0 0 .3 1.6 3.2 3.2 0 0 0 1.9 1.9 4.8 4.8 0 0 0 1.6.3c.9 0 1.2 0 3.4 0s2.5 0 3.4-.1a4.8 4.8 0 0 0 1.6-.3 3.2 3.2 0 0 0 1.9-1.9 4.8 4.8 0 0 0 .3-1.6c0-.9 0-1.2 0-3.4s0-2.5-.1-3.4a4.8 4.8 0 0 0-.3-1.6 3.2 3.2 0 0 0-1.9-1.9 4.8 4.8 0 0 0-1.6-.3c-.9 0-1.2 0-3.4 0z"/></svg></a>
+      <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6a5.9 5.9 0 1 1-5.9-5.9c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.9 2.7V3h3z"/></svg></a>
+    </div>
+    <span class="star-deco">&#9733;</span>
+  </div>
+  <div class="credit" style="margin-top:14px">Crafted by <b>ABIZ Global Services</b></div>
+</footer>
+
+</body>
+</html>

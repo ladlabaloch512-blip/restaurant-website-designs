@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart and Checkout - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cart-bg">
+
+<!-- Dark teal header, mustard brand, cart icon with badge -->
+<header class="dark-header">
+  <a class="brand" href="index.html" style="color:var(--mustard)">RESTAURANT NAME</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a class="cart-icon" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6" fill="#fff"/><circle cx="17" cy="20" r="1.6" fill="#fff"/><path d="M2.5 3.5h2.2l2.5 11h10.4l2-7.5H6"/></svg>
+      <span class="cart-badge">0</span>
+    </a>
+  </nav>
+</header>
+
+<main class="cart-main">
+  <p class="crumbs"><a href="index.html">Home</a> &rsaquo; <a href="cart.html">Cart</a> &rsaquo; <span class="here">Checkout</span></p>
+  <h1>Page 4: Cart &amp; Checkout</h1>
+
+  <div class="cart-grid">
+    <!-- Mustard order summary panel -->
+    <section class="summary">
+      <h2>ORDER SUMMARY</h2>
+      <div class="cart-item">
+        <img src="assets/cart-karahi.jpg" alt="Chicken Karahi">
+        <div class="info">
+          <p class="n">Chicken Karahi</p>
+          <p class="p">Rs 1,450</p>
+          <p class="q">Qty: 1</p>
+        </div>
+        <button class="trash" type="button" aria-label="Remove Chicken Karahi"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
+      </div>
+      <div class="cart-item">
+        <img src="assets/cart-kabab.jpg" alt="Seekh Kabab">
+        <div class="info">
+          <p class="n">Seekh Kabab</p>
+          <p class="p">Rs 650</p>
+          <p class="q">Qty: 1</p>
+        </div>
+        <button class="trash" type="button" aria-label="Remove Seekh Kabab"><svg width="17" height="17" viewBox="0 0 24 24" fill="#c22e1f"><path d="M9 3.5h6l.8 2h4.7v2.4H3.5V5.5h4.7L9 3.5zM5.8 9.4h12.4l-.9 10.1a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.8 9.4z"/></svg></button>
+      </div>
+      <div class="totals">
+        <div class="row"><span>Subtotal:</span><span>Rs 2,100</span></div>
+        <div class="row"><span>Delivery Fee:</span><span>Rs 150</span></div>
+        <div class="row grand"><span>Total:</span><span>Rs 2,250</span></div>
+      </div>
+    </section>
+
+    <!-- Teal delivery and checkout panel (front-end only in this phase) -->
+    <section class="checkout">
+      <h2>DELIVERY &amp; CHECKOUT</h2>
+      <form action="#" method="get">
+        <div class="field">
+          <label for="cname">Name</label>
+          <input id="cname" name="name" type="text" placeholder="Full Name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="caddress">Address</label>
+          <input id="caddress" name="address" type="text" placeholder="[Address]" autocomplete="street-address">
+        </div>
+        <div class="field">
+          <label for="cphone">Phone</label>
+          <input id="cphone" name="phone" type="tel" placeholder="[Phone]" autocomplete="tel">
+        </div>
+        <button class="proceed" type="submit">PROCEED TO CHECKOUT</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<!-- Teal footer -->
+<footer class="cart-footer">
+  <div class="cols">
+    <span class="brand">RESTAURANT NAME</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <p class="copy">&copy; 2024 RESTAURANT NAME. All rights reserved.</p>
+  <div class="credit" style="background:transparent">Crafted by ABIZ Global Services</div>
+</footer>
+
+</body>
+</html>

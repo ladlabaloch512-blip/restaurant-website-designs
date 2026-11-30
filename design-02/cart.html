@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart &amp; Checkout | Restaurant Name - Charcoal Grill</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head head-cart">
+  <div class="wrap-cart head-in">
+    <a class="brand" href="index.html">RESTAURANT NAME</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="cart-badge" href="cart.html" aria-label="Cart, 2 items"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h7.9a1 1 0 0 0 1-.8L19 8H6"/></svg><span class="n">2</span></a>
+      <a class="login-btn" href="cart.html">Log In</a>
+    </nav>
+  </div>
+</header>
+
+<main class="cart-main">
+  <div class="wrap-cart">
+    <nav class="crumbs"><a href="index.html" style="color:var(--orange)">Home</a> <span>&gt;</span> Your Cart <span>&gt;</span> <b>Checkout</b></nav>
+    <h1>Cart &amp; Checkout</h1>
+
+    <div class="cart-grid">
+      <section>
+        <h2>Order Summary (2 Items)</h2>
+
+        <article class="cart-item">
+          <img src="assets/cart-pizza.jpg" alt="Special Pizza">
+          <div>
+            <div class="ci-name">Special Pizza</div>
+            <div class="ci-sub">Single size &bull; Extra cheese</div>
+          </div>
+          <div class="ci-qty"><button type="button" aria-label="Decrease quantity">&#8722;</button><span>1</span><button type="button" class="plus" aria-label="Increase quantity">+</button></div>
+          <div class="ci-price">Rs 1,299</div>
+          <button class="ci-trash" type="button" aria-label="Remove Special Pizza"><svg viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4.5h5V7m-7.5 0 1 12.5h8L17 7M10 11v5M14 11v5"/></svg></button>
+        </article>
+
+        <article class="cart-item">
+          <img src="assets/cart-margarita.jpg" alt="Mint Margarita in a glass">
+          <div>
+            <div class="ci-name">Mint Margarita</div>
+            <div class="ci-sub">Chilled</div>
+          </div>
+          <div class="ci-qty"><button type="button" aria-label="Decrease quantity">&#8722;</button><span>1</span><button type="button" class="plus" aria-label="Increase quantity">+</button></div>
+          <div class="ci-price">Rs 250</div>
+          <button class="ci-trash" type="button" aria-label="Remove Mint Margarita"><svg viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4.5h5V7m-7.5 0 1 12.5h8L17 7M10 11v5M14 11v5"/></svg></button>
+        </article>
+
+        <form class="promo" action="cart.html">
+          <input type="text" placeholder="Enter Promo Code" aria-label="Promo code">
+          <button type="submit">Apply</button>
+        </form>
+      </section>
+
+      <section class="checkout-panel">
+        <h2>Checkout Details</h2>
+        <form action="cart.html">
+          <div class="f-row">
+            <div class="f-group">
+              <label for="fname">Full Name</label>
+              <input id="fname" type="text" placeholder="Enter your name">
+            </div>
+            <div class="f-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" type="tel" placeholder="Enter your phone number">
+            </div>
+          </div>
+          <div class="f-group">
+            <label for="addr">Delivery Address</label>
+            <textarea id="addr" placeholder="Enter complete delivery address"></textarea>
+          </div>
+          <div class="f-group">
+            <label>Payment Method</label>
+            <div class="pay-opts">
+              <label class="pay-opt active"><span class="dot"></span><span>Cash on Delivery</span></label>
+              <label class="pay-opt"><span class="dot"></span><span>Online Payment (Credit/Debit Card)</span></label>
+            </div>
+          </div>
+          <div class="totals">
+            <div class="t-row"><span>Subtotal:</span><span>Rs 1,549</span></div>
+            <div class="t-row"><span>Delivery Fee:</span><span>Rs 150</span></div>
+            <div class="t-row t-grand"><span>Total (Incl. VAT):</span><span class="amt">Rs 1,699</span></div>
+          </div>
+          <button class="btn-place" type="submit">Place Order</button>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="cart-foot">
+  <div class="wrap-cart">
+    <div class="row">
+      <a class="brand" href="index.html">RESTAURANT NAME</a>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c-2.5 0-2.8 0-3.8.1a5 5 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5 5 0 0 0-.3 1.7c-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8a5 5 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5 5 0 0 0 1.7.3c1 .1 1.3.1 3.8.1s2.8 0 3.8-.1a5 5 0 0 0 1.7-.3 3.4 3.4 0 0 0 2-2 5 5 0 0 0 .3-1.7c.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8a5 5 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5 5 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.6H3.6V21h3.3zM5.2 7.2a1.9 1.9 0 1 0 0-3.9 1.9 1.9 0 0 0 0 3.9zM13 13.4c0-1.3.6-2.3 2-2.3 1.3 0 1.9.9 1.9 2.3V21h3.3v-8.3c0-3.2-1.7-4.6-4-4.6a5 5 0 0 0-3.2 1.4V8.6H9.7c0 1 0 12.4 0 12.4H13z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22 8.2a2.5 2.5 0 0 0-1.8-1.8C18.6 6 12 6 12 6s-6.6 0-8.2.4A2.5 2.5 0 0 0 2 8.2 26 26 0 0 0 1.6 12 26 26 0 0 0 2 15.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 8.2.4 8.2.4s6.6 0 8.2-.4a2.5 2.5 0 0 0 1.8-1.8 26 26 0 0 0 .4-3.8 26 26 0 0 0-.4-3.8zM10 15.2V8.8l5.2 3.2z"/></svg></a>
+      </div>
+      <div class="flinks"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Support</a></div>
+    </div>
+    <div class="copy">&copy; 2024 RESTAURANT NAME. All rights reserved.</div>
+  </div>
+</footer>
+<div class="credit-row">Crafted by ABIZ Global Services</div>
+
+</body>
+</html>

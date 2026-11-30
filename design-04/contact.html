@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact and Table Reservation - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-body">
+
+<header class="contact-head">
+  <div class="brand"><span class="logo-box"></span>RESTAURANT NAME</div>
+  <nav class="navrow">
+    <a href="about.html">Our Story</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">Journal</a>
+    <a href="contact.html">Reservations</a>
+  </nav>
+</header>
+
+<div class="contact-title">
+  <div class="kick">PAGE 06 / RESERVATIONS</div>
+  <h1>Reserve Your Table</h1>
+  <p>Join us for an unforgettable dining experience in our warm, naturally lit space.</p>
+</div>
+
+<main class="contact-grid">
+  <form class="res-form" action="#" method="get">
+    <div class="fld">
+      <label for="date">Date</label>
+      <input id="date" name="date" type="date">
+    </div>
+    <div class="two">
+      <div class="fld">
+        <label for="guests">Guests</label>
+        <select id="guests" name="guests">
+          <option>1</option><option selected>2</option><option>3</option>
+          <option>4</option><option>5</option><option>6</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="time">Time</label>
+        <select id="time" name="time">
+          <option>5:00 pm</option><option>6:00 pm</option><option selected>7:00 pm</option>
+          <option>8:00 pm</option><option>9:00 pm</option><option>10:00 pm</option>
+        </select>
+      </div>
+    </div>
+    <div class="fld">
+      <label for="name">Your Name</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+    </div>
+    <div class="fld">
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+    </div>
+    <button class="btn" type="submit">Request Reservation</button>
+  </form>
+
+  <div class="visit">
+    <h3>VISIT US</h3>
+    <p>[Address]<br>[Phone]</p>
+    <h3>OPENING HOURS</h3>
+    <p>Mon&ndash;Thu 5pm&ndash;10pm<br>Fri&ndash;Sun 12pm&ndash;11pm</p>
+  </div>
+
+  <img src="assets/contact-interior.jpg" alt="Restaurant dining hall with arches and set tables">
+</main>
+
+<footer class="contact-foot">
+  <div class="wrap">
+    <div class="cols">
+      <span>&copy; RESTAURANT NAME</span>
+      <span>[Address], [Phone]</span>
+      <span>SOCIAL / JOURNAL / CONTACT</span>
+    </div>
+    <div class="credit-row"><span class="credit">Crafted by ABIZ Global Services</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

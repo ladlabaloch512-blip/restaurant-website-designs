@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart and Checkout - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="cart-head">
+  <nav class="navrow">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">Our Story</a>
+  </nav>
+  <div class="rule"></div>
+  <div class="brand"><span class="logo-box"></span>RESTAURANT NAME</div>
+  <div class="rule"></div>
+  <nav class="navrow">
+    <a href="contact.html">Reservations</a>
+    <a href="cart.html">Cart (2)</a>
+  </nav>
+</header>
+
+<div class="cart-title">
+  <span class="no">04</span>
+  <h1>CART &amp; CHECKOUT</h1>
+</div>
+
+<main class="cart-grid">
+  <section>
+    <h3>01 / YOUR ORDER</h3>
+    <div class="cart-item">
+      <div class="row"><span class="nm">Chicken Biryani</span><span class="pr">Rs 350</span></div>
+      <span class="qty">1</span>
+    </div>
+    <div class="cart-item">
+      <div class="row"><span class="nm">Daal Fry</span><span class="pr">Rs 450</span></div>
+      <span class="qty">1</span>
+    </div>
+    <div class="cart-total"><span>TOTAL</span><span>Rs 800</span></div>
+  </section>
+
+  <section>
+    <h3>02 / DELIVERY &amp; PAYMENT</h3>
+    <form action="#" method="get">
+      <div class="field">
+        <label for="fname">FULL NAME</label>
+        <input id="fname" name="fname" type="text" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="addr">DELIVERY ADDRESS</label>
+        <input id="addr" name="addr" type="text" autocomplete="street-address">
+      </div>
+      <div class="field">
+        <label for="phone">PHONE NUMBER</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <label class="pay">
+        <input type="radio" name="pay" value="card" checked>
+        <svg width="20" height="14" viewBox="0 0 20 14"><rect x="0" y="0" width="20" height="14" rx="2" fill="#B25427"/><rect x="0" y="3.5" width="20" height="3" fill="#F4ECDB"/></svg>
+        CREDIT CARD
+      </label>
+      <label class="pay">
+        <input type="radio" name="pay" value="cod">
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" fill="#B25427"/></svg>
+        CASH ON DELIVERY
+      </label>
+      <button class="btn" type="submit">Complete Order &nbsp;&#8594;</button>
+    </form>
+  </section>
+</main>
+
+<footer class="cart-foot">
+  <div class="wrap">
+    <div class="cols">
+      <span>&copy; 2024 RESTAURANT NAME</span>
+      <div class="links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="credit-row"><span class="credit">Crafted by ABIZ Global Services</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

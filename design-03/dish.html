@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Pizza - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="leaf" width="27" height="27" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5c-6 .5-13 2.6-15.6 8.2-1.2 2.6-1.3 5.9-1 8.8 2.9.3 6.2.2 8.8-1 5.6-2.6 7.7-9.6 7.8-16.2zM7 17.5c1-3.9 3.4-7.3 7-9.7-2.9 3.2-5 6.9-6 10.7-.3-.3-.7-.7-1-1z" opacity=".95"/></svg>
+      <span class="brand-name single">RESTAURANT NAME</span>
+    </a>
+    <nav class="mainnav">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active-green" style="border-bottom:none">Menu</a>
+      <a href="menu.html">Offers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-tools">
+      <label class="searchbox">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        <input type="text" placeholder="Search">
+      </label>
+      <a class="icon-btn" href="contact.html" aria-label="Account">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>
+      </a>
+      <a class="btn btn-bright" href="cart.html" style="padding:10px 20px;border-radius:9px">
+        <span style="display:inline-flex;align-items:center;gap:8px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.6 12.4a1 1 0 0 0 1 .6h8.9a1 1 0 0 0 1-.8L20.5 7H6"/></svg>
+          Cart (1)
+        </span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="crumbs">Home &nbsp;/&nbsp; Menu &nbsp;/&nbsp; Pizzas &nbsp;/&nbsp; <b>Special Pizza</b></div>
+
+  <section class="dish-detail">
+    <div>
+      <div class="dish-photo-main">
+        <img src="assets/pizza-main.jpg" alt="Special Pizza with melting cheese, olives and peppers">
+      </div>
+      <div class="thumbs">
+        <img class="on" src="assets/thumb-1.jpg" alt="Special Pizza view one">
+        <img src="assets/thumb-2.jpg" alt="Special Pizza view two">
+        <img src="assets/thumb-3.jpg" alt="Special Pizza view three">
+      </div>
+    </div>
+
+    <div class="dish-info">
+      <span class="badge">BEST SELLER</span>
+      <h1>Special Pizza</h1>
+      <div class="dish-price">Rs 1,299</div>
+      <p class="dish-desc">This Special Pizza is loaded with melting cheese, fresh bell peppers, jalapenos, olives, tomatoes, and fresh herbs, baked fresh on our signature crust.</p>
+
+      <div class="opt-label">Choose Crust</div>
+      <div class="crust-row">
+        <button class="crust" type="button">Pan Crust</button>
+        <button class="crust on" type="button">Thin Crust &#10003;</button>
+        <button class="crust" type="button">Cheese Stuffed (+Rs 150)</button>
+      </div>
+
+      <div class="opt-label">Extra Toppings</div>
+      <div class="toppings">
+        <label><input type="checkbox"> Extra Cheese (+Rs 100)</label>
+        <label><input type="checkbox"> Jalapenos (+Rs 50)</label>
+        <label><input type="checkbox"> Olives (+Rs 50)</label>
+      </div>
+
+      <div class="buy-row">
+        <div class="qty"><button type="button" aria-label="Decrease quantity">&minus;</button><span>1</span><button type="button" aria-label="Increase quantity">+</button></div>
+        <a class="btn btn-bright" href="cart.html">Add to Cart</a>
+        <button class="heart-btn" type="button" aria-label="Save to favorites">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.4 5 7.9 5c1.7 0 3.2.9 4.1 2.3C12.9 5.9 14.4 5 16.1 5c2.5 0 4.4 2 4.4 4.6 0 3.7-3.5 6.9-8.5 10.9z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="meal-band">
+  <div class="wrap meal-grid">
+    <div class="meal-head">
+      <small>Complete Your Meal</small>
+      <h2>Frequently Ordered<br>Together</h2>
+    </div>
+    <div class="meal-cards">
+      <article class="meal-card">
+        <img src="assets/meal-margarita.jpg" alt="Mint Margarita with mint and lemon">
+        <div class="mc-body">
+          <h3>Mint Margarita</h3>
+          <div class="mc-row"><span class="mc-price">Rs 250</span><a class="mc-add" href="cart.html">+ Add</a></div>
+        </div>
+      </article>
+      <article class="meal-card">
+        <img src="assets/meal-gulab.jpg" alt="Gulab Jamun dessert">
+        <div class="mc-body">
+          <h3>Gulab Jamun</h3>
+          <div class="mc-row"><span class="mc-price">Rs 300</span><a class="mc-add" href="cart.html">+ Add</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="foot-bar">
+  <div class="wrap">
+    <span>&copy; 2024 RESTAURANT NAME. All rights reserved.</span>
+    <div class="socials dark">
+      <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.4 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L6.5 4.9H4.5L16.5 19z"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l-.5 3H14v9h-3.5v-9H8V9h2.5V7c0-2.5 1.3-4 4-4H17v3h-1.8c-.9 0-1.2.4-1.2 1.2V9z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8A29 29 0 0 0 22 8.2zM10 15V9l5.2 3L10 15z"/></svg></a>
+    </div>
+    <div class="links">
+      <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="contact.html">Support</a>
+    </div>
+    <span class="credit">Crafted by ABIZ Global Services</span>
+  </div>
+</footer>
+
+</body>
+</html>

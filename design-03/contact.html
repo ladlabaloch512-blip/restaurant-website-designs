@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Table Reservation - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contact-backdrop">
+  <div class="contact-card">
+
+    <header class="contact-head">
+      <a class="ch-brand" href="index.html">RESTAURANT NAME</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Gallery</a>
+        <a href="contact.html" class="on">Contact &amp; Reservations</a>
+      </nav>
+    </header>
+
+    <div class="contact-body">
+      <h1>Contact &amp; Table Reservation</h1>
+      <p class="contact-sub">Reserve a table for your next dining experience or get in touch with us.<br>We look forward to welcoming you!</p>
+
+      <div class="contact-grid">
+
+        <section class="info-panel">
+          <h2>Reserve a Table</h2>
+          <form>
+            <div class="reserve-row">
+              <span class="rr-label"><span class="rr-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>Date</span>
+              <input type="text" placeholder="Select Date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+            </div>
+            <div class="reserve-row">
+              <span class="rr-label"><span class="rr-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>Time</span>
+              <input type="text" placeholder="Select Time" onfocus="this.type='time'" onblur="if(!this.value)this.type='text'">
+            </div>
+            <div class="reserve-row">
+              <span class="rr-label"><span class="rr-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9.5" r="2.6"/><path d="M16 14.6a5.5 5.5 0 0 1 4.5 4.9"/></svg></span>Party Size</span>
+              <select>
+                <option selected>2 People</option>
+                <option>1 Person</option>
+                <option>3 People</option>
+                <option>4 People</option>
+                <option>5 People</option>
+                <option>6+ People</option>
+              </select>
+            </div>
+            <div class="reserve-row">
+              <span class="rr-label"><span class="rr-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg></span>Name</span>
+              <input type="text" placeholder="Your Name">
+            </div>
+            <div class="reserve-row">
+              <span class="rr-label"><span class="rr-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span>Phone</span>
+              <input type="tel" placeholder="[Phone]">
+            </div>
+            <button class="btn btn-mint find-btn" type="submit">Find Table</button>
+          </form>
+        </section>
+
+        <section class="info-panel">
+          <h2>Location &amp; Hours</h2>
+          <div class="loc-line">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>[Address]</span>
+          </div>
+          <div class="loc-line">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <span>[Phone]</span>
+          </div>
+          <div class="loc-line">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            <span class="hours"><b>Hours:</b>Mon - Sun: 11:00 AM - 10:00 PM</span>
+          </div>
+          <div class="map-box" aria-label="Map placeholder showing restaurant location">
+            <svg width="100%" height="170" viewBox="0 0 340 170" preserveAspectRatio="none" role="img">
+              <rect width="340" height="170" fill="#CDEEDD"/>
+              <g stroke="#FFFFFF" fill="none" stroke-linecap="round">
+                <path d="M-10 128 C70 108, 130 140, 210 118 S330 92, 350 96" stroke-width="10"/>
+                <path d="M-10 52 C60 66, 150 34, 235 48 S330 40, 350 30" stroke-width="8"/>
+                <path d="M66 -10 C84 50, 58 120, 88 180" stroke-width="8"/>
+                <path d="M196 -10 C188 44, 224 96, 208 180" stroke-width="9"/>
+                <path d="M292 -10 C276 40, 306 110, 288 180" stroke-width="6"/>
+                <path d="M-10 168 C90 150, 240 176, 350 156" stroke-width="6"/>
+                <path d="M118 -10 C132 30, 120 74, 142 108" stroke-width="5"/>
+                <path d="M-10 92 C60 84, 120 98, 178 86" stroke-width="5"/>
+                <path d="M238 128 C268 108, 306 116, 350 104" stroke-width="5"/>
+              </g>
+              <g stroke="#EAF7EF" stroke-width="3" fill="none">
+                <path d="M20 0 C40 60, 30 120, 52 170"/><path d="M150 60 C190 74, 260 62, 340 74"/><path d="M96 170 C120 130, 116 100, 132 66"/>
+              </g>
+              <path d="M170 58c-8.8 0-15 6-15 13.6C155 82 170 96 170 96s15-14 15-24.4C185 64 178.8 58 170 58z" fill="#0C3527"/>
+              <circle cx="170" cy="72" r="5.4" fill="#CDEEDD"/>
+            </svg>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <footer class="contact-foot">
+      <span>&copy; 2024 RESTAURANT NAME. All rights reserved.</span>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Gallery</a>
+      </nav>
+      <div class="socials gray">
+        <a href="#" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l-.5 3H14v9h-3.5v-9H8V9h2.5V7c0-2.5 1.3-4 4-4H17v3h-1.8c-.9 0-1.2.4-1.2 1.2V9z"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.9c-.7.3-1.5.6-2.3.7a4 4 0 0 0 1.8-2.2c-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.5 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.8A8.3 8.3 0 0 1 2 18.5a11.7 11.7 0 0 0 6.3 1.8c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.2z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8A29 29 0 0 0 22 8.2zM10 15V9l5.2 3L10 15z"/></svg></a>
+      </div>
+      <span class="credit">Crafted by ABIZ Global Services</span>
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>

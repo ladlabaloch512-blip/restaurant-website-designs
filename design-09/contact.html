@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact and Table Reservation - RESTAURANT NAME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-bg">
+
+<!-- Teal header, gold serif brand, Contact active -->
+<header class="dark-header">
+  <a class="brand gold" href="index.html">RESTAURANT NAME</a>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="about.html">ABOUT</a>
+    <a class="gold-link" href="contact.html">EVENTS</a>
+    <a class="gold-link" href="contact.html">RESERVATIONS</a>
+    <a class="active" href="contact.html">CONTACT</a>
+  </nav>
+</header>
+
+<main class="contact-main">
+  <h1>CONTACT &amp; TABLE RESERVATION</h1>
+
+  <div class="contact-grid">
+    <!-- Mustard reservation panel (front-end only in this phase) -->
+    <section class="reserve">
+      <h2>RESERVE A TABLE</h2>
+      <form action="#" method="get">
+        <div class="two">
+          <div class="field">
+            <input type="text" name="date" placeholder="Select Date" onfocus="this.type='date'" aria-label="Select Date">
+          </div>
+          <div class="field">
+            <input type="text" name="time" placeholder="Select Time" onfocus="this.type='time'" aria-label="Select Time">
+          </div>
+        </div>
+        <div class="field">
+          <select name="guests" aria-label="Number of Guests">
+            <option value="">Number of Guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests</option>
+          </select>
+        </div>
+        <div class="field">
+          <input type="text" name="fullname" placeholder="Full Name" autocomplete="name">
+        </div>
+        <div class="field">
+          <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel">
+        </div>
+        <button class="book-btn" type="submit">BOOK A TABLE</button>
+      </form>
+    </section>
+
+    <!-- Get in touch column -->
+    <section class="touch">
+      <h2>GET IN TOUCH</h2>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e2a713" stroke-width="1.8"><path d="M12 21.5S4.5 15.4 4.5 9.8a7.5 7.5 0 0 1 15 0c0 5.6-7.5 11.7-7.5 11.7z"/><circle cx="12" cy="9.8" r="2.7"/></svg>
+        <div><h3>ADDRESS</h3><p>[Address]</p></div>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e2a713" stroke-width="1.8" stroke-linecap="round"><path d="M5 3.8h3.4l1.7 4.4-2.3 1.7a13.6 13.6 0 0 0 6.3 6.3l1.7-2.3 4.4 1.7v3.4a1.9 1.9 0 0 1-2.1 1.9C10.4 20.3 3.7 13.6 3.1 5.9A1.9 1.9 0 0 1 5 3.8z"/></svg>
+        <div><h3>PHONE</h3><p>[Phone]</p></div>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e2a713" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></svg>
+        <div><h3>OPENING HOURS</h3><p>Mon - Sun: 11:00 AM - 11:00 PM</p></div>
+      </div>
+      <img class="map" src="assets/map.jpg" alt="Stylised map showing the restaurant location">
+    </section>
+  </div>
+</main>
+
+<!-- Darkest teal footer strip -->
+<footer class="contact-footer">
+  <div class="cols">
+    <span class="brand">RESTAURANT<br>NAME</span>
+    <span class="socials dark">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Twitter">x</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="TikTok">tk</a>
+    </span>
+    <nav>
+      <a href="#">FAQs</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Careers</a>
+    </nav>
+  </div>
+  <p class="fine">Fresh spices, honest cooking, every day.</p>
+  <div class="credit">Crafted by ABIZ Global Services</div>
+</footer>
+
+</body>
+</html>

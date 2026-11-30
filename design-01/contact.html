@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact and Reservations - RESTAURANT NAME</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Light header: crest ornaments around the brand name, Reservations underlined, maroon Order Online -->
+<header class="hdr-light">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <svg class="crest" width="30" height="26" viewBox="0 0 34 30" fill="#8a6a2f" aria-hidden="true"><path d="M17 1l2.4 4.6L24 3l-1.2 6.2H11.2L10 3l4.6 2.6L17 1zM11 12h12l-1 9.4c0 1.8-2.2 3.1-5 3.1s-5-1.3-5-3.1L11 12zm-1 14.4h14V29H10z"/></svg>
+      <span>
+        <span class="brand-name" style="color:#8a6a2f">RESTAURANT NAME</span>
+        <span class="brand-sub" style="display:block">Royal Desi Heritage</span>
+      </span>
+      <svg class="crest" width="30" height="26" viewBox="0 0 34 30" fill="#8a6a2f" aria-hidden="true"><path d="M17 1l2.4 4.6L24 3l-1.2 6.2H11.2L10 3l4.6 2.6L17 1zM11 12h12l-1 9.4c0 1.8-2.2 3.1-5 3.1s-5-1.3-5-3.1L11 12zm-1 14.4h14V29H10z"/></svg>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Gallery</a>
+      <a href="contact.html" class="active">Reservations</a>
+      <a href="contact.html">Contact &amp; Location</a>
+      <a class="btn btn-maroon" href="menu.html">Order Online</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-tag"><span>Page 6: Contact &amp; Table Reservation</span></div>
+  <h1 class="contact-title">CONTACT &amp; RESERVATIONS</h1>
+  <div class="flourish-line" aria-hidden="true"><span class="l"></span><span style="color:var(--gold)">&#10022;</span><span class="r"></span></div>
+
+  <div class="contact-grid">
+    <!-- Reserve a Table form -->
+    <section class="contact-card">
+      <h2 class="center">RESERVE A TABLE</h2>
+      <form action="#" onsubmit="return false">
+        <div class="form-2col">
+          <div class="field"><input type="text" placeholder="Full Name" aria-label="Full Name"></div>
+          <div class="field"><input type="tel" placeholder="Phone Number" aria-label="Phone Number"></div>
+          <div class="field"><input type="text" placeholder="Date" aria-label="Date"></div>
+          <div class="field">
+            <select aria-label="Time"><option>Time</option><option>12:00 PM</option><option>3:00 PM</option><option>6:00 PM</option><option>9:00 PM</option></select>
+          </div>
+          <div class="field">
+            <select aria-label="Time"><option>Time</option><option>12:00 PM</option><option>3:00 PM</option><option>6:00 PM</option><option>9:00 PM</option></select>
+          </div>
+          <div class="field">
+            <select aria-label="Number of Guests"><option>Number of Guests</option><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Guests</option></select>
+          </div>
+        </div>
+        <div class="field"><textarea placeholder="Special Requests / Notes" aria-label="Special Requests / Notes"></textarea></div>
+        <button class="btn-reserve" type="submit">RESERVE TABLE</button>
+      </form>
+    </section>
+
+    <!-- Contact info and map -->
+    <section class="contact-card">
+      <div class="info-layout">
+        <div>
+          <h2>CONTACT INFO</h2>
+          <div class="info-item">
+            <svg class="ic" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <div><div class="t">Address</div><div class="v">[Address]</div></div>
+          </div>
+          <div class="info-item">
+            <svg class="ic" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <div><div class="t">Phone</div><div class="v">[Phone]</div></div>
+          </div>
+          <div class="info-item">
+            <svg class="ic" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <div><div class="t">Email</div><div class="v">contact@restaurantname.com</div></div>
+          </div>
+          <div class="hours-box">
+            <h3>OPENING HOURS</h3>
+            <p><span class="d">Mon - Fri:</span> &nbsp;12:00 PM - 10:00 PM</p>
+            <p><span class="d">Sat - Sun:</span> &nbsp;11:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+        <div class="map-img">
+          <img src="assets/contact-map.jpg" alt="Stylised street map with the restaurant location pinned">
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- Footer band: policy links left, socials center, copyright right -->
+<footer class="footer-links-band">
+  <div class="band">
+    <nav class="links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">FAQ</a>
+    </nav>
+    <div class="socials">
+      <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3l7.1 9.5L4.4 21h2.4l5.3-6.2 4.1 6.2H20l-7.4-9.9L18.9 3h-2.4l-4.6 5.4L8.1 3H4z"/></svg></a>
+    </div>
+    <span>&#169; 2024 RESTAURANT NAME. ALL RIGHTS RESERVED.</span>
+    <p class="credit-line">Crafted by ABIZ Global Services</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Checkout - RESTAURANT NAME</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header: gold-bordered maroon band, brand name with ROYAL DESI HERITAGE subtitle, cart badge 2 -->
+<header class="hdr-framed">
+  <div class="band">
+    <div class="hdr-in">
+      <a class="brand" href="index.html" style="flex-direction:column;align-items:flex-start;gap:0">
+        <span class="brand-name">RESTAURANT NAME</span>
+        <span class="brand-sub">Royal Desi Heritage</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+        <a class="cart-link" href="cart.html" aria-label="Cart, 2 items">
+          <svg width="27" height="27" viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.9.9-1.9 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.9.9-1.9 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 13h9.5c.8 0 1.4-.4 1.7-1L21 6H5.2L4.3 3H1v2h2l3.6 7.6L5.2 16c-.2.3-.3.6-.3 1 0 1.1.9 2 2 2h12v-2H7.4l.9-1.7c.2.1.5.3.9.3z" transform="scale(0.92)"/></svg>
+          <span class="cart-badge">2</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- Steps: Cart done, Checkout active, Confirmation -->
+  <div class="steps">
+    <span class="done">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="#8a6a2f" style="vertical-align:-3px"><path d="M7 18c-1.1 0-1.9.9-1.9 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.9.9-1.9 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 13h9.5c.8 0 1.4-.4 1.7-1L21 6H5.2L4.3 3H1v2h2l3.6 7.6L5.2 16c-.2.3-.3.6-.3 1 0 1.1.9 2 2 2h12v-2H7.4l.9-1.7c.2.1.5.3.9.3z" transform="scale(0.92)"/></svg>
+      Cart (&#10003;)
+    </span>
+    <span class="rule"></span>
+    <span class="active"><span class="step-n">02</span>Checkout (Active)</span>
+    <span class="rule"></span>
+    <span><span class="step-n">03</span>Confirmation</span>
+  </div>
+
+  <h1 class="checkout-title">Secure Checkout</h1>
+
+  <div class="checkout-grid">
+    <!-- Order Summary panel -->
+    <section class="panel">
+      <h2>Order Summary</h2>
+      <div class="cart-item">
+        <img src="assets/cart-karahi.jpg" alt="Chicken Karahi">
+        <div><div class="nm">Chicken Karahi</div><div class="qt">Qty: 1</div></div>
+        <span class="pr">Rs 1,450</span>
+      </div>
+      <div class="cart-item">
+        <img src="assets/cart-kabab.jpg" alt="Seekh Kabab">
+        <div><div class="nm">Seekh Kabab</div><div class="qt">Qty: 1</div></div>
+        <span class="pr">Rs 650</span>
+      </div>
+      <form class="promo" action="#" onsubmit="return false">
+        <input type="text" placeholder="Promo Code" aria-label="Promo Code">
+        <button class="btn-apply" type="submit">Apply</button>
+      </form>
+      <div class="totals">
+        <div class="trow"><span>Subtotal:</span><span>Rs 2,100</span></div>
+        <div class="trow"><span>Delivery:</span><span>Rs 150</span></div>
+        <div class="trow grand"><span>Total:</span><span>Rs 2,250</span></div>
+      </div>
+    </section>
+
+    <!-- Delivery Details panel -->
+    <section class="panel">
+      <h2>Delivery Details</h2>
+      <form action="#" onsubmit="return false">
+        <div class="field">
+          <label for="fname">Full Name</label>
+          <input type="text" id="fname" placeholder="e.g., Ahmad Ali">
+        </div>
+        <div class="field">
+          <label for="addr">Delivery Address</label>
+          <textarea id="addr"></textarea>
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="field">
+          <label>Payment Method</label>
+          <div class="pay-row">
+            <label><input type="radio" name="pay" checked> Cash on Delivery
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="#5c2a35"><path d="M21 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-9 8.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zM4.5 9.8A1.8 1.8 0 0 1 6.3 8h.2v3.5H6.3A1.8 1.8 0 0 1 4.5 9.8zm13.2 6.4a1.8 1.8 0 0 1-1.8-1.7v-.2h3.5v.2a1.8 1.8 0 0 1-1.7 1.7z" transform="scale(0.95)"/></svg>
+            </label>
+            <label><input type="radio" name="pay"> Credit/Debit Card
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="#5c2a35"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 14H4v-6h16v6zM4 8h16v2H4z"/></svg>
+            </label>
+          </div>
+        </div>
+        <button class="btn-place" type="submit">Place Order (Rs 2,250)</button>
+      </form>
+    </section>
+  </div>
+</div>
+
+<!-- Footer band -->
+<footer class="footer-band">
+  <div class="band">
+    <p>Privacy Policy &nbsp;|&nbsp; Terms &amp; Conditions</p>
+    <p>&#169; 2024 RESTAURANT NAME - Royal Desi Heritage. All rights reserved.</p>
+    <p class="credit-line">Crafted by ABIZ Global Services</p>
+  </div>
+</footer>
+
+</body>
+</html>
