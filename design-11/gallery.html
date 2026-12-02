@@ -80,8 +80,8 @@
       <div class="g-strip" aria-label="More photos, swipe to browse">
         <img src="assets/about-chef.jpg" alt="Chef preparing food in the kitchen">
         <img src="assets/about-collage.jpg" alt="A spread of dishes on a table">
-        <img src="assets/about-courtyard.jpg" alt="The dining area">
-        <img src="assets/about-spices.jpg" alt="Fresh spices and ingredients">
+        <img src="assets/gallery-grill.jpg" alt="Skewers grilling over open flames">
+        <img src="assets/gallery-pizza.jpg" alt="Pizza fresh from the oven">
       </div>
     </div>
   </section>
@@ -90,7 +90,7 @@
     <div class="wrap">
       <div class="gal-grid">
         <figure class="gal-item" data-cat="deals"><img src="assets/mutton-karahi.jpg" alt="Karahi Feast deal"><figcaption><span>Deals</span>Karahi Feast</figcaption></figure>
-        <figure class="gal-item" data-cat="deals"><img src="assets/hero-pizza.jpg" alt="Pizza Party deal"><figcaption><span>Deals</span>Pizza Party</figcaption></figure>
+        <figure class="gal-item" data-cat="deals"><img src="assets/pizza-tight.jpg" alt="Pizza Party deal"><figcaption><span>Deals</span>Pizza Party</figcaption></figure>
         <figure class="gal-item" data-cat="deals"><img src="assets/seekh-kabab.jpg" alt="BBQ Platter deal"><figcaption><span>Deals</span>BBQ Platter</figcaption></figure>
         <figure class="gal-item" data-cat="food"><img src="assets/daal-fry.jpg" alt="Daal Fry"><figcaption><span>Food</span>Daal Fry</figcaption></figure>
         <figure class="gal-item" data-cat="inside"><img src="assets/about-chef.jpg" alt="Chef in the kitchen"><figcaption><span>Inside</span>In the Kitchen</figcaption></figure>
@@ -114,6 +114,16 @@
       </div>
     </div>
   </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <figure class="lb-fig">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close photo viewer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
 </main>
 <script>
 function filterGal(cat,btn){
@@ -123,6 +133,48 @@ function filterGal(cat,btn){
   document.querySelectorAll('.chip-bar .chip').forEach(function(c){c.classList.remove('on');});
   if(btn)btn.classList.add('on');
 }
+/* Lightbox: click or Enter/Space on a photo opens it large; Esc, backdrop
+   tap or the close button closes it; arrows move through visible photos. */
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.gal-item'));
+  var lb=document.getElementById('lightbox'), img=document.getElementById('lbImg'),
+      capEl=document.getElementById('lbCap'), lastFocus=null, view=[], idx=0;
+  function visibleItems(){return items.filter(function(f){return f.style.display!=='none';});}
+  function show(){
+    var im=view[idx].querySelector('img'), cap=view[idx].querySelector('figcaption');
+    img.src=im.getAttribute('src'); img.alt=im.alt;
+    capEl.innerHTML=cap?cap.innerHTML:'';
+  }
+  function openLB(f){
+    view=visibleItems(); idx=Math.max(0,view.indexOf(f));
+    lastFocus=document.activeElement;
+    show();
+    lb.hidden=false; document.body.style.overflow='hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function closeLB(){
+    lb.hidden=true; document.body.style.overflow='';
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  function nav(d){idx=(idx+d+view.length)%view.length; show();}
+  items.forEach(function(f){
+    var cap=f.querySelector('figcaption');
+    f.setAttribute('tabindex','0'); f.setAttribute('role','button');
+    f.setAttribute('aria-label','Enlarge photo: '+(cap?cap.textContent.trim():'Photo'));
+    f.addEventListener('click',function(){openLB(f);});
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(f);}});
+  });
+  document.getElementById('lbClose').addEventListener('click',closeLB);
+  document.getElementById('lbPrev').addEventListener('click',function(){nav(-1);});
+  document.getElementById('lbNext').addEventListener('click',function(){nav(1);});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLB();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')closeLB();
+    else if(e.key==='ArrowLeft')nav(-1);
+    else if(e.key==='ArrowRight')nav(1);
+  });
+})();
 </script>
 
 <!--FOOTER-->

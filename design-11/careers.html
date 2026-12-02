@@ -114,10 +114,11 @@
 
       <div class="form-box" id="apply" style="margin-top:26px;scroll-margin-top:110px">
         <h2>Apply <span>Now</span></h2>
+        <p class="req-note">Fields marked <span class="req">*</span> are required.</p>
         <form onsubmit="document.getElementById('jobConfirm').style.display='block';return false;">
           <div class="two-col">
-            <div class="field"><label for="j-name">Full Name</label><input id="j-name" type="text" placeholder="Your name" required></div>
-            <div class="field"><label for="j-phone">Phone Number</label><input id="j-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
+            <div class="field"><label for="j-name">Full Name <span class="req">*</span></label><input id="j-name" type="text" placeholder="Your name" required></div>
+            <div class="field"><label for="j-phone">Phone Number <span class="req">*</span></label><input id="j-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
           </div>
           <div class="field"><label for="j-role">Position</label>
             <select id="j-role">

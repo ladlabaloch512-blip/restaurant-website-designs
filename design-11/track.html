@@ -54,9 +54,10 @@
       <div class="cart-layout">
         <div class="form-box">
           <h2>Find Your <span>Order</span></h2>
-          <form onsubmit="document.getElementById('trackResult').style.display='block';document.getElementById('trackResult').scrollIntoView({behavior:'smooth',block:'nearest'});return false;">
-            <div class="field"><label for="t-order">Order Number</label><input id="t-order" type="text" placeholder="e.g. ORD-0000" required></div>
-            <div class="field"><label for="t-phone">Phone Number</label><input id="t-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
+          <p class="req-note">Fields marked <span class="req">*</span> are required.</p>
+          <form onsubmit="document.getElementById('trackResult').style.display='block';document.getElementById('trackSummary').style.display='block';document.getElementById('trackEmpty').style.display='none';document.getElementById('trackResult').scrollIntoView({behavior:'smooth',block:'nearest'});return false;">
+            <div class="field"><label for="t-order">Order Number <span class="req">*</span></label><input id="t-order" type="text" placeholder="e.g. ORD-0000" required></div>
+            <div class="field"><label for="t-phone">Phone Number <span class="req">*</span></label><input id="t-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
             <button class="btn btn-red" type="submit" style="width:100%;justify-content:center">Track Order</button>
           </form>
 
@@ -73,7 +74,11 @@
         </div>
 
         <div>
-          <div class="summary-box">
+          <div class="empty-state" id="trackEmpty">
+            <h3>No Order Loaded Yet</h3>
+            <p>Enter your order number and phone number, and your order details will appear here.</p>
+          </div>
+          <div class="summary-box" id="trackSummary" style="display:none">
             <h2>Order Summary</h2>
             <div class="sum-row"><span>Special Pizza × 1</span><span>Rs 1,299</span></div>
             <div class="sum-row"><span>Chicken Tikka × 2</span><span>Rs 1,100</span></div>

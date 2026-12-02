@@ -544,3 +544,49 @@ section{padding:64px 0}
   .menu-cat .card .desc{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;line-height:20px;max-height:20px;flex:none}
   .menu-cat .card h3{font-size:16px}
 }
+
+/* ================= UI/UX Fixes Round 2 (2026-12-02, per Design-11-UIUX-Analysis-Round-2) ================= */
+/* R2-F2: Popular is a fixed set of 4: four across on desktop, two below, one on phones */
+@media (min-width:1200px){
+  .grid.grid-pop{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:1199px){
+  .grid.grid-pop{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .grid.grid-pop{grid-template-columns:1fr}
+}
+/* R2-F3: Deals sections hold 2 cards; widen them to fill the desktop row */
+.deal-grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:820px){
+  .deal-grid-2{grid-template-columns:1fr}
+}
+/* R2-F9: Branches map banner: pin sits fully inside the frame at desktop widths */
+@media (min-width:821px){
+  .map-block img.map-pin-fix{object-position:center 30%}
+}
+/* R2-F6: Gallery lightbox */
+.gal-item{cursor:pointer}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(24,18,10,.93);display:flex;align-items:center;justify-content:center;padding:20px}
+.lightbox[hidden]{display:none}
+.lb-fig{text-align:center;max-width:min(94vw,980px)}
+.lb-fig img{max-width:100%;max-height:76vh;margin:0 auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.lb-fig figcaption{color:#fff;font-weight:700;font-size:16px;margin-top:14px}
+.lb-fig figcaption span{display:block;color:var(--yellow);font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:3px}
+.lb-btn{position:absolute;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.lb-btn:hover{background:var(--yellow)}
+.lb-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.lb-close{top:16px;right:16px}
+.lb-prev{left:16px;top:50%;transform:translateY(-50%)}
+.lb-next{right:16px;top:50%;transform:translateY(-50%)}
+@media (max-width:560px){
+  .lb-prev{left:8px}
+  .lb-next{right:8px}
+}
+/* R2-F8: tappable star rating input (none selected by default) */
+.star-input{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.star-btn{background:none;border:0;padding:5px;cursor:pointer;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px}
+.star-btn svg{width:30px;height:30px;fill:#e8dcc2;stroke:#d9c48f;stroke-width:1}
+.star-btn:hover svg{fill:var(--yellow-soft)}
+.star-btn.on svg{fill:var(--yellow);stroke:#d9a400}
+.star-label{font-weight:700;font-size:14.5px;margin-left:8px}

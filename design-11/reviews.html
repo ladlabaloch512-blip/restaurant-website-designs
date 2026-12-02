@@ -71,9 +71,10 @@
 
       <div class="form-box" style="margin-top:22px">
         <h2>Share Your <span>Experience</span></h2>
-        <form onsubmit="document.getElementById('revConfirm').style.display='block';return false;">
+        <p class="req-note">Fields marked <span class="req">*</span> are required.</p>
+        <form onsubmit="return reviewSubmit();">
           <div class="two-col">
-            <div class="field"><label for="rv-name">Your Name</label><input id="rv-name" type="text" placeholder="Your name" required></div>
+            <div class="field"><label for="rv-name">Your Name <span class="req">*</span></label><input id="rv-name" type="text" placeholder="Your name" required></div>
             <div class="field"><label for="rv-dish">What Did You Order?</label>
               <select id="rv-dish">
                 <option>Chicken Karahi</option><option>Mutton Karahi</option><option>Special Pizza</option>
@@ -83,16 +84,42 @@
               </select>
             </div>
           </div>
-          <div class="field"><label for="rv-rating">Your Rating</label>
-            <select id="rv-rating">
-              <option>5 — Excellent</option><option>4 — Good</option><option>3 — Average</option>
-              <option>2 — Below Average</option><option>1 — Poor</option>
-            </select>
+          <div class="field"><label id="rv-rating-label">Your Rating <span class="req">*</span></label>
+            <div class="star-input" id="starInput" role="radiogroup" aria-labelledby="rv-rating-label">
+              <button type="button" class="star-btn" data-val="1" role="radio" aria-checked="false" aria-label="1 — Poor"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></button>
+              <button type="button" class="star-btn" data-val="2" role="radio" aria-checked="false" aria-label="2 — Below Average"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></button>
+              <button type="button" class="star-btn" data-val="3" role="radio" aria-checked="false" aria-label="3 — Average"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></button>
+              <button type="button" class="star-btn" data-val="4" role="radio" aria-checked="false" aria-label="4 — Good"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></button>
+              <button type="button" class="star-btn" data-val="5" role="radio" aria-checked="false" aria-label="5 — Excellent"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></button>
+              <span class="star-label" id="starLabel"></span>
+            </div>
+            <p class="err" id="err-rating">Please choose a rating.</p>
           </div>
-          <div class="field"><label for="rv-text">Your Review</label><textarea id="rv-text" rows="4" placeholder="How was the food, the service, the delivery?" required></textarea></div>
+          <div class="field"><label for="rv-text">Your Review <span class="req">*</span></label><textarea id="rv-text" rows="4" placeholder="How was the food, the service, the delivery?" required></textarea></div>
           <button class="btn btn-red" type="submit">Submit Review</button>
           <p class="confirm" id="revConfirm">Thank you! Your review has been received. This is a front-end demo, reviews go live with the full site launch.</p>
         </form>
+        <script>
+        var ratingVal=0;
+        var ratingLabels=['','1 — Poor','2 — Below Average','3 — Average','4 — Good','5 — Excellent'];
+        document.querySelectorAll('#starInput .star-btn').forEach(function(b){
+          b.addEventListener('click',function(){
+            ratingVal=parseInt(b.getAttribute('data-val'),10);
+            document.querySelectorAll('#starInput .star-btn').forEach(function(x){
+              var v=parseInt(x.getAttribute('data-val'),10);
+              x.classList.toggle('on',v<=ratingVal);
+              x.setAttribute('aria-checked',v===ratingVal?'true':'false');
+            });
+            document.getElementById('starLabel').textContent=ratingLabels[ratingVal];
+            document.getElementById('err-rating').classList.remove('show');
+          });
+        });
+        function reviewSubmit(){
+          if(!ratingVal){document.getElementById('err-rating').classList.add('show');return false;}
+          document.getElementById('revConfirm').style.display='block';
+          return false;
+        }
+        </script>
       </div>
     </div>
   </section>
