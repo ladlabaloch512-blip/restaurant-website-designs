@@ -12,7 +12,7 @@
   <div class="wrap">
     <div class="tb-left">Hot, Fresh &amp; Full of Flavour — <b>Dine In · Take Away · Delivery</b></div>
     <div class="tb-right">
-      <a href="contact.html">Call: [Phone]</a>
+      <a class="tb-call" href="tel:[Phone]">Call: [Phone]</a>
       <a href="contact.html">Book a Table</a>
       <a href="about.html">Our Story</a>
     </div>
@@ -34,7 +34,7 @@
     <a class="cart-btn" href="cart.html">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
       Cart
-      <span class="cart-count">3</span>
+      <span class="cart-count">4</span>
     </a>
   </div>
 </header>
@@ -105,10 +105,6 @@
             </div>
           </div>
           <p class="empty-note" id="emptyNote">Your cart is empty. <a href="menu.html" style="color:var(--red)">Browse the menu</a> to add something tasty.</p>
-          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
-            <a class="btn btn-outline" href="menu.html">Continue Ordering</a>
-            <a class="btn btn-yellow" href="deals.html">See Deals</a>
-          </div>
         </div>
 
         <div class="summary-box">
@@ -117,11 +113,18 @@
           <div class="sum-row"><span>Delivery</span><span id="deliveryFee">Rs 150</span></div>
           <div class="sum-row total"><span>Total</span><span id="grandTotal">Rs 2,799</span></div>
 
-          <form class="checkout-form" action="confirmation.html" method="get" onsubmit="window.location.href='confirmation.html';return false;">
+          <form class="checkout-form" action="confirmation.html" method="get" onsubmit="return checkoutSubmit()">
             <h3>Checkout Details</h3>
-            <div class="field"><label for="co-name">Full Name</label><input id="co-name" type="text" placeholder="Your name" required></div>
-            <div class="field"><label for="co-phone">Phone Number</label><input id="co-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
-            <div class="field"><label for="co-address">Delivery Address</label><textarea id="co-address" rows="2" placeholder="House, street, area"></textarea></div>
+            <div class="field"><label>Order Type <span class="req">*</span></label>
+              <div class="seg" role="radiogroup" aria-label="Order type">
+                <button type="button" class="seg-btn on" data-type="delivery" aria-pressed="true">Delivery</button>
+                <button type="button" class="seg-btn" data-type="takeaway" aria-pressed="false">Take Away</button>
+                <button type="button" class="seg-btn" data-type="dinein" aria-pressed="false">Dine In</button>
+              </div>
+            </div>
+            <div class="field"><label for="co-name">Full Name <span class="req">*</span></label><input id="co-name" type="text" placeholder="Your name"><p class="err" id="err-name">Please enter your full name.</p></div>
+            <div class="field"><label for="co-phone">Phone Number <span class="req">*</span></label><input id="co-phone" type="tel" placeholder="03XX XXXXXXX"><p class="err" id="err-phone">Please enter your phone number.</p></div>
+            <div class="field" id="addrField"><label for="co-address">Delivery Address <span class="req">*</span></label><textarea id="co-address" rows="2" placeholder="House, street, area"></textarea><p class="err" id="err-address">Please enter your delivery address.</p></div>
             <div class="field"><label for="co-pay">Payment Method</label>
               <select id="co-pay">
                 <option>Cash on Delivery</option>
@@ -129,28 +132,64 @@
                 <option>Pay at Counter (Take Away)</option>
               </select>
             </div>
+            <p class="req-note">Fields marked <span class="req">*</span> are required.</p>
             <button class="btn btn-red" type="submit" style="width:100%;justify-content:center">Place Order</button>
           </form>
         </div>
+      </div>
+      <div class="cart-strip">
+        <a class="btn btn-outline" href="menu.html">Continue Ordering</a>
+        <a class="btn btn-yellow" href="deals.html">See Deals</a>
       </div>
     </div>
   </section>
 </main>
 <script>
 function fmt(n){return 'Rs '+n.toLocaleString('en-US');}
+var orderType='delivery';
 function recalc(){
-  var items=document.querySelectorAll('.cart-item'), sub=0;
+  var items=document.querySelectorAll('.cart-item'), sub=0, count=0;
   items.forEach(function(it){
     var q=parseInt(it.querySelector('.qty').textContent,10), p=parseInt(it.getAttribute('data-price'),10);
-    sub+=q*p;
+    sub+=q*p; count+=q;
     it.querySelector('.line-total').textContent=fmt(q*p);
   });
-  var del=items.length?150:0;
+  var del=(items.length&&orderType==='delivery')?150:0;
   document.getElementById('subTotal').textContent=fmt(sub);
-  document.getElementById('deliveryFee').textContent=items.length?fmt(del):'Rs 0';
+  document.getElementById('deliveryFee').textContent=fmt(del);
   document.getElementById('grandTotal').textContent=fmt(sub+del);
   document.getElementById('emptyNote').style.display=items.length?'none':'block';
+  var badge=document.querySelector('.cart-count');
+  if(badge)badge.textContent=count;
 }
+function setOrderType(t){
+  orderType=t;
+  document.querySelectorAll('.seg-btn').forEach(function(b){
+    var on=b.getAttribute('data-type')===t;
+    b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false');
+  });
+  document.getElementById('addrField').style.display=(t==='delivery')?'block':'none';
+  recalc();
+}
+document.querySelectorAll('.seg-btn').forEach(function(b){
+  b.addEventListener('click',function(){setOrderType(b.getAttribute('data-type'));});
+});
+function checkoutSubmit(){
+  var ok=true, first=null;
+  function check(id,errId,valid){
+    var e=document.getElementById(errId);
+    e.classList.toggle('show',!valid);
+    if(!valid){ok=false; if(!first)first=document.getElementById(id);}
+  }
+  check('co-name','err-name',document.getElementById('co-name').value.trim().length>0);
+  check('co-phone','err-phone',document.getElementById('co-phone').value.replace(/\D/g,'').length>=10);
+  if(orderType==='delivery')check('co-address','err-address',document.getElementById('co-address').value.trim().length>0);
+  else document.getElementById('err-address').classList.remove('show');
+  if(!ok){if(first)first.focus(); return false;}
+  window.location.href='confirmation.html';
+  return false;
+}
+recalc();
 function stepCart(btn,dir){
   var q=btn.parentNode.querySelector('.qty'), v=parseInt(q.textContent,10)+dir;
   if(v<1)v=1; if(v>20)v=20;

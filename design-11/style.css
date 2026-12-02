@@ -51,7 +51,7 @@ section{padding:64px 0}
 .logo-text{font-family:"Arial Black",Arial,sans-serif;font-size:19px;line-height:1.05;text-transform:uppercase}
 .logo-text small{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:10.5px;letter-spacing:3.5px;color:var(--red)}
 .main-nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-.main-nav a{font-weight:700;font-size:15px;padding:9px 15px;border-radius:999px;color:var(--ink)}
+.main-nav a{font-weight:700;font-size:15px;padding:12px 16px;border-radius:999px;color:var(--ink)}
 .main-nav a:hover{background:var(--yellow-soft)}
 .main-nav a.active{background:var(--red);color:#fff}
 .cart-btn{position:relative;background:var(--yellow);color:var(--ink);font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;flex-shrink:0}
@@ -91,7 +91,7 @@ section{padding:64px 0}
 .cat-tile small{color:var(--red);font-weight:700;font-size:12.5px}
 
 /* ---------- Product cards ---------- */
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,300px));justify-content:start;gap:22px}
 .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(29,29,27,.07);display:flex;flex-direction:column;border:1px solid var(--line)}
 .card:hover{box-shadow:var(--shadow)}
 .card .ph{position:relative}
@@ -104,14 +104,14 @@ section{padding:64px 0}
 .card .row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
 .price{font-family:"Arial Black",Arial,sans-serif;color:var(--red);font-size:18px}
 .price small{font-family:Arial,sans-serif;font-weight:700;font-size:12px;color:var(--muted)}
-.add-btn{background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+.add-btn{background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
 .add-btn:hover{background:var(--ink)}
 
 /* ---------- Deals band ---------- */
 .deals{background:var(--red);color:#fff;position:relative}
 .deals .sec-head h2{color:#fff}
 .deals .sec-head h2 span{color:var(--yellow)}
-.deals .sec-head p{color:#ffd9de}
+.deals .sec-head p{color:#ffffff}
 .deals .sec-head .kicker{background:#fff;color:var(--red)}
 .deal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .deal{background:#fff;color:var(--ink);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
@@ -144,22 +144,22 @@ section{padding:64px 0}
 .page-hero{background:var(--red);color:#fff;text-align:center;padding:52px 0 58px;position:relative;overflow:hidden}
 .page-hero h1{font-size:42px;text-transform:uppercase}
 .page-hero h1 span{color:var(--yellow)}
-.page-hero p{color:#ffd9de;margin-top:10px;font-size:16.5px}
-.crumbs{font-size:13.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;color:var(--yellow)}
-.crumbs a:hover{color:#fff}
+.page-hero p{color:#ffffff;margin-top:10px;font-size:16.5px}
+.crumbs{font-size:13.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;color:#ffffff}
+.crumbs a:hover{color:var(--yellow)}
 
 /* ---------- Menu page ---------- */
 .chip-bar{position:sticky;top:79px;z-index:40;background:var(--cream);padding:14px 0;border-bottom:1px solid var(--line)}
 .chips{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;background:#fff;border:2px solid var(--line);font-weight:700;font-size:14.5px;padding:9px 20px;border-radius:999px}
+.chip{flex:0 0 auto;background:#fff;border:2px solid var(--line);font-weight:700;font-size:14.5px;padding:12px 20px;border-radius:999px}
 .chip:hover{border-color:var(--red);color:var(--red)}
 .chip.on{background:var(--red);border-color:var(--red);color:#fff}
 .menu-cat{padding:44px 0 6px;scroll-margin-top:150px}
 .menu-cat-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
 .menu-cat-head h2{font-size:27px;text-transform:uppercase}
 .menu-cat-head h2 span{color:var(--red)}
-.menu-cat-head .from{margin-left:auto;font-weight:700;color:var(--muted);font-size:14px}
+.menu-cat-head .from{margin-left:14px;font-weight:700;color:var(--muted);font-size:14px}
 .menu-cat-head .from b{color:var(--red)}
 
 /* ---------- Dish page ---------- */
@@ -194,10 +194,10 @@ section{padding:64px 0}
 .cart-item h3{font-size:16px;font-family:Arial,sans-serif;font-weight:700}
 .cart-item .unit{color:var(--muted);font-size:13.5px}
 .cart-item .line-total{font-family:"Arial Black",Arial,sans-serif;color:var(--red);font-size:16.5px;text-align:right}
-.cart-item .stepper button{min-height:38px;width:38px;font-size:18px}
+.cart-item .stepper button{min-height:44px;width:44px;font-size:18px}
 .cart-item .stepper .qty{min-width:30px;font-size:15px}
 .item-actions{display:flex;align-items:center;gap:12px;margin-top:8px}
-.trash-btn{background:none;border:0;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700}
+.trash-btn{background:none;border:0;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;padding:10px 6px}
 .trash-btn:hover{color:var(--red)}
 .trash-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .sum-row{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
@@ -246,14 +246,14 @@ section{padding:64px 0}
 .site-footer .logo-text{color:#fff}
 .footer-about{color:#bdb6a6;font-size:14.5px;margin:14px 0 18px;max-width:300px}
 .socials{display:flex;gap:10px}
-.socials a{width:40px;height:40px;border-radius:50%;background:#2c2c29;color:#fff;display:flex;align-items:center;justify-content:center}
+.socials a{width:44px;height:44px;border-radius:50%;background:#2c2c29;color:#fff;display:flex;align-items:center;justify-content:center}
 .socials a:hover{background:var(--red)}
 .socials svg{width:18px;height:18px;fill:#fff}
 .site-footer h4{font-family:"Arial Black",Arial,sans-serif;color:#fff;font-size:15.5px;text-transform:uppercase;margin-bottom:16px}
 .site-footer h4 span{color:var(--yellow)}
 .f-links{list-style:none}
-.f-links li{margin-bottom:10px}
-.f-links a{color:#bdb6a6;font-size:14.5px}
+.f-links li{margin-bottom:4px}
+.f-links a{color:#bdb6a6;font-size:14.5px;display:block;padding:6px 0}
 .f-links a:hover{color:var(--yellow)}
 .f-contact{list-style:none;color:#bdb6a6;font-size:14.5px}
 .f-contact li{margin-bottom:12px}
@@ -278,7 +278,6 @@ section{padding:64px 0}
   .main-nav a{flex:0 0 auto}
   .cart-btn{margin-left:auto}
   .hero .wrap{grid-template-columns:1fr;padding-top:40px}
-  .hero-visual{order:-1}
   .hero-visual .plate{max-width:320px}
   .price-burst{width:96px;height:96px}
   .visit .wrap,.dish-layout,.about-layout,.contact-layout,.cart-layout{grid-template-columns:1fr}
@@ -296,7 +295,8 @@ section{padding:64px 0}
   .footer-main{grid-template-columns:1fr;padding:40px 0 28px}
   .hero h1{font-size:36px}
   .sec-head h2{font-size:27px}
-  .topbar .tb-right{display:none}
+  .topbar .tb-right{display:flex;gap:14px}
+  .topbar .tb-right a:not(.tb-call){display:none}
   .cart-item{grid-template-columns:70px 1fr}
   .cart-item .line-total{grid-column:2;text-align:left}
   .two-col{grid-template-columns:1fr}
@@ -474,4 +474,73 @@ section{padding:64px 0}
 @media (max-width:560px){
   .gal-grid{grid-template-columns:1fr}
   .gal-item img{height:210px}
+}
+
+/* ================= UI/UX Fixes (2026-12-02, per Design-11-UIUX-Analysis) ================= */
+/* F7: visible keyboard focus everywhere; white outline on red/dark bands */
+:focus-visible{outline:3px solid #1d1d1b;outline-offset:2px;border-radius:6px}
+.page-hero :focus-visible,.deals :focus-visible,.site-footer :focus-visible,.topbar :focus-visible,.ticker :focus-visible,.visit :focus-visible,.order-bar :focus-visible{outline-color:#fff}
+
+.menu-cat{scroll-margin-top:165px}
+/* F9: plate, burst and chip share one shrink-wrapped relative wrapper */
+.plate-wrap{position:relative;max-width:480px;margin:0 auto}
+
+/* F17: category tile price stays on one line */
+.cat-tile small{white-space:nowrap}
+/* F18: hero price tags wrap as whole units at one height */
+.hero-price{flex-wrap:wrap}
+.hero-price .tag{white-space:nowrap}
+
+/* F13/F22: required markers, inline errors, order-type segmented control */
+.req{color:var(--red)}
+.req-note{color:var(--muted);font-size:13.5px;margin:-4px 0 14px}
+.err{display:none;color:#b3001f;font-size:13px;font-weight:700;margin-top:5px}
+.err.show{display:block}
+.seg{display:flex;background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px;gap:4px}
+.seg-btn{flex:1;border:0;background:transparent;font:inherit;font-weight:700;font-size:14.5px;padding:11px 6px;min-height:44px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.seg-btn.on{background:var(--red);color:#fff}
+
+/* F24: full-width strip under the cart columns */
+.cart-strip{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* F4: dish gallery thumbnails are real buttons */
+.dish-thumbs button{padding:0;border:3px solid transparent;border-radius:12px;background:none;cursor:pointer;overflow:hidden;line-height:0}
+.dish-thumbs button.sel{border-color:var(--red)}
+.dish-thumbs button img{width:100%;height:96px;object-fit:cover}
+.dish-thumbs img{border:0}
+
+/* F1 at tablet: keep the packed auto-fill grid; F15: Popular goes 2x2 */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(240px,300px));justify-content:start}
+  .grid.grid-pop{grid-template-columns:repeat(2,1fr)}
+  .grid.grid-3{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:820px){
+  /* F5: compact sticky header (target 110px or less) */
+  .site-header .wrap{padding-top:7px;padding-bottom:7px;gap:6px}
+  .logo-mark{width:40px;height:40px;font-size:22px;border-radius:11px}
+  .logo-text{font-size:15px}
+  .logo-text small{font-size:9px;letter-spacing:2.5px}
+  .cart-btn{padding:9px 16px}
+  .chip-bar{top:100px}
+  .menu-cat{scroll-margin-top:195px}
+  .plate-wrap{max-width:320px}
+  /* F10: aspect ratios instead of fixed image heights */
+  .card .ph img{height:auto;aspect-ratio:16/10}
+  .deal>img{height:auto;aspect-ratio:16/9}
+  /* F12: dish photo capped in the stacked layout */
+  .dish-photo>img{aspect-ratio:16/10}
+  .grid.grid-3{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid.grid-pop{grid-template-columns:1fr}
+  .cat-tile small{font-size:12px}
+  /* F11: compact horizontal menu cards on phones */
+  .menu-cat .grid{grid-template-columns:1fr}
+  .menu-cat .card{flex-direction:row}
+  .menu-cat .card .ph{flex:0 0 110px}
+  .menu-cat .card .ph img{height:100%;aspect-ratio:auto}
+  .menu-cat .card .body{padding:12px 14px;gap:4px}
+  .menu-cat .card .desc{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;line-height:20px;max-height:20px;flex:none}
+  .menu-cat .card h3{font-size:16px}
 }

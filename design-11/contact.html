@@ -12,7 +12,7 @@
   <div class="wrap">
     <div class="tb-left">Hot, Fresh &amp; Full of Flavour — <b>Dine In · Take Away · Delivery</b></div>
     <div class="tb-right">
-      <a href="contact.html">Call: [Phone]</a>
+      <a class="tb-call" href="tel:[Phone]">Call: [Phone]</a>
       <a href="contact.html">Book a Table</a>
       <a href="about.html">Our Story</a>
     </div>
@@ -34,7 +34,7 @@
     <a class="cart-btn" href="cart.html">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
       Cart
-      <span class="cart-count">3</span>
+      <span class="cart-count">4</span>
     </a>
   </div>
 </header>
@@ -54,19 +54,20 @@
       <div class="contact-layout">
         <div class="form-box">
           <h2>Table <span>Reservation</span></h2>
+          <p class="req-note">Fields marked <span class="req">*</span> are required.</p>
           <form onsubmit="document.getElementById('resConfirm').style.display='block';return false;">
             <div class="two-col">
-              <div class="field"><label for="r-name">Full Name</label><input id="r-name" type="text" placeholder="Your name" required></div>
-              <div class="field"><label for="r-phone">Phone Number</label><input id="r-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
+              <div class="field"><label for="r-name">Full Name <span class="req">*</span></label><input id="r-name" type="text" placeholder="Your name" required></div>
+              <div class="field"><label for="r-phone">Phone Number <span class="req">*</span></label><input id="r-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
             </div>
             <div class="two-col">
-              <div class="field"><label for="r-date">Date</label><input id="r-date" type="date" required></div>
-              <div class="field"><label for="r-time">Time</label><input id="r-time" type="time" required></div>
+              <div class="field"><label for="r-date">Date <span class="req">*</span></label><input id="r-date" type="date" required></div>
+              <div class="field"><label for="r-time">Time <span class="req">*</span></label><input id="r-time" type="time" required></div>
             </div>
             <div class="two-col">
               <div class="field"><label for="r-guests">Guests</label>
                 <select id="r-guests">
-                  <option>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
+                  <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
                   <option>5 Guests</option><option>6 Guests</option><option>7+ Guests (Family Table)</option>
                 </select>
               </div>
@@ -103,13 +104,18 @@
             </div>
           </div>
           <div class="map-block">
-            <img src="assets/map.jpg" alt="Map showing the restaurant location area">
-            <div class="map-cap">Find us at <span>[Address]</span> — dine in, take away &amp; delivery</div>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" aria-label="Get directions on Google Maps">
+              <img src="assets/map.jpg" alt="Map showing the restaurant location area">
+              <div class="map-cap">Find us at <span>[Address]</span> — tap for directions</div>
+            </a>
           </div>
         </div>
       </div>
     </div>
   </section>
+<script>
+document.getElementById('r-date').min=new Date().toISOString().split('T')[0];
+</script>
 </main>
 
 <!--FOOTER-->
