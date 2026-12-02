@@ -69,7 +69,7 @@
           <h2>Order Items</h2>
           <div id="cartItems">
             <div class="cart-item" data-id="chicken-tikka-pizza-small" data-price="760">
-              <img src="assets/pizza-tight.jpg" alt="Chicken Tikka Pizza (Small)">
+              <img src="assets/food/pizza-chicken-tikka.jpg" alt="Chicken Tikka Pizza (Small)">
               <div>
                 <h3>Chicken Tikka Pizza (Small)</h3>
                 <div class="unit">Rs 760 each · Pizzas</div>
@@ -85,7 +85,7 @@
               <div class="line-total">Rs 760</div>
             </div>
             <div class="cart-item" data-id="zinger-burger" data-price="580">
-              <img src="assets/fw-burger-zinger.jpg" alt="Zinger Burger">
+              <img src="assets/food/burger-zinger.jpg" alt="Zinger Burger">
               <div>
                 <h3>Zinger Burger</h3>
                 <div class="unit">Rs 580 each · Burgers</div>
@@ -101,7 +101,7 @@
               <div class="line-total">Rs 1,160</div>
             </div>
             <div class="cart-item" data-id="regular-drink" data-price="95">
-              <img src="assets/cat-drinks.jpg" alt="Regular Drink">
+              <img src="assets/food/drinks.jpg" alt="Regular Drink">
               <div>
                 <h3>Regular Drink</h3>
                 <div class="unit">Rs 95 each · Just Chill</div>
@@ -355,9 +355,9 @@ else initCart();
      checkout clears the cart. Without localStorage the seed is used
      in-memory for the page view only. */
   var SEED=[
-    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizzas',img:'assets/pizza-tight.jpg',qty:1},
-    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Burgers',img:'assets/fw-burger-zinger.jpg',qty:2},
-    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Just Chill',img:'assets/cat-drinks.jpg',qty:1}
+    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizzas',img:'assets/food/pizza-chicken-tikka.jpg',qty:1},
+    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Burgers',img:'assets/food/burger-zinger.jpg',qty:2},
+    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Just Chill',img:'assets/food/drinks.jpg',qty:1}
   ];
   function deepCopy(o){return JSON.parse(JSON.stringify(o));}
   function fmtRs(n){return 'Rs '+n.toLocaleString('en-US');}

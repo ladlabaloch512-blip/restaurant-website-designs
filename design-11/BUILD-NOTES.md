@@ -208,3 +208,37 @@ All placeholder/sample content replaced with the client's real content from `cli
 **Renders.** `qa/fw-<page>-phone.png` and `fw-<page>-desktop.png` for all 17 pages plus `fw-<index|menu|dish|deals|branches>-tablet.png`, via `render_fw_d11.py` (39 renders). Viewed: Home, Menu, Dish, Deals, Branches, Gallery at phone; Home header/footer at desktop. Zero overflow everywhere; logo checked in header and footer at both widths.
 
 **Not pushed to GitHub** - left for the parent to push after Snow's review, per instructions.
+
+## Menu Purity and Photo Replacement (2026-12-02)
+
+Ordered by Snow: (1) only items from the client's printed menu PDF may appear on the site, anything else removed; (2) all food pictures replaced with good, high-quality pictures (the PDF print crops were judged poor quality).
+
+### Part A - Item purity audit
+Every sellable item, dish, deal and drink on all 17 pages was listed and compared against client-pdf/CLIENT-DETAILS.md: menu cards, Home popular items, deals band and category tiles, the Deals page, the Dish page including Pairs Well With, gallery captions, the cart seed and the Track/Confirmation summaries, the Reviews form dish options, FAQ answers, and all add-to-cart data-name/data-price attributes.
+- Items removed: NONE. The FOODWAY application round had already built the site purely from the client PDF; the audit found zero non-PDF items and zero wrong prices anywhere (visible text, data attributes and the cart seed all checked).
+- Wording corrected (1 item): Deals page Bonus Offer said "total order Rs 3,900" / "total order value of Rs 3,900". The PDF prints "Total discount Rs 3900/-", so both spots now read "total discount Rs 3,900" and "Total discount Rs 3,900, as printed on our menu."
+- Everything else matched the PDF exactly, including pizza size prices, extra topping (120/180/280/380) and mayo dip (Rs 80), deal contents and the Bonus Offer ladder.
+
+### Part B - New photo set (58 photos + 2 crops)
+All food photography was regenerated as one consistent set: professional appetising food photography, warm light, dark charcoal slate background, no text, no logos, no people. Saved under NEW filenames in assets/food/ so browsers load them fresh. Every file was PIL re-encoded to strip all AI metadata and byte-scanned clean (trainedAlgorithmicMedia / C2PA / XMP / EXIF markers: none; segment-level check confirms no metadata segments remain). Every photo was viewed before wiring; zero regenerations were needed.
+- Pizzas (18, all distinct): pizza-chicken-tikka, pizza-hot-n-spicy, pizza-chicken-lover, pizza-chicken-fajita, pizza-chicken-tandoori, pizza-vegetable, pizza-chicken-supreme, pizza-euro, pizza-black-pepper-tikka, pizza-cheeze-lover, pizza-chicken-mushroom, pizza-sausage, pizza-chicken-pepperoni, pizza-crown-crust, pizza-stuff-crust, pizza-foodway-special, pizza-chicken-extreme, pizza-behari-kebab
+- Cone/doner/wraps: cone-pizza, turkish-doner, wrap-mexican, wrap-texas-bbq (the two wraps now have distinct photos)
+- Cheezy & Crispy: pasta-alfredo, pasta-crunchy-chicken, sandwich-mexican, sandwich-euro, platter-roasted, platter-roll
+- Burgers: burger-chicken, burger-krunch, burger-fish, burger-zinger, burger-mighty, chicken-and-chips
+- Starters: cheezy-sticks, calzone-chunks, wings-oven-baked, wings-flaming, foodway-rolls
+- Salads (3 shots across the 4 salads): salad-creamy (Russian + Mix), salad-pineapple, salad-chicken
+- Sides: chicken-strips, fried-chicken, chicken-nuggets, fries (also the Combo card), hot-wing-bucket
+- Deals: chicken-broast, crispy-bucket, family-festival, combo-zinger, combo-krunch; Money Saving cards reuse pizza-vegetable (Small), pizza-chicken-fajita (Medium), pizza-chicken-supreme (Large)
+- Hero/scenes: hero-pizza (Home hero plate), drinks (Just Chill tile + Regular Drink card), kitchen, dining-area, table-spread, fresh-spices (Gallery Inside, About, Branches)
+- Dish page: main photo pizza-chicken-tikka plus two PIL crops of the same photo, pizza-tikka-close and pizza-tikka-top, as the switchable thumbnails.
+- The FOODWAY logo asset is untouched. The map graphic is untouched (not a food photo). Just Chill menu cards remain text-only, as before.
+
+### Part C - Wiring and verification
+Every img src and cart data-img across all 17 pages now points into assets/food/ (60 distinct files referenced, 0 references to the old fw-*/print-crop files remain, 0 missing files). Shared cart, drawer, animations, lightbox, accordion and checkout behaviour unchanged.
+- verify_d11.py: PASS on both copies (17 pages, 1 header, 1 footer, 0 dead, 0 missing, 0 anchors)
+- tests_ux_d11.py: 40/40 (F4 thumbnail assertions updated to the new crop filenames)
+- tests_uxr2_d11.py: 42/42 (F5/F6 filename assertions updated to the new tikka/family photos)
+- tests_mob_d11.py: 40/40
+- tests_exp_d11.py: probe healthy, no failures
+- Renders qa/pic-<menu|index|deals|dish|gallery>-<phone|desktop>.png: 0px overflow on all 10, all viewed (photo quality and framing clean; gallery lower rows look faded in the static full-page capture only because the scroll-reveal is mid-animation, the same known capture artefact, behaviour tests confirm all items reveal).
+- builds/ and github-pages/ copies identical for all site files.
