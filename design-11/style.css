@@ -727,3 +727,38 @@ body.nav-open .d-link{animation:drawerIn .35s ease both;animation-delay:calc(var
   .f-contact li{margin-bottom:8px}
   .footer-bottom{padding:14px 0}
 }
+
+/* ---------- Inline dropdowns (dd) - Inline Dropdowns round 2026-12-02 ----------
+   Designed replacement for native <select> popups: the option panel opens
+   INLINE, directly under its own field, with a smooth expand animation. */
+.dd{position:relative}
+.dd-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;background:#fff;color:var(--ink);cursor:pointer;text-align:left;transition:border-color .2s ease}
+.dd-btn:hover{border-color:#e7d5ab}
+.dd.open .dd-btn{border-color:var(--red)}
+.dd-text.is-ph{color:var(--muted)}
+.dd-chev{width:18px;height:18px;flex-shrink:0;stroke:var(--red);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s ease}
+.dd.open .dd-chev{transform:rotate(180deg)}
+.field .dd-store{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;border:0;padding:0;background:transparent}
+.dd-panel{overflow:hidden;max-height:0;opacity:0;transition:max-height .34s cubic-bezier(.4,0,.2,1),opacity .26s ease}
+.dd-panel[hidden]{display:none}
+.dd-panel.show{max-height:360px;opacity:1}
+.dd-box{margin-top:8px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 12px 26px rgba(127,0,21,.10)}
+.dd-list{max-height:248px;overflow:auto}
+.dd-opt{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;font:inherit;font-size:15px;padding:11px 12px;border-radius:8px;cursor:pointer;color:var(--ink);transition:background .18s ease}
+.dd-opt:hover{background:#fff6dd}
+.dd-opt.is-active{background:#fff0c2}
+.dd-opt.is-sel{background:#fde8ec;color:var(--red-dark);font-weight:700}
+.dd-opt.is-sel::after{content:"";width:18px;height:18px;flex-shrink:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e4002b' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Inline mini calendar (date field) */
+.cal-head{display:flex;align-items:center;justify-content:space-between;padding:2px 2px 8px}
+.cal-title{font-weight:700;font-size:15px}
+.cal-nav{width:38px;height:38px;border-radius:10px;border:2px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+.cal-nav svg{width:16px;height:16px;stroke:var(--red);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.cal-nav:disabled{opacity:.35;cursor:default}
+.cal-dow,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-dow span{text-align:center;font-size:11.5px;font-weight:700;color:var(--muted);padding:4px 0}
+.cal-day{border:0;background:none;font:inherit;font-size:14px;height:40px;border-radius:10px;cursor:pointer;color:var(--ink);transition:background .15s ease}
+.cal-day:hover:not(:disabled){background:var(--yellow-soft)}
+.cal-day:disabled{color:#c9c2b2;cursor:default}
+.cal-day.is-today{box-shadow:inset 0 0 0 2px var(--yellow);font-weight:700}
+.cal-day.is-sel{background:var(--red);color:#fff;font-weight:700}
