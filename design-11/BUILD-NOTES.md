@@ -242,3 +242,12 @@ Every img src and cart data-img across all 17 pages now points into assets/food/
 - tests_exp_d11.py: probe healthy, no failures
 - Renders qa/pic-<menu|index|deals|dish|gallery>-<phone|desktop>.png: 0px overflow on all 10, all viewed (photo quality and framing clean; gallery lower rows look faded in the static full-page capture only because the scroll-reveal is mid-animation, the same known capture artefact, behaviour tests confirm all items reveal).
 - builds/ and github-pages/ copies identical for all site files.
+
+## Mobile Footer Compaction (2026-12-02)
+Snow's phone screenshot showed the footer running very long on mobile: all five blocks stacked in one column with the right half of the screen empty. CSS-only fix in style.css (no markup change, footer stays byte-identical on all 17 pages):
+- At <=560px (the range where the single-column stack applied), .footer-main is now a two-column grid with areas: brand block full width on top (blurb max-width released, margins tightened, social row kept), Quick Links beside Explore More, Our Menu beside Get in Touch. The right side is fully used.
+- Spacing tightened in the same block: grid padding 40px 0 28px -> 34px 0 24px, row gap 24px, h4 margin 16px -> 10px, link list item margins removed (anchors keep their 6px vertical padding, rows measure 34px), contact item margins 12px -> 8px, footer-bottom padding 18px -> 14px.
+- Footer height at 390px (Chromium, .site-footer): BEFORE 1724px -> AFTER 1004px, a 42% reduction. At 360px: 1724px -> 1026px (41%).
+- Scoped to <=560px on purpose: at 561-820px the footer already rendered in two columns, so tablet (768px still 349px + 349px columns) and desktop are untouched. Desktop footer at 1376px measures 502px before and after, and the before/after desktop footer screenshots are pixel-identical.
+- Bottom line (copyright + ABIZ credit) unchanged, full width.
+- Verification: verify_d11.py PASS on both copies (17 pages, 1 unique header, 1 unique footer, 0 dead, 0 missing, 0 anchors); tests_mob_d11.py 40/40; tests_ux_d11.py 40/40 (F20 footer link row 34px). Renders qa/foot-<index|contact>-<before|after>-<phone|360>.png and qa/foot-index-<before|after>-desktop.png, all viewed. Render script: render_footer_d11.py in the project root.
