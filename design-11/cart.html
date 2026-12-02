@@ -27,6 +27,7 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -106,7 +107,7 @@
           <p class="empty-note" id="emptyNote">Your cart is empty. <a href="menu.html" style="color:var(--red)">Browse the menu</a> to add something tasty.</p>
           <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
             <a class="btn btn-outline" href="menu.html">Continue Ordering</a>
-            <a class="btn btn-yellow" href="index.html#deals">See Deals</a>
+            <a class="btn btn-yellow" href="deals.html">See Deals</a>
           </div>
         </div>
 
@@ -116,7 +117,7 @@
           <div class="sum-row"><span>Delivery</span><span id="deliveryFee">Rs 150</span></div>
           <div class="sum-row total"><span>Total</span><span id="grandTotal">Rs 2,799</span></div>
 
-          <form class="checkout-form" onsubmit="document.getElementById('coConfirm').style.display='block';return false;">
+          <form class="checkout-form" action="confirmation.html" method="get" onsubmit="window.location.href='confirmation.html';return false;">
             <h3>Checkout Details</h3>
             <div class="field"><label for="co-name">Full Name</label><input id="co-name" type="text" placeholder="Your name" required></div>
             <div class="field"><label for="co-phone">Phone Number</label><input id="co-phone" type="tel" placeholder="03XX XXXXXXX" required></div>
@@ -129,7 +130,6 @@
               </select>
             </div>
             <button class="btn btn-red" type="submit" style="width:100%;justify-content:center">Place Order</button>
-            <p class="confirm" id="coConfirm">Thank you! Your order has been received. This is a front-end demo, live ordering connects with the POS in Phase 2.</p>
           </form>
         </div>
       </div>
@@ -183,10 +183,24 @@ function removeItem(btn){
         <ul class="f-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="menu.html">Menu</a></li>
+          <li><a href="deals.html">Deals</a></li>
           <li><a href="cart.html">Your Cart</a></li>
+          <li><a href="track.html">Track Order</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html">Book a Table</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore <span>More</span></h4>
+        <ul class="f-links">
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="branches.html">Branches</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
       <div>
@@ -221,5 +235,44 @@ function removeItem(btn){
   </div>
 </footer>
 <!--/FOOTER-->
+<!--ANIM-->
+<script>
+(function(){
+  document.body.classList.add('js-anim');
+  var hdr=document.querySelector('.site-header');
+  function onHdr(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',onHdr,{passive:true}); onHdr();
+  window.pulseBadge=function(){var b=document.querySelector('.cart-count');if(!b)return;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');};
+  document.querySelectorAll('.add-btn').forEach(function(a){a.addEventListener('click',function(){window.pulseBadge();a.classList.add('added');});});
+  var sel='.sec-head,.card,.deal,.why,.step,.gal-item,.branch-card,.branch-mini,.faq-group,.combo-box,.note-strip,.rate-box,.thanks-box,.policy,.empty-state';
+  var els=[].slice.call(document.querySelectorAll(sel));
+  var seen={};
+  els.forEach(function(el){
+    el.classList.add('rv');
+    var p=el.parentNode; seen[p]=seen[p]||0;
+    el.style.transitionDelay=Math.min(seen[p]*60,300)+'ms'; seen[p]++;
+  });
+  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2){el.classList.add('in');}});}
+  window.addEventListener('scroll',sweep,{passive:true});
+  if('IntersectionObserver' in window && els.length){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    els.forEach(function(el){io.observe(el);});
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},1500);
+  }else{els.forEach(function(el){el.classList.add('in');});}
+  sweep();
+  if(window.matchMedia && window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.cat-tile').forEach(function(t){
+      t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(500px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+      t.addEventListener('mouseleave',function(){t.style.transform='';});
+    });
+    var hv=document.querySelector('.hero-visual');
+    if(hv){var hero=hv.closest('.hero');
+      hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;hv.style.transform='rotate('+(x*2.5)+'deg)';});
+      hero.addEventListener('mouseleave',function(){hv.style.transform='';});
+    }
+  }
+})();
+</script>
+<!--/ANIM-->
 </body>
 </html>

@@ -12,8 +12,8 @@
   <div class="wrap">
     <div class="tb-left">Hot, Fresh &amp; Full of Flavour — <b>Dine In · Take Away · Delivery</b></div>
     <div class="tb-right">
-      <a href="contact.html" class="active">Call: [Phone]</a>
-      <a href="contact.html" class="active">Book a Table</a>
+      <a href="contact.html">Call: [Phone]</a>
+      <a href="contact.html">Book a Table</a>
       <a href="about.html">Our Story</a>
     </div>
   </div>
@@ -27,6 +27,7 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
       <a href="about.html">About Us</a>
       <a href="contact.html" class="active">Contact</a>
     </nav>
@@ -133,10 +134,24 @@
         <ul class="f-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="menu.html">Menu</a></li>
+          <li><a href="deals.html">Deals</a></li>
           <li><a href="cart.html">Your Cart</a></li>
+          <li><a href="track.html">Track Order</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html">Book a Table</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore <span>More</span></h4>
+        <ul class="f-links">
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="branches.html">Branches</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
       <div>
@@ -171,5 +186,44 @@
   </div>
 </footer>
 <!--/FOOTER-->
+<!--ANIM-->
+<script>
+(function(){
+  document.body.classList.add('js-anim');
+  var hdr=document.querySelector('.site-header');
+  function onHdr(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',onHdr,{passive:true}); onHdr();
+  window.pulseBadge=function(){var b=document.querySelector('.cart-count');if(!b)return;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');};
+  document.querySelectorAll('.add-btn').forEach(function(a){a.addEventListener('click',function(){window.pulseBadge();a.classList.add('added');});});
+  var sel='.sec-head,.card,.deal,.why,.step,.gal-item,.branch-card,.branch-mini,.faq-group,.combo-box,.note-strip,.rate-box,.thanks-box,.policy,.empty-state';
+  var els=[].slice.call(document.querySelectorAll(sel));
+  var seen={};
+  els.forEach(function(el){
+    el.classList.add('rv');
+    var p=el.parentNode; seen[p]=seen[p]||0;
+    el.style.transitionDelay=Math.min(seen[p]*60,300)+'ms'; seen[p]++;
+  });
+  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2){el.classList.add('in');}});}
+  window.addEventListener('scroll',sweep,{passive:true});
+  if('IntersectionObserver' in window && els.length){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    els.forEach(function(el){io.observe(el);});
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},1500);
+  }else{els.forEach(function(el){el.classList.add('in');});}
+  sweep();
+  if(window.matchMedia && window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.cat-tile').forEach(function(t){
+      t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(500px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+      t.addEventListener('mouseleave',function(){t.style.transform='';});
+    });
+    var hv=document.querySelector('.hero-visual');
+    if(hv){var hero=hv.closest('.hero');
+      hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;hv.style.transform='rotate('+(x*2.5)+'deg)';});
+      hero.addEventListener('mouseleave',function(){hv.style.transform='';});
+    }
+  }
+})();
+</script>
+<!--/ANIM-->
 </body>
 </html>

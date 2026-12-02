@@ -27,6 +27,7 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html" class="active">Home</a>
       <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -49,7 +50,7 @@
         <p>Cheesy pizzas, sizzling BBQ and rich desi karahis, cooked fresh to order and served hot every single time.</p>
         <div class="hero-cta">
           <a class="btn btn-red" href="menu.html">Order Now</a>
-          <a class="btn btn-dark" href="index.html#deals">View Deals</a>
+          <a class="btn btn-dark" href="deals.html">View Deals</a>
         </div>
         <div class="hero-price">
           <span class="tag">Special Pizza <b>Rs 1,299</b></span>
@@ -129,6 +130,35 @@
     </div>
   </section>
 
+  <!-- How ordering works -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Easy As 1-2-3</span>
+        <h2>How Ordering <span>Works</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="snum">1</span>
+          <h3>Pick Your Food</h3>
+          <p>Browse the menu or grab a deal, and add your favourites to the cart.</p>
+        </div>
+        <div class="step">
+          <span class="snum">2</span>
+          <h3>We Prepare It Fresh</h3>
+          <p>Your order goes straight to the kitchen and is cooked fresh, never reheated.</p>
+        </div>
+        <div class="step">
+          <span class="snum">3</span>
+          <h3>Delivered Hot</h3>
+          <p>Dine in with us, take it away, or get it delivered hot to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Karahi Feast <b>Rs 3,499</b></span><span>Pizza Party <b>Rs 1,599</b></span><span>BBQ Platter <b>Rs 1,749</b></span><span>Deals for Dine In · Take Away · Delivery</span><span>Karahi Feast <b>Rs 3,499</b></span><span>Pizza Party <b>Rs 1,599</b></span><span>BBQ Platter <b>Rs 1,749</b></span><span>Deals for Dine In · Take Away · Delivery</span></div></div>
+
   <!-- Deals -->
   <section class="deals" id="deals">
     <div class="wrap">
@@ -201,6 +231,27 @@
     </div>
   </section>
 
+  <!-- Branches strip -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Visit Us</span>
+        <h2>Find Us <span>Near You</span></h2>
+        <p>Two kitchens, one menu. Walk in, or call ahead and we will keep your table ready.</p>
+      </div>
+      <div class="branch-minis">
+        <a class="branch-mini" href="branches.html">
+          <img src="assets/about-courtyard.jpg" alt="Branch 1 dining area">
+          <div><h3>Branch 1</h3><p>[Address]</p><span>Open Daily, 11:00 AM – 11:00 PM</span></div>
+        </a>
+        <a class="branch-mini" href="branches.html">
+          <img src="assets/about-collage.jpg" alt="Branch 2 food spread">
+          <div><h3>Branch 2</h3><p>[Address]</p><span>Open Daily, 11:00 AM – 11:00 PM</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- Visit band -->
   <section class="visit">
     <div class="wrap">
@@ -239,10 +290,24 @@
         <ul class="f-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="menu.html">Menu</a></li>
+          <li><a href="deals.html">Deals</a></li>
           <li><a href="cart.html">Your Cart</a></li>
+          <li><a href="track.html">Track Order</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html">Book a Table</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore <span>More</span></h4>
+        <ul class="f-links">
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="branches.html">Branches</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
       <div>
@@ -277,5 +342,44 @@
   </div>
 </footer>
 <!--/FOOTER-->
+<!--ANIM-->
+<script>
+(function(){
+  document.body.classList.add('js-anim');
+  var hdr=document.querySelector('.site-header');
+  function onHdr(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',onHdr,{passive:true}); onHdr();
+  window.pulseBadge=function(){var b=document.querySelector('.cart-count');if(!b)return;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');};
+  document.querySelectorAll('.add-btn').forEach(function(a){a.addEventListener('click',function(){window.pulseBadge();a.classList.add('added');});});
+  var sel='.sec-head,.card,.deal,.why,.step,.gal-item,.branch-card,.branch-mini,.faq-group,.combo-box,.note-strip,.rate-box,.thanks-box,.policy,.empty-state';
+  var els=[].slice.call(document.querySelectorAll(sel));
+  var seen={};
+  els.forEach(function(el){
+    el.classList.add('rv');
+    var p=el.parentNode; seen[p]=seen[p]||0;
+    el.style.transitionDelay=Math.min(seen[p]*60,300)+'ms'; seen[p]++;
+  });
+  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2){el.classList.add('in');}});}
+  window.addEventListener('scroll',sweep,{passive:true});
+  if('IntersectionObserver' in window && els.length){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    els.forEach(function(el){io.observe(el);});
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},1500);
+  }else{els.forEach(function(el){el.classList.add('in');});}
+  sweep();
+  if(window.matchMedia && window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.cat-tile').forEach(function(t){
+      t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(500px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+      t.addEventListener('mouseleave',function(){t.style.transform='';});
+    });
+    var hv=document.querySelector('.hero-visual');
+    if(hv){var hero=hv.closest('.hero');
+      hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;hv.style.transform='rotate('+(x*2.5)+'deg)';});
+      hero.addEventListener('mouseleave',function(){hv.style.transform='';});
+    }
+  }
+})();
+</script>
+<!--/ANIM-->
 </body>
 </html>
