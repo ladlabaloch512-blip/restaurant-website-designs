@@ -3,26 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Deals &amp; Combos | Restaurant Name</title>
+<title>Deals & Offers | FOODWAY</title>
+<meta name="description" content="FOODWAY deals: Family Festival 1, Money Saving pizza deals, Crispy Bucket, Bonus Offer gifts and Buy 2 Get 1 Free offers.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <!--HEADER-->
-<div class="topbar">
-  <div class="wrap">
-    <div class="tb-left">Hot, Fresh &amp; Full of Flavour — <b>Dine In · Take Away · Delivery</b></div>
-    <div class="tb-right">
-      <a class="tb-call" href="tel:[Phone]">Call: [Phone]</a>
-      <a href="contact.html">Book a Table</a>
-      <a href="about.html">Our Story</a>
-    </div>
-  </div>
-</div>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Restaurant Name - Home">
-      <span class="logo-mark">R</span>
-      <span class="logo-text">Restaurant Name<small>Fast Food &amp; Desi</small></span>
+    <a class="logo" href="index.html" aria-label="FOODWAY - Home">
+      <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
@@ -31,176 +21,173 @@
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="cart-btn" href="cart.html">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
-      Cart
-      <span class="cart-count">4</span>
-    </a>
+    <div class="hdr-actions">
+      <a class="call-btn" href="tel:111474994" aria-label="Call FOODWAY: UAN 111-474-994"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a>
+      <a class="cart-btn" href="cart.html" aria-label="Your cart">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count">4</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+<aside class="nav-drawer" id="navDrawer" aria-label="Menu">
+  <div class="drawer-head">
+    <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile navigation">
+    <a class="d-link" style="--i:0" href="index.html">Home</a>
+    <a class="d-link" style="--i:1" href="menu.html">Menu</a>
+    <a class="d-link active" style="--i:2" href="deals.html">Deals</a>
+    <a class="d-link" style="--i:3" href="about.html">About Us</a>
+    <a class="d-link" style="--i:4" href="contact.html">Contact</a>
+    <a class="d-link" style="--i:5" href="track.html">Track Order</a>
+    <a class="d-link" style="--i:6" href="gallery.html">Gallery</a>
+    <a class="d-link" style="--i:7" href="faqs.html">FAQs</a>
+  </nav>
+  <a class="btn btn-red drawer-call" href="tel:111474994">Call: 111-474-994</a>
+  <p class="drawer-note">Open Daily, 12:00 PM – 2:00 AM · Free Home Delivery</p>
+</aside>
+<noscript><style>@media (max-width:820px){.menu-btn{display:none}.nav-drawer{position:static;transform:none;width:auto;height:auto;max-height:none;padding:16px 20px 20px;box-shadow:none;border-top:1px solid #f0e3cd}.nav-drawer .d-link{opacity:1;transform:none;animation:none}.nav-backdrop{display:none}}</style></noscript>
 <!--/HEADER-->
 
 <main>
   <div class="page-hero">
     <div class="wrap">
       <div class="crumbs"><a href="index.html">Home</a> / Deals</div>
-      <h1>Deals &amp; <span>Combos</span></h1>
-      <p>Bundle your favourites together and pay less than the menu price.</p>
+      <h1>Deals &amp; <span>Offers</span></h1>
+      <p>The printed FOODWAY deals: super deals, money saving pizzas, bonus gifts and buy 2 get 1 free offers.</p>
     </div>
   </div>
 
-  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Karahi Feast <b>Rs 3,499</b></span><span>Pizza Party <b>Rs 1,599</b></span><span>BBQ Platter <b>Rs 1,749</b></span><span>Build Your Own Combo and Save 10%</span><span>Karahi Feast <b>Rs 3,499</b></span><span>Pizza Party <b>Rs 1,599</b></span><span>BBQ Platter <b>Rs 1,749</b></span><span>Build Your Own Combo and Save 10%</span></div></div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Family Festival 1 <b>Rs 2,690</b></span><span>Cone Pizza <b>Buy 1 Get 1 Free</b></span><span>Crispy Bucket <b>Rs 1,860</b></span><span>Free Home Delivery <b>12 PM – 2 AM</b></span><span>Family Festival 1 <b>Rs 2,690</b></span><span>Cone Pizza <b>Buy 1 Get 1 Free</b></span><span>Crispy Bucket <b>Rs 1,860</b></span><span>Free Home Delivery <b>12 PM – 2 AM</b></span></div></div>
 
   <div class="chip-bar">
     <div class="wrap">
       <div class="chips">
-        <a class="chip on" href="deals.html#family">Family Deals</a>
-        <a class="chip" href="deals.html#pizza-deals">Pizza Deals</a>
-        <a class="chip" href="deals.html#bbq-deals">BBQ Deals</a>
-        <a class="chip" href="deals.html#combo">Build Your Own Combo</a>
+        <a class="chip on" href="deals.html#super">Super Deals</a>
+        <a class="chip" href="deals.html#money">Money Saving</a>
+        <a class="chip" href="deals.html#bonus">Bonus Offer</a>
+        <a class="chip" href="deals.html#bogo">Buy 2 Get 1 Free</a>
       </div>
     </div>
   </div>
 
   <div class="wrap">
-    <section class="menu-cat" id="family">
-      <div class="menu-cat-head"><h2>Family <span>Deals</span></h2><span class="from">from <b>Rs 2,399</b></span></div>
-      <div class="deal-grid deal-grid-2">
+    <section class="menu-cat" id="super">
+      <div class="menu-cat-head"><h2>Super <span>Deals</span></h2><span class="from">from <b>Rs 560</b></span></div>
+      <div class="deal-grid">
         <article class="deal">
-          <img src="assets/mutton-karahi.jpg" alt="Karahi Feast deal">
-          <div class="body">
-            <span class="dtag">Family Deal</span>
-            <h3>Karahi Feast</h3>
-            <p>Chicken Karahi (full) with Mutton Karahi (half), naan basket and salad. Made for sharing.</p>
-            <div class="row"><span class="dprice"><s>Rs 3,900</s>Rs 3,499</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
+          <img src="assets/fw-family.jpg" alt="Family Festival 1">
+          <div class="body"><span class="dtag">Super Deal</span><h3>Family Festival 1</h3><p>An ultimate meal for the family: 4 Zinger, 4 Chicken Strips, 4 Buns, 1.5 Ltr drink and 1 French Fries.</p><div class="row"><span class="dprice">Rs 2,690</span><a class="add-btn" href="cart.html" data-add data-id="family-festival-1" data-name="Family Festival 1" data-price="2690" data-cat="Super Deal" data-img="assets/fw-family.jpg">Add +</a></div></div>
         </article>
         <article class="deal">
-          <img src="assets/karahi.jpg" alt="Family Night deal">
-          <div class="body">
-            <span class="dtag">Family Deal</span>
-            <h3>Family Night</h3>
-            <p>One Chicken Karahi, two Chicken Biryani and two Mint Margaritas. A full table, sorted.</p>
-            <div class="row"><span class="dprice"><s>Rs 2,650</s>Rs 2,399</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="menu-cat" id="pizza-deals">
-      <div class="menu-cat-head"><h2>Pizza <span>Deals</span></h2><span class="from">from <b>Rs 1,599</b></span></div>
-      <div class="deal-grid deal-grid-2">
-        <article class="deal">
-          <img src="assets/pizza-tight.jpg" alt="Pizza Party deal">
-          <div class="body">
-            <span class="dtag">Pizza Deal</span>
-            <h3>Pizza Party</h3>
-            <p>One Special Pizza with two Mint Margaritas. The perfect pair for pizza night.</p>
-            <div class="row"><span class="dprice"><s>Rs 1,799</s>Rs 1,599</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
+          <img src="assets/fw-broast.jpg" alt="Chicken Broast">
+          <div class="body"><span class="dtag">Super Deal</span><h3>Chicken Broast</h3><p>Crispy broast with bread slice, fries and garlic sauce.</p><p class="sizes">Qtr Rs 560 · Half Rs 960 · Full Rs 1,860</p><div class="row"><span class="dprice">from Rs 560</span><a class="add-btn" href="cart.html" data-add data-id="chicken-broast-qtr" data-name="Chicken Broast (Qtr)" data-price="560" data-cat="Super Deal" data-img="assets/fw-broast.jpg">Add +</a></div></div>
         </article>
         <article class="deal">
-          <img src="assets/pizza-tight.jpg" alt="Pizza Duo deal">
-          <div class="body">
-            <span class="dtag">Pizza Deal</span>
-            <h3>Pizza Duo</h3>
-            <p>Two Special Pizzas, baked back to back. Twice the cheese pull, one lower price.</p>
-            <div class="row"><span class="dprice"><s>Rs 2,598</s>Rs 2,299</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
+          <img src="assets/fw-bucket.jpg" alt="Crispy Bucket">
+          <div class="body"><span class="dtag">Super Deal</span><h3>Crispy Bucket</h3><p>8 pcs of our signature crispy fried chicken.</p><div class="row"><span class="dprice">Rs 1,860</span><a class="add-btn" href="cart.html" data-add data-id="crispy-bucket" data-name="Crispy Bucket" data-price="1860" data-cat="Super Deal" data-img="assets/fw-bucket.jpg">Add +</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-zinger-combo.jpg" alt="Zinger Combo">
+          <div class="body"><span class="dtag">Super Deal</span><h3>Zinger Combo</h3><p>Zinger Burger with a chicken piece and a drink.</p><div class="row"><span class="dprice">Rs 660</span><a class="add-btn" href="cart.html" data-add data-id="zinger-combo" data-name="Zinger Combo" data-price="660" data-cat="Super Deal" data-img="assets/fw-zinger-combo.jpg">Add +</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-krunch-combo.jpg" alt="Krunch Combo">
+          <div class="body"><span class="dtag">Super Deal</span><h3>Krunch Combo</h3><p>Krunch Burger with a chicken piece and a drink.</p><div class="row"><span class="dprice">Rs 590</span><a class="add-btn" href="cart.html" data-add data-id="krunch-combo" data-name="Krunch Combo" data-price="590" data-cat="Super Deal" data-img="assets/fw-krunch-combo.jpg">Add +</a></div></div>
         </article>
       </div>
     </section>
 
-    <section class="menu-cat" id="bbq-deals">
-      <div class="menu-cat-head"><h2>BBQ <span>Deals</span></h2><span class="from">from <b>Rs 1,549</b></span></div>
-      <div class="deal-grid deal-grid-2">
+    <section class="menu-cat" id="money">
+      <div class="menu-cat-head"><h2>Money Saving <span>Deals</span></h2><span class="from">from <b>Rs 680</b></span></div>
+      <div class="deal-grid">
         <article class="deal">
-          <img src="assets/seekh-kabab.jpg" alt="BBQ Platter deal">
-          <div class="body">
-            <span class="dtag">BBQ Deal</span>
-            <h3>BBQ Platter</h3>
-            <p>Chicken Tikka, Seekh Kabab and Chicken Malai Boti off the grill, with chutneys and naan.</p>
-            <div class="row"><span class="dprice"><s>Rs 1,950</s>Rs 1,749</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
+          <img src="assets/fw-pizza-small.jpg" alt="Money Saving Small">
+          <div class="body"><span class="dtag">Money Saving</span><h3>Money Saving Small</h3><p>Small Pizza with 1 drink.</p><div class="row"><span class="dprice">Rs 680</span><a class="add-btn" href="cart.html" data-add data-id="money-saving-small" data-name="Money Saving Deal (Small)" data-price="680" data-cat="Money Saving Deal" data-img="assets/fw-pizza-small.jpg">Add +</a></div></div>
         </article>
         <article class="deal">
-          <img src="assets/chicken-tikka.jpg" alt="Grill for Two deal">
-          <div class="body">
-            <span class="dtag">BBQ Deal</span>
-            <h3>Grill for Two</h3>
-            <p>Chicken Tikka and Seekh Kabab straight off the coals, with two Mint Margaritas.</p>
-            <div class="row"><span class="dprice"><s>Rs 1,700</s>Rs 1,549</span><a class="add-btn" href="cart.html">Add +</a></div>
-          </div>
+          <img src="assets/fw-pizza-medium.jpg" alt="Money Saving Medium">
+          <div class="body"><span class="dtag">Money Saving</span><h3>Money Saving Medium</h3><p>Medium Pizza with 2 drinks.</p><div class="row"><span class="dprice">Rs 1,390</span><a class="add-btn" href="cart.html" data-add data-id="money-saving-medium" data-name="Money Saving Deal (Medium)" data-price="1390" data-cat="Money Saving Deal" data-img="assets/fw-pizza-medium.jpg">Add +</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-pizza-large.jpg" alt="Money Saving Large">
+          <div class="body"><span class="dtag">Money Saving</span><h3>Money Saving Large</h3><p>Large Pizza with a 1 litre drink.</p><div class="row"><span class="dprice">Rs 1,900</span><a class="add-btn" href="cart.html" data-add data-id="money-saving-large" data-name="Money Saving Deal (Large)" data-price="1900" data-cat="Money Saving Deal" data-img="assets/fw-pizza-large.jpg">Add +</a></div></div>
         </article>
       </div>
     </section>
 
-    <section class="menu-cat" id="combo">
-      <div class="menu-cat-head"><h2>Build Your <span>Own Combo</span></h2><span class="from">save <b>10%</b> on the total</span></div>
-      <div class="combo-box">
-        <div class="combo-grid">
-          <div class="field" style="margin:0"><label for="cMain">Pick a Main</label>
-            <select id="cMain" onchange="comboCalc()">
-              <option value="1450">Chicken Karahi — Rs 1,450</option>
-              <option value="2450">Mutton Karahi — Rs 2,450</option>
-              <option value="1299" selected>Special Pizza — Rs 1,299</option>
-              <option value="850">Chicken Chow Mein — Rs 850</option>
-              <option value="1150">Fish Fry — Rs 1,150</option>
-              <option value="350">Chicken Biryani — Rs 350</option>
-            </select>
-          </div>
-          <div class="field" style="margin:0"><label for="cSide">Pick a Side</label>
-            <select id="cSide" onchange="comboCalc()">
-              <option value="0">No Side</option>
-              <option value="550">Chicken Tikka — Rs 550</option>
-              <option value="650" selected>Seekh Kabab — Rs 650</option>
-              <option value="750">Chicken Malai Boti — Rs 750</option>
-              <option value="450">Daal Fry — Rs 450</option>
-            </select>
-          </div>
-          <div class="field" style="margin:0"><label for="cDrink">Pick a Drink</label>
-            <select id="cDrink" onchange="comboCalc()">
-              <option value="250" selected>Mint Margarita — Rs 250</option>
-              <option value="0">No Drink</option>
-            </select>
-          </div>
-        </div>
-        <div class="combo-total">
-          <span>Menu total <b id="cList">Rs 2,199</b></span>
-          <span class="save">You save <b id="cSave">Rs 220</b></span>
-          <span>Combo price <span class="grand" id="cTotal">Rs 1,979</span></span>
-          <a class="add-btn" href="cart.html" style="margin-left:auto">Add Combo +</a>
-        </div>
+    <section class="menu-cat" id="bonus">
+      <div class="menu-cat-head"><h2>Bonus <span>Offer</span></h2><span class="from">total order <b>Rs 3,900</b></span></div>
+      <div class="deal-grid">
+        <article class="deal">
+          <img src="assets/fw-pasta-alfredo.jpg" alt="1st Order: Free Donuts">
+          <div class="body"><span class="dtag">Bonus Offer</span><h3>1st Order: Free Donuts</h3><p>On your 1st order of minimum Rs 999, get free Donuts worth Rs 299.</p><div class="row"><a class="btn btn-dark" href="menu.html">Order Now</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-sandwich-euro.jpg" alt="2nd Order: Free Cake Cousine">
+          <div class="body"><span class="dtag">Bonus Offer</span><h3>2nd Order: Free Cake Cousine</h3><p>On your 2nd order of minimum Rs 1,500, get a free Cake Cousine worth Rs 399.</p><div class="row"><a class="btn btn-dark" href="menu.html">Order Now</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-fried-chicken.jpg" alt="3rd Order: Free Chicken Piece">
+          <div class="body"><span class="dtag">Bonus Offer</span><h3>3rd Order: Free Chicken Piece</h3><p>On your 3rd order of minimum Rs 1,999, get a free Chicken Piece worth Rs 299.</p><div class="row"><a class="btn btn-dark" href="menu.html">Order Now</a></div></div>
+        </article>
       </div>
+      <div class="note-strip" style="margin-top:22px"><b>Bonus Offer terms:</b> for Take Away &amp; Dine In only, as printed on our menu. The three gifts add up to a total order value of Rs 3,900.</div>
     </section>
 
-    <section style="padding:26px 0 64px">
-      <div class="note-strip"><b>Good to know:</b> every deal is available for dine in, take away and delivery. Deal timings: [Deal Timings]. Prices cover exactly the items listed in each deal; anything extra is charged from the regular <a href="menu.html" style="color:var(--red);font-weight:700">menu</a>.</div>
+    <section style="padding:26px 0 10px">
+      <div class="note-strip"><b>Good to know:</b> every deal is available for dine in, take away and delivery, with free home delivery. Deals run every day during opening hours, 12:00 pm to 02:00 am. Prices cover exactly the items listed in each deal; anything extra is charged from the regular <a href="menu.html" style="color:var(--red);font-weight:700">menu</a>.</div>
     </section>
   </div>
+
+  <section class="band" id="bogo">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">More Ways to Save</span>
+        <h2>Buy 2, <span>Get 1 Free</span></h2>
+        <p>Plus buy one get one free on cone pizza and Turkish doner, every day.</p>
+      </div>
+      <div class="deal-grid">
+        <article class="deal">
+          <img src="assets/fw-cone.jpg" alt="Cone Pizza: Buy 1 Get 1 Free">
+          <div class="body"><span class="dtag">BOGO Offer</span><h3>Cone Pizza: Buy 1 Get 1 Free</h3><p>Buy one Cone Pizza, get one free. Tikka, Fajita, Supreme or Hot &amp; Spicy.</p><div class="row"><span class="dprice">Rs 999</span><a class="add-btn" href="cart.html" data-add data-id="cone-pizza" data-name="Cone Pizza" data-price="999" data-cat="Cone Pizza" data-img="assets/fw-cone.jpg">Add +</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-doner.jpg" alt="Turkish Doner: Buy 1 Get 1 Free">
+          <div class="body"><span class="dtag">BOGO Offer</span><h3>Turkish Doner: Buy 1 Get 1 Free</h3><p>Buy one Turkish Doner, get one free. Beef Rs 980, Chicken Rs 920, Mix Rs 980.</p><div class="row"><span class="dprice">from Rs 920</span><a class="add-btn" href="cart.html" data-add data-id="chicken-doner" data-name="Chicken Doner" data-price="920" data-cat="Turkish Doner" data-img="assets/fw-doner.jpg">Add +</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-wrap.jpg" alt="Wraps: Buy 2 Get 1 Free">
+          <div class="body"><span class="dtag">BOGO Offer</span><h3>Wraps: Buy 2 Get 1 Free</h3><p>Buy any 2 wraps and get 1 free. Mexican Chicken and Texas BBQ, Rs 749 each.</p><div class="row"><a class="btn btn-dark" href="menu.html#wraps">See Wraps</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/fw-salad1.jpg" alt="Salad Bar: Buy 2 Get 1 Free">
+          <div class="body"><span class="dtag">BOGO Offer</span><h3>Salad Bar: Buy 2 Get 1 Free</h3><p>Buy any 2 salads and get 1 free. Russian, Pineapple, Chicken and Mix, Rs 399 each.</p><div class="row"><a class="btn btn-dark" href="menu.html#salad">See Salads</a></div></div>
+        </article>
+        <article class="deal">
+          <img src="assets/cat-drinks.jpg" alt="Ice-Cream: Buy 2 Get 1 Free">
+          <div class="body"><span class="dtag">BOGO Offer</span><h3>Ice-Cream: Buy 2 Get 1 Free</h3><p>Buy 2 cone ice-creams and get 1 free. Cone Ice-Cream Rs 199.</p><div class="row"><a class="btn btn-dark" href="menu.html#chill">See Just Chill</a></div></div>
+        </article>
+      </div>
+      <div class="note-strip" style="margin-top:22px"><b>FOODWAY Members:</b> 20% discount on Pizzas, Starters and Cheezy &amp; Crispy sections, for members only.</div>
+    </div>
+  </section>
 </main>
-<script>
-function fmt(n){return 'Rs '+n.toLocaleString('en-US');}
-function comboCalc(){
-  var t=parseInt(document.getElementById('cMain').value,10)+parseInt(document.getElementById('cSide').value,10)+parseInt(document.getElementById('cDrink').value,10);
-  var save=Math.round(t*0.10);
-  document.getElementById('cList').textContent=fmt(t);
-  document.getElementById('cSave').textContent=fmt(save);
-  document.getElementById('cTotal').textContent=fmt(t-save);
-}
-comboCalc();
-</script>
+
 
 <!--FOOTER-->
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-main">
       <div>
-        <a class="logo" href="index.html" aria-label="Restaurant Name - Home">
-          <span class="logo-mark">R</span>
-          <span class="logo-text">Restaurant Name<small>Fast Food &amp; Desi</small></span>
+        <a class="logo logo-plate" href="index.html" aria-label="FOODWAY - Home">
+          <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
         </a>
-        <p class="footer-about">Bold fast food and rich desi favourites under one roof. Pizzas, BBQ, karahis and more, cooked fresh to order.</p>
+        <p class="footer-about">FOODWAY - Eat Fresh. Pizzas, cone pizza, Turkish doner, burgers, crispy chicken, wraps and more, cooked fresh to order across Rawalpindi and Islamabad.</p>
         <div class="socials">
           <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a>
           <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.2-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
@@ -236,30 +223,31 @@ comboCalc();
       <div>
         <h4>Our <span>Menu</span></h4>
         <ul class="f-links">
-          <li><a href="menu.html#karahi">Karahi &amp; Handi</a></li>
-          <li><a href="menu.html#bbq">BBQ &amp; Grill</a></li>
-          <li><a href="menu.html#pizza">Pizza</a></li>
-          <li><a href="menu.html#chinese">Chinese</a></li>
-          <li><a href="menu.html#desi">Desi</a></li>
-          <li><a href="menu.html#seafood">Sea Food</a></li>
-          <li><a href="menu.html#drinks">Drinks</a></li>
-          <li><a href="menu.html#desserts">Desserts</a></li>
+          <li><a href="menu.html#pizzas">Pizzas</a></li>
+          <li><a href="menu.html#cone">Cone Pizza</a></li>
+          <li><a href="menu.html#doner">Turkish Doner</a></li>
+          <li><a href="menu.html#cheezy">Cheezy &amp; Crispy</a></li>
+          <li><a href="menu.html#burgers">Burgers</a></li>
+          <li><a href="menu.html#starters">Starters</a></li>
+          <li><a href="menu.html#wraps">Wraps</a></li>
+          <li><a href="menu.html#chill">Just Chill</a></li>
         </ul>
       </div>
       <div>
         <h4>Get in <span>Touch</span></h4>
         <ul class="f-contact">
-          <li><b>Address:</b> [Address]</li>
-          <li><b>Phone:</b> [Phone]</li>
+          <li><b>Address:</b> 6 branches in Rawalpindi &amp; Islamabad</li>
+          <li><b>Phone:</b> UAN 111-474-994</li>
+          <li><b>WhatsApp:</b> 0300-9419478</li>
           <li><b>Email:</b> [Email]</li>
-          <li><b>Hours:</b> Open Daily, 11:00 AM – 11:00 PM</li>
+          <li><b>Hours:</b> Open Daily, 12:00 PM – 2:00 AM</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>© 2026 Restaurant Name. All rights reserved.</span>
+      <span>© 2026 FOODWAY. All rights reserved.</span>
       <span class="credit">Crafted by <b>ABIZ Global Services</b></span>
     </div>
   </div>
@@ -268,12 +256,108 @@ comboCalc();
 <!--ANIM-->
 <script>
 (function(){
-  document.body.classList.add('js-anim');
+  document.body.classList.add('js-anim','js-nav');
+
+  /* ============ Shared demo cart: ONE state for the whole site ============
+     Stored in localStorage under d11_cart_v1. Seeded ONCE on first visit
+     with the 4 demo items; after that the visitor's own state rules:
+     removals and quantity changes persist across pages and reloads, and
+     checkout clears the cart. Without localStorage the seed is used
+     in-memory for the page view only. */
+  var SEED=[
+    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizzas',img:'assets/pizza-tight.jpg',qty:1},
+    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Burgers',img:'assets/fw-burger-zinger.jpg',qty:2},
+    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Just Chill',img:'assets/cat-drinks.jpg',qty:1}
+  ];
+  function deepCopy(o){return JSON.parse(JSON.stringify(o));}
+  function fmtRs(n){return 'Rs '+n.toLocaleString('en-US');}
+  window.fmtRs=fmtRs;
+  function refreshCartUI(pop){
+    var n=Cart.count(), sub=Cart.subtotal();
+    document.querySelectorAll('.cart-count').forEach(function(b){
+      b.textContent=n;
+      if(pop){b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');}
+    });
+    var ob=document.querySelector('#orderBar .ob-info b');
+    if(ob)ob.textContent=n+(n===1?' item':' items')+' \u00B7 '+fmtRs(sub);
+  }
+  var Cart={
+    KEY:'d11_cart_v1', items:null, fns:[],
+    load:function(){
+      if(this.items)return this.items;
+      var raw=null;
+      try{raw=localStorage.getItem(this.KEY);}catch(e){}
+      if(raw===null){this.items=deepCopy(SEED);this.save();}
+      else{try{this.items=JSON.parse(raw)||[];}catch(e){this.items=deepCopy(SEED);}}
+      return this.items;
+    },
+    save:function(){try{localStorage.setItem(this.KEY,JSON.stringify(this.items||[]));}catch(e){}},
+    count:function(){return this.load().reduce(function(s,i){return s+i.qty;},0);},
+    subtotal:function(){return this.load().reduce(function(s,i){return s+i.qty*i.price;},0);},
+    add:function(item,qty){
+      var items=this.load(), found=null;
+      items.forEach(function(i){if(i.id===item.id)found=i;});
+      if(found)found.qty=Math.min(20,found.qty+(qty||1));
+      else{var it=deepCopy(item);it.qty=qty||1;items.push(it);}
+      this.save(); this.emit(true);
+    },
+    setQty:function(id,qty){
+      this.load().forEach(function(i){if(i.id===id)i.qty=Math.max(1,Math.min(20,qty));});
+      this.save(); this.emit(false);
+    },
+    remove:function(id){
+      this.items=this.load().filter(function(i){return i.id!==id;});
+      this.save(); this.emit(false);
+    },
+    clear:function(){this.items=[];this.save(); this.emit(false);},
+    onChange:function(fn){this.fns.push(fn);},
+    emit:function(pop){
+      refreshCartUI(pop);
+      this.fns.forEach(function(f){f();});
+    }
+  };
+  window.D11Cart=Cart;
+  window.pulseBadge=function(){refreshCartUI(true);};
+  refreshCartUI(false);
+
+  /* ---------- Add-to-cart buttons (menu, home, deals, dish related) ---------- */
+  document.querySelectorAll('.add-btn[data-add]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      Cart.add({id:a.getAttribute('data-id'),name:a.getAttribute('data-name'),
+                price:parseInt(a.getAttribute('data-price'),10),
+                cat:a.getAttribute('data-cat'),img:a.getAttribute('data-img')},1);
+      var old=a.textContent;
+      a.classList.add('added'); a.textContent='Added!';
+      setTimeout(function(){a.classList.remove('added');a.textContent=old;},1200);
+    });
+  });
+
+  /* ---------- Header scroll state ---------- */
   var hdr=document.querySelector('.site-header');
   function onHdr(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
   window.addEventListener('scroll',onHdr,{passive:true}); onHdr();
-  window.pulseBadge=function(){var b=document.querySelector('.cart-count');if(!b)return;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');};
-  document.querySelectorAll('.add-btn').forEach(function(a){a.addEventListener('click',function(){window.pulseBadge();a.classList.add('added');});});
+
+  /* ---------- Mobile nav drawer ---------- */
+  var menuBtn=document.getElementById('menuBtn'), backdrop=document.getElementById('navBackdrop');
+  function setDrawer(open){
+    document.body.classList.toggle('nav-open',open);
+    if(menuBtn){
+      menuBtn.classList.toggle('open',open);
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+      menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    }
+  }
+  if(menuBtn)menuBtn.addEventListener('click',function(){setDrawer(!document.body.classList.contains('nav-open'));});
+  if(backdrop)backdrop.addEventListener('click',function(){setDrawer(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false);});
+  document.querySelectorAll('.nav-drawer a').forEach(function(a){
+    a.addEventListener('click',function(){setDrawer(false);});
+  });
+
+  /* ---------- Scroll reveal: entrance only. Once an element has animated
+     in, its reveal classes are removed again so the element returns to its
+     natural styling (hover lift, tap press) and can never stay hidden. --- */
   var sel='.sec-head,.card,.deal,.why,.step,.gal-item,.branch-card,.branch-mini,.faq-group,.combo-box,.note-strip,.rate-box,.thanks-box,.policy,.empty-state';
   var els=[].slice.call(document.querySelectorAll(sel));
   var seen={};
@@ -282,14 +366,22 @@ comboCalc();
     var p=el.parentNode; seen[p]=seen[p]||0;
     el.style.transitionDelay=Math.min(seen[p]*60,300)+'ms'; seen[p]++;
   });
-  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2){el.classList.add('in');}});}
+  function markIn(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    var d=parseInt(el.style.transitionDelay,10)||0;
+    setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay='';},d+750);
+  }
+  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2)markIn(el);});}
   window.addEventListener('scroll',sweep,{passive:true});
   if('IntersectionObserver' in window && els.length){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){markIn(e.target);io.unobserve(e.target);}});},{threshold:.1});
     els.forEach(function(el){io.observe(el);});
-    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},1500);
-  }else{els.forEach(function(el){el.classList.add('in');});}
+    setTimeout(function(){els.forEach(markIn);},1500);
+  }else{els.forEach(markIn);}
   sweep();
+
+  /* ---------- Desktop pointer niceties ---------- */
   if(window.matchMedia && window.matchMedia('(pointer:fine)').matches){
     document.querySelectorAll('.cat-tile').forEach(function(t){
       t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(500px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});

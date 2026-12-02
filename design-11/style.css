@@ -15,7 +15,8 @@
   --shadow:0 10px 30px rgba(127,0,21,.12);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
 body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
 img{display:block;max-width:100%}
 a{text-decoration:none;color:inherit}
@@ -27,7 +28,7 @@ section{padding:64px 0}
 .sec-head h2{font-size:36px;text-transform:uppercase}
 .sec-head h2 span{color:var(--red)}
 .sec-head p{color:var(--muted);margin-top:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s ease, background .15s ease}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .25s ease, background .25s ease}
 .btn:hover{transform:translateY(-2px)}
 .btn-red{background:var(--red);color:#fff}
 .btn-red:hover{background:var(--red-dark)}
@@ -35,26 +36,18 @@ section{padding:64px 0}
 .btn-dark{background:var(--ink);color:#fff}
 .btn-outline{background:#fff;color:var(--red);border:2px solid var(--red)}
 
-/* ---------- Top bar ---------- */
-.topbar{background:var(--ink);color:#fff;font-size:13.5px}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
-.topbar .tb-left{font-weight:700;letter-spacing:.4px}
-.topbar .tb-left b{color:var(--yellow)}
-.topbar .tb-right{display:flex;gap:22px;flex-wrap:wrap}
-.topbar a:hover{color:var(--yellow)}
-
 /* ---------- Header (identical on all pages) ---------- */
-.site-header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 4px 18px rgba(29,29,27,.10)}
+.site-header{position:sticky;top:0;z-index:120;background:#fff;box-shadow:0 4px 18px rgba(29,29,27,.10)}
 .site-header .wrap{display:flex;align-items:center;gap:28px;padding-top:12px;padding-bottom:12px}
 .logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
 .logo-mark{width:52px;height:52px;background:var(--red);color:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:"Arial Black",Arial,sans-serif;font-size:28px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18)}
 .logo-text{font-family:"Arial Black",Arial,sans-serif;font-size:19px;line-height:1.05;text-transform:uppercase}
 .logo-text small{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:10.5px;letter-spacing:3.5px;color:var(--red)}
 .main-nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-.main-nav a{font-weight:700;font-size:15px;padding:12px 16px;border-radius:999px;color:var(--ink)}
+.main-nav a{font-weight:700;font-size:15px;padding:12px 16px;border-radius:999px;color:var(--ink);transition:background .25s ease,color .25s ease}
 .main-nav a:hover{background:var(--yellow-soft)}
 .main-nav a.active{background:var(--red);color:#fff}
-.cart-btn{position:relative;background:var(--yellow);color:var(--ink);font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;flex-shrink:0}
+.cart-btn{position:relative;background:var(--yellow);color:var(--ink);font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;flex-shrink:0;transition:background .25s ease,color .25s ease,transform .15s ease}
 .cart-btn:hover{background:var(--red);color:#fff}
 .cart-count{position:absolute;top:-7px;right:-5px;background:var(--red);color:#fff;font-size:12px;font-weight:700;min-width:22px;height:22px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
 .cart-btn:hover .cart-count{background:var(--ink)}
@@ -82,7 +75,7 @@ section{padding:64px 0}
 
 /* ---------- Category circles ---------- */
 .cats{padding:56px 0 8px}
-.cat-row{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.cat-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .cat-tile{text-align:center;padding:10px 4px;border-radius:var(--radius)}
 .cat-tile:hover{background:#fff;box-shadow:var(--shadow)}
 .cat-tile img{width:104px;height:104px;object-fit:cover;border-radius:50%;border:4px solid var(--yellow);margin:0 auto 10px}
@@ -149,7 +142,7 @@ section{padding:64px 0}
 .crumbs a:hover{color:var(--yellow)}
 
 /* ---------- Menu page ---------- */
-.chip-bar{position:sticky;top:79px;z-index:40;background:var(--cream);padding:14px 0;border-bottom:1px solid var(--line)}
+.chip-bar{position:sticky;top:76px;z-index:40;background:var(--cream);padding:14px 0;border-bottom:1px solid var(--line)}
 .chips{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;background:#fff;border:2px solid var(--line);font-weight:700;font-size:14.5px;padding:12px 20px;border-radius:999px}
@@ -295,8 +288,6 @@ section{padding:64px 0}
   .footer-main{grid-template-columns:1fr;padding:40px 0 28px}
   .hero h1{font-size:36px}
   .sec-head h2{font-size:27px}
-  .topbar .tb-right{display:flex;gap:14px}
-  .topbar .tb-right a:not(.tb-call){display:none}
   .cart-item{grid-template-columns:70px 1fr}
   .cart-item .line-total{grid-column:2;text-align:left}
   .two-col{grid-template-columns:1fr}
@@ -328,10 +319,10 @@ section{padding:64px 0}
 .btn.added,.add-btn.added{background:#1c7c37;color:#fff}
 
 /* --- Header scroll state + cart badge pop --- */
-.site-header{transition:box-shadow .25s ease}
+.site-header{transition:box-shadow .3s ease}
 .site-header.scrolled{box-shadow:0 10px 28px rgba(29,29,27,.18)}
 .site-header .logo-mark{transition:transform .25s ease}
-.site-header.scrolled .logo-mark{transform:scale(.92)}
+.site-header.scrolled .logo-mark{transform:scale(.88)}
 @keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.5)}100%{transform:scale(1)}}
 .cart-count.pop{animation:pop .45s ease}
 
@@ -479,9 +470,9 @@ section{padding:64px 0}
 /* ================= UI/UX Fixes (2026-12-02, per Design-11-UIUX-Analysis) ================= */
 /* F7: visible keyboard focus everywhere; white outline on red/dark bands */
 :focus-visible{outline:3px solid #1d1d1b;outline-offset:2px;border-radius:6px}
-.page-hero :focus-visible,.deals :focus-visible,.site-footer :focus-visible,.topbar :focus-visible,.ticker :focus-visible,.visit :focus-visible,.order-bar :focus-visible{outline-color:#fff}
+.page-hero :focus-visible,.deals :focus-visible,.site-footer :focus-visible,.ticker :focus-visible,.visit :focus-visible,.order-bar :focus-visible{outline-color:#fff}
 
-.menu-cat{scroll-margin-top:165px}
+.menu-cat{scroll-margin-top:150px}
 /* F9: plate, burst and chip share one shrink-wrapped relative wrapper */
 .plate-wrap{position:relative;max-width:480px;margin:0 auto}
 
@@ -522,8 +513,8 @@ section{padding:64px 0}
   .logo-text{font-size:15px}
   .logo-text small{font-size:9px;letter-spacing:2.5px}
   .cart-btn{padding:9px 16px}
-  .chip-bar{top:100px}
-  .menu-cat{scroll-margin-top:195px}
+  .chip-bar{top:54px}
+  .menu-cat{scroll-margin-top:132px}
   .plate-wrap{max-width:320px}
   /* F10: aspect ratios instead of fixed image heights */
   .card .ph img{height:auto;aspect-ratio:16/10}
@@ -590,3 +581,122 @@ section{padding:64px 0}
 .star-btn:hover svg{fill:var(--yellow-soft)}
 .star-btn.on svg{fill:var(--yellow);stroke:#d9a400}
 .star-label{font-weight:700;font-size:14.5px;margin-left:8px}
+
+/* ================= Mobile Fix + Smoothness (2026-12-02) ================= */
+/* --- Header actions: call icon + animated menu button (mobile) --- */
+.hdr-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.call-btn{display:none;width:44px;height:44px;border-radius:50%;background:var(--yellow-soft);align-items:center;justify-content:center;flex-shrink:0;transition:background .25s ease,transform .15s ease}
+.call-btn svg{width:20px;height:20px;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.call-btn:active{transform:scale(.92)}
+.menu-btn{display:none;width:44px;height:44px;border:0;background:var(--ink);border-radius:12px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0;flex-shrink:0;transition:background .25s ease}
+.menu-btn span{display:block;width:20px;height:2.5px;background:#fff;border-radius:2px;transition:transform .3s ease,opacity .25s ease}
+.menu-btn.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* --- Slide-in nav drawer + backdrop (mobile) --- */
+.nav-backdrop{position:fixed;inset:0;background:rgba(29,29,27,.52);opacity:0;pointer-events:none;transition:opacity .3s ease;z-index:110}
+body.nav-open .nav-backdrop{opacity:1;pointer-events:auto}
+.nav-drawer{position:fixed;top:0;right:0;height:100dvh;width:min(330px,86vw);background:#fff;z-index:115;transform:translateX(105%);transition:transform .34s cubic-bezier(.25,.9,.3,1);box-shadow:-18px 0 44px rgba(29,29,27,.22);padding:86px 22px 24px;overflow-y:auto;display:flex;flex-direction:column}
+body.nav-open .nav-drawer{transform:none}
+body.nav-open{overflow:hidden}
+.drawer-head{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.drawer-head .logo-mark{width:44px;height:44px;font-size:24px;border-radius:12px}
+.drawer-title{font-family:"Arial Black",Arial,sans-serif;font-size:16px;text-transform:uppercase;line-height:1.1}
+.drawer-title small{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:9.5px;letter-spacing:3px;color:var(--red);margin-top:3px}
+.drawer-nav{display:flex;flex-direction:column}
+.d-link{font-weight:700;font-size:16.5px;padding:14px 12px;min-height:50px;display:flex;align-items:center;border-bottom:1px solid var(--line);border-radius:10px;color:var(--ink);opacity:0;transition:background .2s ease,color .2s ease}
+.d-link:hover{background:var(--yellow-soft)}
+.d-link.active{color:var(--red)}
+@keyframes drawerIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+body.nav-open .d-link{animation:drawerIn .35s ease both;animation-delay:calc(var(--i,0)*45ms + 60ms)}
+.drawer-call{margin-top:20px;justify-content:center}
+.drawer-note{color:var(--muted);font-size:13.5px;text-align:center;margin-top:12px}
+@media (min-width:821px){.nav-drawer,.nav-backdrop{display:none}}
+
+@media (max-width:820px){
+  .call-btn{display:inline-flex}
+  .menu-btn{display:flex}
+  .hdr-actions{margin-left:auto}
+  .hdr-actions .cart-btn{margin-left:0}
+  /* With JS, the inline nav row gives way to the drawer: one compact bar.
+     Without JS the nav keeps its scrollable row and the drawer becomes a
+     static list under the header (see the noscript style in the header). */
+  body.js-nav .main-nav{display:none}
+  body.js-nav .site-header .wrap{flex-wrap:nowrap}
+}
+
+/* --- Smoothness pass: consistent ease on interactive elements --- */
+.card,.deal{transition:transform .25s ease,box-shadow .25s ease}
+.card:active,.deal:active{transform:scale(.985)}
+.cat-tile{transition:background .25s ease,box-shadow .25s ease,transform .2s ease}
+.cat-tile:active{transform:scale(.96)}
+.stepper button{transition:background .2s ease,transform .12s ease}
+.stepper button:active{transform:scale(.9)}
+.seg-btn{transition:background .25s ease,color .25s ease}
+.trash-btn{transition:color .2s ease}
+.socials a{transition:background .25s ease,transform .15s ease}
+.socials a:active{transform:scale(.9)}
+.f-links a{transition:color .2s ease}
+.dish-thumbs button{transition:border-color .25s ease}
+#dishMain.swap{animation:fadeIn .35s ease}
+.order-bar{transition:transform .38s cubic-bezier(.22,.9,.3,1),opacity .3s ease;opacity:0}
+.order-bar.show{opacity:1}
+
+/* --- Cart rows: animated removal + price pulse --- */
+.cart-item{transition:opacity .3s ease,transform .3s ease,height .32s ease,padding .32s ease}
+.cart-item.leaving{opacity:0;transform:translateX(26px)}
+@keyframes pricePulse{0%{transform:scale(1)}35%{transform:scale(1.16)}100%{transform:scale(1)}}
+.pulse{animation:pricePulse .35s ease}
+.sum-row .pulse{display:inline-block}
+
+/* --- Lightbox: fade + zoom instead of a hard pop --- */
+.lightbox{opacity:0;transition:opacity .28s ease}
+.lightbox.open{opacity:1}
+.lb-fig{transform:scale(.94) translateY(10px);transition:transform .28s ease}
+.lightbox.open .lb-fig{transform:none}
+.lb-fig img.swap{animation:fadeIn .3s ease}
+.lb-btn{transition:background .2s ease,transform .15s ease}
+.lb-btn:active{transform:scale(.92)}
+.lb-prev:active{transform:translateY(-50%) scale(.92)}
+.lb-next:active{transform:translateY(-50%) scale(.92)}
+
+/* --- Careers apply anchor clears the sticky header --- */
+#apply{scroll-margin-top:150px}
+@media (max-width:820px){#apply{scroll-margin-top:70px}}
+
+/* --- Phone header fit: at 560px and under, the brand text, call icon, cart
+   and menu button share one row by tightening gutters and going icon-only
+   on the cart button (the badge still shows the count). --- */
+@media (max-width:560px){
+  .wrap{padding:0 14px}
+  .logo{gap:8px}
+  .logo-mark{width:38px;height:38px;font-size:21px}
+  .logo-text{font-size:13px}
+  .hdr-actions{gap:8px}
+  .cart-label{display:none}
+  .hdr-actions .cart-btn{padding:11px 13px}
+}
+
+/* --- FOODWAY brand (2026-12-02): real client logo lockup, extracted from
+   the client's printed menu. Header/drawer sit on light backgrounds; the
+   dark footer carries the same lockup on a white rounded plate. --- */
+.logo-img{height:48px;width:auto;display:block;transition:transform .25s ease}
+.site-header.scrolled .logo-img{transform:scale(.92)}
+.drawer-head .logo-img{height:42px}
+.logo-plate{background:#fff;border-radius:14px;padding:8px 14px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.site-footer .logo-img{height:52px}
+.sizes{font-size:13px;color:var(--muted);font-weight:600;margin-top:3px}
+.gaza-strip{margin-top:26px}
+@media (max-width:820px){
+  .logo-img{height:38px}
+  .site-footer .logo-img{height:48px}
+  .drawer-head .logo-img{height:38px}
+}
+@media (max-width:560px){
+  .logo-img{height:38px}
+  .site-footer .logo-img{height:44px}
+}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.pill{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink);transition:background .2s ease,color .2s ease,border-color .2s ease}
+.pill.on{background:var(--red);border-color:var(--red);color:#fff}

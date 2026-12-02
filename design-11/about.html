@@ -3,26 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Us | Restaurant Name</title>
+<title>About Us | FOODWAY - Eat Fresh</title>
+<meta name="description" content="FOODWAY - Eat Fresh: six branches across Rawalpindi and Islamabad, free home delivery and 20% member discount on Pizzas, Starters and Cheezy & Crispy.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <!--HEADER-->
-<div class="topbar">
-  <div class="wrap">
-    <div class="tb-left">Hot, Fresh &amp; Full of Flavour — <b>Dine In · Take Away · Delivery</b></div>
-    <div class="tb-right">
-      <a class="tb-call" href="tel:[Phone]">Call: [Phone]</a>
-      <a href="contact.html">Book a Table</a>
-      <a href="about.html">Our Story</a>
-    </div>
-  </div>
-</div>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Restaurant Name - Home">
-      <span class="logo-mark">R</span>
-      <span class="logo-text">Restaurant Name<small>Fast Food &amp; Desi</small></span>
+    <a class="logo" href="index.html" aria-label="FOODWAY - Home">
+      <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
@@ -31,13 +21,36 @@
       <a href="about.html" class="active">About Us</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="cart-btn" href="cart.html">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
-      Cart
-      <span class="cart-count">4</span>
-    </a>
+    <div class="hdr-actions">
+      <a class="call-btn" href="tel:111474994" aria-label="Call FOODWAY: UAN 111-474-994"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a>
+      <a class="cart-btn" href="cart.html" aria-label="Your cart">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count">4</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+<aside class="nav-drawer" id="navDrawer" aria-label="Menu">
+  <div class="drawer-head">
+    <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile navigation">
+    <a class="d-link" style="--i:0" href="index.html">Home</a>
+    <a class="d-link" style="--i:1" href="menu.html">Menu</a>
+    <a class="d-link" style="--i:2" href="deals.html">Deals</a>
+    <a class="d-link active" style="--i:3" href="about.html">About Us</a>
+    <a class="d-link" style="--i:4" href="contact.html">Contact</a>
+    <a class="d-link" style="--i:5" href="track.html">Track Order</a>
+    <a class="d-link" style="--i:6" href="gallery.html">Gallery</a>
+    <a class="d-link" style="--i:7" href="faqs.html">FAQs</a>
+  </nav>
+  <a class="btn btn-red drawer-call" href="tel:111474994">Call: 111-474-994</a>
+  <p class="drawer-note">Open Daily, 12:00 PM – 2:00 AM · Free Home Delivery</p>
+</aside>
+<noscript><style>@media (max-width:820px){.menu-btn{display:none}.nav-drawer{position:static;transform:none;width:auto;height:auto;max-height:none;padding:16px 20px 20px;box-shadow:none;border-top:1px solid #f0e3cd}.nav-drawer .d-link{opacity:1;transform:none;animation:none}.nav-backdrop{display:none}}</style></noscript>
 <!--/HEADER-->
 
 <main>
@@ -45,7 +58,7 @@
     <div class="wrap">
       <div class="crumbs"><a href="index.html">Home</a> / About Us</div>
       <h1>Our <span>Story</span></h1>
-      <p>One kitchen, two cravings: bold fast food and honest desi cooking.</p>
+      <p>FOODWAY — Eat Fresh. Pizzas, crispy chicken, burgers and more, across Rawalpindi and Islamabad.</p>
     </div>
   </div>
 
@@ -55,17 +68,17 @@
         <div>
           <span class="kicker" style="display:inline-block;background:var(--yellow);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:14px">About Us</span>
           <h2>Cooked Fresh.<br>Served <span>Bold.</span></h2>
-          <p>Restaurant Name started with a simple idea: the food people crave most should be made fresh, priced fairly and served without a long wait. Our kitchen brings cheesy fast food favourites and slow-cooked desi classics together on one menu.</p>
-          <p>Every pizza base is rolled to order, every skewer is marinated in house, and every karahi is tossed in the wok when you order it, never before. That is the whole secret, and we guard it at every shift.</p>
-          <p>Whether you walk in with family, grab a take away on the way home, or order delivery to your door, the promise stays the same: hot food, honest portions and flavour that brings you back.</p>
+          <p>FOODWAY runs on a simple idea, and it is right there in our tagline: Eat Fresh. The food people crave most should be made fresh, priced fairly and served without a long wait, from pizzas and cone pizza to Turkish doner, burgers and crispy fried chicken.</p>
+          <p>With six branches across Rawalpindi and Islamabad, there is a FOODWAY close to most homes in the twin cities, and home delivery is free, every day from 12:00 pm to 02:00 am.</p>
+          <p>Whether you walk in with family, grab a take away on the way home, or order delivery to your door, the promise stays the same: hot food, honest portions and flavour that brings you back. Members save 20% on Pizzas, Starters and Cheezy &amp; Crispy, and every order donates Rs.20 to Gaza, our own promise printed on our menu.</p>
           <div class="hero-cta" style="margin-top:24px">
             <a class="btn btn-red" href="menu.html">Explore the Menu</a>
             <a class="btn btn-outline" href="contact.html">Visit Us</a>
           </div>
         </div>
         <div class="collage">
-          <img class="big" src="assets/about-chef.jpg" alt="Chef preparing food in the kitchen">
-          <img src="assets/about-courtyard.jpg" alt="Restaurant dining area">
+          <img class="big" src="assets/about-chef.jpg" alt="Chef preparing food in the FOODWAY kitchen">
+          <img src="assets/about-courtyard.jpg" alt="FOODWAY dining area">
           <img src="assets/about-spices.jpg" alt="Fresh spices and ingredients">
         </div>
       </div>
@@ -74,7 +87,7 @@
 
   <section style="padding-top:0">
     <div class="wrap">
-      <img class="band-photo" src="assets/about-collage.jpg" alt="A spread of restaurant dishes on a table">
+      <img class="band-photo" src="assets/about-collage.jpg" alt="A spread of FOODWAY dishes on a table">
     </div>
   </section>
 
@@ -87,18 +100,18 @@
       <div class="why-grid">
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c-4 0-7-3-7-8 0-4 3-8 7-10 4 2 7 6 7 10 0 5-3 8-7 8z"/><path d="M12 21c0-5 1-9 4-13"/></svg></div>
-          <h3>Marinated In House</h3>
-          <p>Every skewer sits overnight in our own spice mixes, and every pizza base is rolled by hand, to order.</p>
+          <h3>Fresh, Never Frozen Shortcuts</h3>
+          <p>Our dough, marinades and sauces are prepared in our own kitchens, and every pizza base is rolled by hand, to order.</p>
         </div>
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
           <h3>Cooked When You Order</h3>
-          <p>Karahis hit the wok and pizzas enter the oven only after your order lands, never a minute before.</p>
+          <p>Pizzas enter the oven and chicken hits the fryer only after your order lands, never a minute before.</p>
         </div>
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Ground, Checked, Tasted</h3>
-          <p>Our spices are ground in the kitchen, and every batch is checked and tasted before service starts.</p>
+          <h3>Checked Before Service</h3>
+          <p>Every batch is checked and tasted before service starts, at all six branches, every single day.</p>
         </div>
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
@@ -114,13 +127,13 @@
       <div class="sec-head">
         <span class="kicker">Inside Our Kitchen</span>
         <h2>From Our <span>Kitchen</span></h2>
-        <p>Straight from the wok, the grill and the oven, every single day.</p>
+        <p>Straight from the oven, the fryer and the salad bar, every single day.</p>
       </div>
       <div class="photo-row">
-        <img src="assets/karahi.jpg" alt="Chicken Karahi fresh from the wok">
-        <img src="assets/seekh-kabab.jpg" alt="Seekh Kabab off the grill">
-        <img src="assets/biryani.jpg" alt="Chicken Biryani, layered and steaming">
-        <img src="assets/margarita.jpg" alt="Mint Margarita, poured fresh">
+        <img src="assets/pizza-tight.jpg" alt="Chicken Tikka Pizza fresh from the oven">
+        <img src="assets/fw-bucket.jpg" alt="Crispy Bucket of fried chicken">
+        <img src="assets/fw-cone.jpg" alt="Cone Pizza, first time in your city">
+        <img src="assets/fw-salad1.jpg" alt="Fresh salad from the salad bar">
       </div>
       <p style="text-align:center;margin-top:20px"><a class="btn btn-outline" href="gallery.html">See the Full Gallery</a></p>
     </div>
@@ -130,13 +143,13 @@
     <div class="wrap">
       <div>
         <h2>Taste It <span>Yourself.</span></h2>
-        <p>Book a table at [Address] or call [Phone], and let the kitchen do the rest.</p>
+        <p>Book a table at any of our six branches, or call UAN 111-474-994, and let the kitchen do the rest.</p>
         <div class="hero-cta">
           <a class="btn btn-yellow" href="contact.html">Book a Table</a>
           <a class="btn btn-red" href="menu.html">See the Menu</a>
         </div>
       </div>
-      <img src="assets/chow-mein.jpg" alt="Chicken Chow Mein from our kitchen">
+      <img src="assets/fw-pasta-alfredo.jpg" alt="Fettuccine Alfredo Pasta from our kitchen">
     </div>
   </section>
 </main>
@@ -146,11 +159,10 @@
   <div class="wrap">
     <div class="footer-main">
       <div>
-        <a class="logo" href="index.html" aria-label="Restaurant Name - Home">
-          <span class="logo-mark">R</span>
-          <span class="logo-text">Restaurant Name<small>Fast Food &amp; Desi</small></span>
+        <a class="logo logo-plate" href="index.html" aria-label="FOODWAY - Home">
+          <img class="logo-img" src="assets/logo-foodway.png" alt="FOODWAY - Eat Fresh">
         </a>
-        <p class="footer-about">Bold fast food and rich desi favourites under one roof. Pizzas, BBQ, karahis and more, cooked fresh to order.</p>
+        <p class="footer-about">FOODWAY - Eat Fresh. Pizzas, cone pizza, Turkish doner, burgers, crispy chicken, wraps and more, cooked fresh to order across Rawalpindi and Islamabad.</p>
         <div class="socials">
           <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a>
           <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.2-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
@@ -186,30 +198,31 @@
       <div>
         <h4>Our <span>Menu</span></h4>
         <ul class="f-links">
-          <li><a href="menu.html#karahi">Karahi &amp; Handi</a></li>
-          <li><a href="menu.html#bbq">BBQ &amp; Grill</a></li>
-          <li><a href="menu.html#pizza">Pizza</a></li>
-          <li><a href="menu.html#chinese">Chinese</a></li>
-          <li><a href="menu.html#desi">Desi</a></li>
-          <li><a href="menu.html#seafood">Sea Food</a></li>
-          <li><a href="menu.html#drinks">Drinks</a></li>
-          <li><a href="menu.html#desserts">Desserts</a></li>
+          <li><a href="menu.html#pizzas">Pizzas</a></li>
+          <li><a href="menu.html#cone">Cone Pizza</a></li>
+          <li><a href="menu.html#doner">Turkish Doner</a></li>
+          <li><a href="menu.html#cheezy">Cheezy &amp; Crispy</a></li>
+          <li><a href="menu.html#burgers">Burgers</a></li>
+          <li><a href="menu.html#starters">Starters</a></li>
+          <li><a href="menu.html#wraps">Wraps</a></li>
+          <li><a href="menu.html#chill">Just Chill</a></li>
         </ul>
       </div>
       <div>
         <h4>Get in <span>Touch</span></h4>
         <ul class="f-contact">
-          <li><b>Address:</b> [Address]</li>
-          <li><b>Phone:</b> [Phone]</li>
+          <li><b>Address:</b> 6 branches in Rawalpindi &amp; Islamabad</li>
+          <li><b>Phone:</b> UAN 111-474-994</li>
+          <li><b>WhatsApp:</b> 0300-9419478</li>
           <li><b>Email:</b> [Email]</li>
-          <li><b>Hours:</b> Open Daily, 11:00 AM – 11:00 PM</li>
+          <li><b>Hours:</b> Open Daily, 12:00 PM – 2:00 AM</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>© 2026 Restaurant Name. All rights reserved.</span>
+      <span>© 2026 FOODWAY. All rights reserved.</span>
       <span class="credit">Crafted by <b>ABIZ Global Services</b></span>
     </div>
   </div>
@@ -218,12 +231,108 @@
 <!--ANIM-->
 <script>
 (function(){
-  document.body.classList.add('js-anim');
+  document.body.classList.add('js-anim','js-nav');
+
+  /* ============ Shared demo cart: ONE state for the whole site ============
+     Stored in localStorage under d11_cart_v1. Seeded ONCE on first visit
+     with the 4 demo items; after that the visitor's own state rules:
+     removals and quantity changes persist across pages and reloads, and
+     checkout clears the cart. Without localStorage the seed is used
+     in-memory for the page view only. */
+  var SEED=[
+    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizzas',img:'assets/pizza-tight.jpg',qty:1},
+    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Burgers',img:'assets/fw-burger-zinger.jpg',qty:2},
+    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Just Chill',img:'assets/cat-drinks.jpg',qty:1}
+  ];
+  function deepCopy(o){return JSON.parse(JSON.stringify(o));}
+  function fmtRs(n){return 'Rs '+n.toLocaleString('en-US');}
+  window.fmtRs=fmtRs;
+  function refreshCartUI(pop){
+    var n=Cart.count(), sub=Cart.subtotal();
+    document.querySelectorAll('.cart-count').forEach(function(b){
+      b.textContent=n;
+      if(pop){b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');}
+    });
+    var ob=document.querySelector('#orderBar .ob-info b');
+    if(ob)ob.textContent=n+(n===1?' item':' items')+' \u00B7 '+fmtRs(sub);
+  }
+  var Cart={
+    KEY:'d11_cart_v1', items:null, fns:[],
+    load:function(){
+      if(this.items)return this.items;
+      var raw=null;
+      try{raw=localStorage.getItem(this.KEY);}catch(e){}
+      if(raw===null){this.items=deepCopy(SEED);this.save();}
+      else{try{this.items=JSON.parse(raw)||[];}catch(e){this.items=deepCopy(SEED);}}
+      return this.items;
+    },
+    save:function(){try{localStorage.setItem(this.KEY,JSON.stringify(this.items||[]));}catch(e){}},
+    count:function(){return this.load().reduce(function(s,i){return s+i.qty;},0);},
+    subtotal:function(){return this.load().reduce(function(s,i){return s+i.qty*i.price;},0);},
+    add:function(item,qty){
+      var items=this.load(), found=null;
+      items.forEach(function(i){if(i.id===item.id)found=i;});
+      if(found)found.qty=Math.min(20,found.qty+(qty||1));
+      else{var it=deepCopy(item);it.qty=qty||1;items.push(it);}
+      this.save(); this.emit(true);
+    },
+    setQty:function(id,qty){
+      this.load().forEach(function(i){if(i.id===id)i.qty=Math.max(1,Math.min(20,qty));});
+      this.save(); this.emit(false);
+    },
+    remove:function(id){
+      this.items=this.load().filter(function(i){return i.id!==id;});
+      this.save(); this.emit(false);
+    },
+    clear:function(){this.items=[];this.save(); this.emit(false);},
+    onChange:function(fn){this.fns.push(fn);},
+    emit:function(pop){
+      refreshCartUI(pop);
+      this.fns.forEach(function(f){f();});
+    }
+  };
+  window.D11Cart=Cart;
+  window.pulseBadge=function(){refreshCartUI(true);};
+  refreshCartUI(false);
+
+  /* ---------- Add-to-cart buttons (menu, home, deals, dish related) ---------- */
+  document.querySelectorAll('.add-btn[data-add]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      Cart.add({id:a.getAttribute('data-id'),name:a.getAttribute('data-name'),
+                price:parseInt(a.getAttribute('data-price'),10),
+                cat:a.getAttribute('data-cat'),img:a.getAttribute('data-img')},1);
+      var old=a.textContent;
+      a.classList.add('added'); a.textContent='Added!';
+      setTimeout(function(){a.classList.remove('added');a.textContent=old;},1200);
+    });
+  });
+
+  /* ---------- Header scroll state ---------- */
   var hdr=document.querySelector('.site-header');
   function onHdr(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
   window.addEventListener('scroll',onHdr,{passive:true}); onHdr();
-  window.pulseBadge=function(){var b=document.querySelector('.cart-count');if(!b)return;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');};
-  document.querySelectorAll('.add-btn').forEach(function(a){a.addEventListener('click',function(){window.pulseBadge();a.classList.add('added');});});
+
+  /* ---------- Mobile nav drawer ---------- */
+  var menuBtn=document.getElementById('menuBtn'), backdrop=document.getElementById('navBackdrop');
+  function setDrawer(open){
+    document.body.classList.toggle('nav-open',open);
+    if(menuBtn){
+      menuBtn.classList.toggle('open',open);
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+      menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    }
+  }
+  if(menuBtn)menuBtn.addEventListener('click',function(){setDrawer(!document.body.classList.contains('nav-open'));});
+  if(backdrop)backdrop.addEventListener('click',function(){setDrawer(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false);});
+  document.querySelectorAll('.nav-drawer a').forEach(function(a){
+    a.addEventListener('click',function(){setDrawer(false);});
+  });
+
+  /* ---------- Scroll reveal: entrance only. Once an element has animated
+     in, its reveal classes are removed again so the element returns to its
+     natural styling (hover lift, tap press) and can never stay hidden. --- */
   var sel='.sec-head,.card,.deal,.why,.step,.gal-item,.branch-card,.branch-mini,.faq-group,.combo-box,.note-strip,.rate-box,.thanks-box,.policy,.empty-state';
   var els=[].slice.call(document.querySelectorAll(sel));
   var seen={};
@@ -232,14 +341,22 @@
     var p=el.parentNode; seen[p]=seen[p]||0;
     el.style.transitionDelay=Math.min(seen[p]*60,300)+'ms'; seen[p]++;
   });
-  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2){el.classList.add('in');}});}
+  function markIn(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    var d=parseInt(el.style.transitionDelay,10)||0;
+    setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay='';},d+750);
+  }
+  function sweep(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*1.2)markIn(el);});}
   window.addEventListener('scroll',sweep,{passive:true});
   if('IntersectionObserver' in window && els.length){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){markIn(e.target);io.unobserve(e.target);}});},{threshold:.1});
     els.forEach(function(el){io.observe(el);});
-    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},1500);
-  }else{els.forEach(function(el){el.classList.add('in');});}
+    setTimeout(function(){els.forEach(markIn);},1500);
+  }else{els.forEach(markIn);}
   sweep();
+
+  /* ---------- Desktop pointer niceties ---------- */
   if(window.matchMedia && window.matchMedia('(pointer:fine)').matches){
     document.querySelectorAll('.cat-tile').forEach(function(t){
       t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(500px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
