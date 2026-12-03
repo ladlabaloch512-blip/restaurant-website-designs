@@ -134,6 +134,7 @@
                 <button type="button" class="seg-btn" data-type="takeaway" aria-pressed="false">Take Away</button>
                 <button type="button" class="seg-btn" data-type="dinein" aria-pressed="false">Dine In</button>
               </div>
+              <p class="offers-note" id="offersNote">Member discounts and BOGO offers are for Dine-In orders only and do not apply to Delivery orders.</p>
             </div>
             <div class="field"><label for="co-name">Full Name <span class="req">*</span></label><input id="co-name" type="text" placeholder="Your name"><p class="err" id="err-name">Please enter your full name.</p></div>
             <div class="field"><label for="co-phone">Phone Number <span class="req">*</span></label><input id="co-phone" type="tel" placeholder="03XX XXXXXXX"><p class="err" id="err-phone">Please enter your phone number.</p></div>
@@ -170,6 +171,7 @@
    so removals and quantity changes persist across pages and reloads. */
 function fmt(n){return 'Rs '+n.toLocaleString('en-US');}
 var orderType='delivery';
+var OFFERS_NOTE={delivery:'Member discounts and BOGO offers are for Dine-In orders only and do not apply to Delivery orders.',takeaway:'Member discounts and BOGO offers are for Dine-In orders only and do not apply to Take Away orders.',dinein:'Member discounts and BOGO offers apply to this Dine-In order with a valid FOODWAY member card at the branch.'};
 var TRASH='<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2m3 0v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7"/></svg>';
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function rowHTML(it){
@@ -216,6 +218,7 @@ function setOrderType(t){
     b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false');
   });
   document.getElementById('addrField').style.display=(t==='delivery')?'block':'none';
+  document.getElementById('offersNote').textContent=OFFERS_NOTE[t];
   recalc(true);
 }
 document.querySelectorAll('.seg-btn').forEach(function(b){

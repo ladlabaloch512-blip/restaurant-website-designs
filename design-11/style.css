@@ -490,6 +490,8 @@ section{padding:64px 0}
 .seg{display:flex;background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px;gap:4px}
 .seg-btn{flex:1;border:0;background:transparent;font:inherit;font-weight:700;font-size:14.5px;padding:11px 6px;min-height:44px;border-radius:999px;cursor:pointer;color:var(--muted)}
 .seg-btn.on{background:var(--red);color:#fff}
+.offers-note{margin-top:10px;background:var(--yellow-soft);border-radius:10px;padding:10px 14px;font-size:13.5px;color:var(--ink)}
+.deal p.elig{flex:0;font-size:13px;font-weight:700;color:var(--red)}
 
 /* F24: full-width strip under the cart columns */
 .cart-strip{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
