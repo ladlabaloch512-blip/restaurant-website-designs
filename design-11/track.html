@@ -151,7 +151,8 @@
       <div>
         <h4>Our <span>Menu</span></h4>
         <ul class="f-links">
-          <li><a href="menu.html#pizzas">Pizzas</a></li>
+          <li><a href="menu.html#regular">Regular Pizzas</a></li>
+          <li><a href="menu.html#special">Special Pizzas</a></li>
           <li><a href="menu.html#cone">Cone Pizza</a></li>
           <li><a href="menu.html#doner">Turkish Doner</a></li>
           <li><a href="menu.html#cheezy">Cheezy &amp; Crispy</a></li>
@@ -193,9 +194,9 @@
      checkout clears the cart. Without localStorage the seed is used
      in-memory for the page view only. */
   var SEED=[
-    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizzas',img:'assets/food/pizza-chicken-tikka.jpg',qty:1},
-    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Burgers',img:'assets/food/burger-zinger.jpg',qty:2},
-    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Just Chill',img:'assets/food/drinks.jpg',qty:1}
+    {id:'chicken-tikka-pizza-small',name:'Chicken Tikka Pizza (Small)',price:760,cat:'Pizza',img:'assets/food/pizza-chicken-tikka.jpg',qty:1},
+    {id:'zinger-burger',name:'Zinger Burger',price:580,cat:'Fast Food',img:'assets/food/burger-zinger.jpg',qty:2},
+    {id:'regular-drink',name:'Regular Drink',price:95,cat:'Beverages',img:'assets/food/drinks.jpg',qty:1}
   ];
   function deepCopy(o){return JSON.parse(JSON.stringify(o));}
   function fmtRs(n){return 'Rs '+n.toLocaleString('en-US');}

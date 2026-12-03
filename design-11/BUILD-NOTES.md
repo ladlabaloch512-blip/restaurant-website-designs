@@ -285,3 +285,39 @@ Changes:
 - cart.html: a new offers note (.offers-note, soft yellow, under the order-type segmented control, id offersNote) is updated by the existing setOrderType JS: Delivery: "Member discounts and BOGO offers are for Dine-In orders only and do not apply to Delivery orders." Take Away: same with "Take Away orders." Dine In: "Member discounts and BOGO offers apply to this Dine-In order with a valid FOODWAY member card at the branch." The static HTML carries the Delivery text, so the note is present in the no-JS fallback (Delivery is the default selected type). Totals maths, the shared cart and all other checkout behaviour unchanged.
 
 Verification: new battery tests_disc_d11.py 24/24 PASS (static wording checks on deals/index/menu/cart; Chromium at 390px clicking each order-type button and asserting the note text switches Delivery -> Take Away -> Dine In -> Delivery; seed-cart totals asserted Rs 2,015 subtotal and Rs 2,015 total under all three order types; zero horizontal overflow on cart). Regression: verify_d11.py PASS on both copies (17 pages, 1 unique header, 1 unique footer, 0 dead, 0 missing, 0 anchors); tests_ux_d11.py 40/40, tests_uxr2_d11.py 42/42, tests_mob_d11.py 40/40, tests_dd_d11.py 27/27. Renders viewed: qa/disc-deals-bogo-phone.png (all 5 BOGO cards with the red eligibility line, extended members strip below), qa/disc-cart-delivery-phone.png (Delivery selected, Delivery note, Delivery Free, total Rs 2,015), qa/disc-cart-dinein-phone.png (Dine In selected, Dine-In note, total still Rs 2,015). Both copies identical outside qa/.
+
+## Menu Regular/Special Split + POS Category Mapping (2026-12-03)
+
+Snow relayed the client: the website menu must be presented exactly like the client's printed menu PDF, with pizzas split into Regular and Special categories, nothing on the site that is not in that menu, and every product's category must match the POS (Blue Primes tenant #00284-Restaurant) so website orders sync to the exact POS category. Applied by `apply_poscat_d11.py` (project root, asserted replacements, fails loudly on any unmapped product). The discount eligibility wording and the cart offers-note from the previous round are untouched.
+
+### Part 1 — Menu split (menu.html)
+- The old single Pizzas section (`#pizzas`) is now two sections in the printed menu's own grouping: **Regular Pizzas** (`#regular`) with exactly the 13 regular flavours (Chicken Tikka Pizza, Hot n Spicy, Chicken Lover, Chicken Fajita, Chicken Tandoori, Vegetable Pizza, Chicken Supreme, Euro, Black Pepper Tikka, Cheeze Lover, Chicken Mushroom, Sausage Pizza, Chicken Pepperoni) and **Special Pizzas** (`#special`) with exactly the 5 specials (Crown Crust Pizza, Stuff Crust Pizza, Foodway Special, Chicken Extreme, Behari Kebab Pizza). Cards were moved, never rewritten: same photos, descriptions and printed prices. Regular head keeps "from Rs 760 · Members save 20% · Dine-In"; Special head reads "from Rs 1,530 · Members save 20% · Dine-In". The extra-topping / mayo-dip note now sits at the end of the Special section.
+- Chip bar: the single Pizzas chip is replaced by Regular Pizzas (`menu.html#regular`) and Special Pizzas (`menu.html#special`) at the head of the row, in that order; the existing scrollspy picks both up generically and each chip was test-proven to activate at its section.
+- Menu intro now counts "Eleven categories" (was Ten).
+- Every `menu.html#pizzas` link on the site now points to `menu.html#regular`: the Home category tile, the Dish page "More Pizza" button, and the footer Our Menu column on all 17 pages. The footer list (canonical in `apply_chrome_d11.py`, patched in step with the pages) now reads Regular Pizzas + Special Pizzas as its first two entries. Header/footer stay unique across pages (verify_d11 PASS).
+
+### Part 2 — POS category mapping
+Every product's `data-cat` (88 product tags: menu.html 67, index.html 7, deals.html 10, dish.html 4 including the buy-row form) plus the shared cart seed on all 17 pages (and in `apply_chrome_d11.py`) now carries the exact POS category name. The cart page's static fallback rows follow the seed (Pizza / Fast Food / Beverages). Mapping applied:
+
+| POS category | Products |
+|---|---|
+| Pizza | All 13 regular pizzas, all 5 special pizzas, Cone Pizza (product + 4 cone flavours), dish page sizes |
+| Rolls | Beef / Chicken / Mix Doner, Foodway Rolls, Mexican Chicken Wrap, Texas BBQ Wrap |
+| Fast Food | Chicken / Krunch / Fish / Zinger / Mighty Burgers, Mexican Sandwich, Euro Sandwich, Calzone Chunks |
+| Chicken Specials | Chicken & Chips, Oven Baked Wings, Flaming Wings, Chicken Strips, Fried Chicken, Chicken Nuggets, Hot Wing Bucket |
+| Continental | Fettuccine Alfredo Pasta, Crunchy Chicken Pasta |
+| Special Platters | Special Roasted Platter, Classic Roll Platter |
+| Fries & Sides | Cheezy Sticks, Combo (Fries & Drink), Fries |
+| Salads | Russian / Pineapple / Chicken / Mix Salad |
+| Beverages | Regular Drink |
+| Tea & Coffee | Tea, Espresso, Cappuccino, Americano |
+| Desserts | Cone Ice-Cream, Chocolate Cake Slice, Cheese Cake Slice, Cake Cousine, Cheese Donut |
+| Deals | Family Festival 1, Chicken Broast (Qtr), Crispy Bucket, Zinger Combo, Krunch Combo, Money Saving Small / Medium / Large |
+
+Notes: pure deal bundles map to Deals; product cards that merely carry an offer keep the product's category (the Cone Pizza BOGO card adds the cone pizza product, so it is Pizza, not Deals). No product could not be mapped. One namespace cleanup: the Gallery's photo-filter attribute was renamed `data-cat` -> `data-filter` (values food/deals/inside were filter keys, not product categories), so every remaining `data-cat` attribute on the site is a product POS category; gallery filtering and the lightbox behave exactly as before.
+
+### Verification
+- New battery `tests_poscat_d11.py`: **20/20 PASS** — section contents asserted exactly (13 + 5, PDF order, no card in the wrong group); every product data-cat, every remaining data-cat attribute and every cart-seed category on all 17 pages belongs to the exact POS list; spot mapping asserted for 28 named products; chips and scrollspy proven in Chromium at 390 (both chips activate at their sections, zero overflow).
+- Regression: `verify_d11.py` PASS on both copies (17 pages, 1 unique header, 1 unique footer, 0 dead, 0 missing, 0 anchors); `tests_ux_d11.py` 40/40; `tests_uxr2_d11.py` 42/42; `tests_mob_d11.py` 40/40; `tests_dd_d11.py` 27/27; `tests_disc_d11.py` 24/24. Assertion updates where the DOM legitimately changed: uxr2 F5 selector `#pizzas` -> `#regular` and its gallery selector to `data-filter`; exp battery gallery dataset.cat -> dataset.filter; disc battery member-note head count 3 -> 4 (Regular and Special pizza heads both carry the note now).
+- Renders viewed: `qa/poscat-menu-phone.png` (390) and `qa/poscat-menu-desktop.png` (1376), the band spanning both pizza sections: Regular grid, then the Special Pizzas head with Crown Crust / Stuff Crust / Foodway Special cards, clean at both widths.
+- Both copies identical outside `qa/`. Not pushed; the parent pushes.
